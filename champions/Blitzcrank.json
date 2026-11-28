@@ -1,8 +1,22 @@
 {
   "championId": "Blitzcrank",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-11-27T14:52:39.058Z",
+  "generatedAt": "2026-11-28T15:40:03.860Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3115,
+        4633
+      ],
+      "names": [
+        "Nashor's Tooth",
+        "Riftmaker"
+      ],
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 12271107242.742094
+    },
     {
       "itemIds": [
         2510,
@@ -12,10 +26,38 @@
         "Dusk and Dawn",
         "Nashor's Tooth"
       ],
+      "games": 4,
+      "wins": 2,
+      "winrate": 0.5,
+      "score": 10701449322.892473
+    },
+    {
+      "itemIds": [
+        2510,
+        4633
+      ],
+      "names": [
+        "Dusk and Dawn",
+        "Riftmaker"
+      ],
       "games": 3,
       "wins": 1,
       "winrate": 0.3333333333333333,
-      "score": 5536051857.562456
+      "score": 7856324519.200954
+    },
+    {
+      "itemIds": [
+        2510,
+        3087
+      ],
+      "names": [
+        "Dusk and Dawn",
+        "Statikk Shiv"
+      ],
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 4236071587.74675
     },
     {
       "itemIds": [
@@ -29,49 +71,7 @@
       "games": 3,
       "wins": 1,
       "winrate": 0.3333333333333333,
-      "score": 432622899.65825284
-    },
-    {
-      "itemIds": [
-        3179,
-        6610
-      ],
-      "names": [
-        "Umbral Glaive",
-        "Sundered Sky"
-      ],
-      "games": 3,
-      "wins": 2,
-      "winrate": 0.6666666666666666,
-      "score": 91192860.04124266
-    },
-    {
-      "itemIds": [
-        3031,
-        6676
-      ],
-      "names": [
-        "Infinity Edge",
-        "The Collector"
-      ],
-      "games": 17,
-      "wins": 5,
-      "winrate": 0.29411764705882354,
-      "score": 85925806.22270696
-    },
-    {
-      "itemIds": [
-        3142,
-        3179
-      ],
-      "names": [
-        "Youmuu's Ghostblade",
-        "Umbral Glaive"
-      ],
-      "games": 3,
-      "wins": 2,
-      "winrate": 0.6666666666666666,
-      "score": 79620430.20027499
+      "score": 402917948.84570384
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Blitzcrank-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 34778,
+      "totalGames": 37640,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -93,7 +93,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 7
+          "purchaseSamples": 8
         },
         {
           "itemId": 3009,
@@ -101,7 +101,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 27350
+          "purchaseSamples": 28939
         },
         {
           "itemId": 2510,
@@ -109,22 +109,30 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 20
+          "purchaseSamples": 22
+        },
+        {
+          "itemId": 4633,
+          "name": "Riftmaker",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 3
         }
       ],
       "seedPair": {
         "itemIds": [
-          2510,
-          3115
+          3115,
+          4633
         ],
         "names": [
-          "Dusk and Dawn",
-          "Nashor's Tooth"
+          "Nashor's Tooth",
+          "Riftmaker"
         ],
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 5536051857.562456
+        "score": 12271107242.742094
       },
       "runes": {
         "primaryStyle": {
@@ -183,9 +191,9 @@
       },
       "position": {
         "role": "JUNGLE",
-        "games": 2,
+        "games": 3,
         "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
+        "confidencePct": 1
       },
       "skillOrder": {
         "order": [
@@ -207,7 +215,7 @@
       "id": "Blitzcrank-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 34778,
+      "totalGames": 37640,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -216,20 +224,20 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 3009,
-          "name": "Boots of Swiftness",
-          "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 27350
-        },
-        {
           "itemId": 3087,
           "name": "Statikk Shiv",
           "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 7
+        },
+        {
+          "itemId": 3009,
+          "name": "Boots of Swiftness",
+          "isBoots": true,
           "order": 2,
-          "medianPurchaseOrder": 1.5,
-          "purchaseSamples": 6
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 28939
         },
         {
           "itemId": 3118,
@@ -237,38 +245,38 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 765
-        },
-        {
-          "itemId": 4645,
-          "name": "Shadowflame",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 176
+          "purchaseSamples": 808
         },
         {
           "itemId": 2510,
           "name": "Dusk and Dawn",
           "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 22
+        },
+        {
+          "itemId": 4645,
+          "name": "Shadowflame",
+          "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 20
+          "purchaseSamples": 187
         }
       ],
       "seedPair": {
         "itemIds": [
-          3087,
-          3118
+          2510,
+          3087
         ],
         "names": [
-          "Statikk Shiv",
-          "Malignance"
+          "Dusk and Dawn",
+          "Statikk Shiv"
         ],
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 432622899.65825284
+        "score": 4236071587.74675
       },
       "runes": {
         "primaryStyle": {
@@ -285,32 +293,32 @@
             "name": "Cheap Shot"
           },
           {
-            "id": 8137,
-            "name": "Sixth Sense"
+            "id": 8140,
+            "name": "Grisly Mementos"
           },
           {
-            "id": 8106,
-            "name": "Ultimate Hunter"
+            "id": 8105,
+            "name": "Relentless Hunter"
           }
         ],
         "subStyle": {
-          "id": 8300,
-          "name": "Inspiration"
+          "id": 8000,
+          "name": "Precision"
         },
         "secondaryPerks": [
           {
-            "id": 8306,
-            "name": "Hextech Flashtraption"
+            "id": 8017,
+            "name": "Cut Down"
           },
           {
-            "id": 8345,
-            "name": "Biscuit Delivery"
+            "id": 9104,
+            "name": "Legend: Alacrity"
           }
         ],
         "statPerks": [
           {
-            "id": 5008,
-            "name": "Adaptive Force"
+            "id": 5005,
+            "name": "Attack Speed"
           },
           {
             "id": 5008,
@@ -337,9 +345,9 @@
           "W",
           "E"
         ],
-        "games": 3,
+        "games": 2,
         "sampleGames": 3,
-        "confidencePct": 1
+        "confidencePct": 0.6666666666666666
       },
       "asWholeSet": {
         "games": 0,
@@ -351,7 +359,143 @@
       "id": "Blitzcrank-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 34778,
+      "totalGames": 37640,
+      "patchesUsed": [
+        "16.23",
+        "16.22"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6676,
+          "name": "The Collector",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 21
+        },
+        {
+          "itemId": 3009,
+          "name": "Boots of Swiftness",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 28939
+        },
+        {
+          "itemId": 3031,
+          "name": "Infinity Edge",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 18
+        },
+        {
+          "itemId": 3036,
+          "name": "Lord Dominik's Regards",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 5
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3031,
+          6676
+        ],
+        "names": [
+          "Infinity Edge",
+          "The Collector"
+        ],
+        "games": 19,
+        "wins": 6,
+        "winrate": 0.3157894736842105,
+        "score": 101292394.94875623
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "keystone": {
+          "id": 9923,
+          "name": "Hail of Blades"
+        },
+        "primaryPerks": [
+          {
+            "id": 8126,
+            "name": "Cheap Shot"
+          },
+          {
+            "id": 8137,
+            "name": "Sixth Sense"
+          },
+          {
+            "id": 8105,
+            "name": "Relentless Hunter"
+          }
+        ],
+        "subStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8234,
+            "name": "Celerity"
+          },
+          {
+            "id": 8275,
+            "name": "Nimbus Cloak"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 19,
+        "games": 10,
+        "confidencePct": 0.5263157894736842
+      },
+      "position": {
+        "role": "UTILITY",
+        "games": 19,
+        "sampleGames": 19,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 10,
+        "sampleGames": 17,
+        "confidencePct": 0.5882352941176471
+      },
+      "asWholeSet": {
+        "games": 7,
+        "wins": 2,
+        "winrate": 0.2857142857142857
+      }
+    },
+    {
+      "id": "Blitzcrank-4",
+      "buildIndex": 3,
+      "rarityVariant": "normal",
+      "totalGames": 37640,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -373,7 +517,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 27350
+          "purchaseSamples": 28939
         },
         {
           "itemId": 3179,
@@ -404,7 +548,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 91192860.04124266
+        "score": 97223152.26431292
       },
       "runes": {
         "primaryStyle": {
@@ -484,146 +628,10 @@
       }
     },
     {
-      "id": "Blitzcrank-4",
-      "buildIndex": 3,
-      "rarityVariant": "normal",
-      "totalGames": 34778,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6676,
-          "name": "The Collector",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 21
-        },
-        {
-          "itemId": 3009,
-          "name": "Boots of Swiftness",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 27350
-        },
-        {
-          "itemId": 3031,
-          "name": "Infinity Edge",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 18
-        },
-        {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 5
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3031,
-          6676
-        ],
-        "names": [
-          "Infinity Edge",
-          "The Collector"
-        ],
-        "games": 17,
-        "wins": 5,
-        "winrate": 0.29411764705882354,
-        "score": 85925806.22270696
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "keystone": {
-          "id": 9923,
-          "name": "Hail of Blades"
-        },
-        "primaryPerks": [
-          {
-            "id": 8126,
-            "name": "Cheap Shot"
-          },
-          {
-            "id": 8137,
-            "name": "Sixth Sense"
-          },
-          {
-            "id": 8105,
-            "name": "Relentless Hunter"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8234,
-            "name": "Celerity"
-          },
-          {
-            "id": 8275,
-            "name": "Nimbus Cloak"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 17,
-        "games": 10,
-        "confidencePct": 0.5882352941176471
-      },
-      "position": {
-        "role": "UTILITY",
-        "games": 17,
-        "sampleGames": 17,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 10,
-        "sampleGames": 17,
-        "confidencePct": 0.5882352941176471
-      },
-      "asWholeSet": {
-        "games": 5,
-        "wins": 1,
-        "winrate": 0.2
-      }
-    },
-    {
       "id": "Blitzcrank-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 34778,
+      "totalGames": 37640,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -637,7 +645,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 27350
+          "purchaseSamples": 28939
         },
         {
           "itemId": 3152,
@@ -645,7 +653,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 452
+          "purchaseSamples": 477
         },
         {
           "itemId": 3118,
@@ -653,7 +661,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 765
+          "purchaseSamples": 808
         },
         {
           "itemId": 4005,
@@ -661,7 +669,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 648
+          "purchaseSamples": 701
         },
         {
           "itemId": 3135,
@@ -692,7 +700,7 @@
         "games": 6,
         "wins": 3,
         "winrate": 0.5,
-        "score": 50964885.05626256
+        "score": 52877867.81084583
       },
       "runes": {
         "primaryStyle": {
@@ -773,14 +781,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 34778,
+    "totalGames": 37640,
     "patchesUsed": [
       "16.23",
       "16.22"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5099200644085341,
+    "winrate": 0.5097236981934112,
     "items": [
       {
         "itemId": 3009,
@@ -788,7 +796,7 @@
         "isBoots": true,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 27350
+        "purchaseSamples": 28939
       },
       {
         "itemId": 3190,
@@ -796,7 +804,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 24399
+        "purchaseSamples": 25742
       },
       {
         "itemId": 3050,
@@ -804,7 +812,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 11550
+        "purchaseSamples": 12202
       },
       {
         "itemId": 3109,
@@ -812,7 +820,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 8909
+        "purchaseSamples": 9431
       },
       {
         "itemId": 2524,
@@ -820,7 +828,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 4848
+        "purchaseSamples": 5143
       },
       {
         "itemId": 3110,
@@ -828,7 +836,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 4119
+        "purchaseSamples": 4351
       }
     ],
     "runes": {
@@ -882,15 +890,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 34778,
-      "games": 18334,
-      "confidencePct": 0.5271723503364196
+      "sampleGames": 37640,
+      "games": 19937,
+      "confidencePct": 0.5296758767268863
     },
     "position": {
       "role": "UTILITY",
-      "games": 34699,
-      "sampleGames": 34778,
-      "confidencePct": 0.9977284490194951
+      "games": 37552,
+      "sampleGames": 37640,
+      "confidencePct": 0.9976620616365569
     },
     "skillOrder": {
       "order": [
@@ -898,9 +906,9 @@
         "E",
         "W"
       ],
-      "games": 20134,
-      "sampleGames": 34025,
-      "confidencePct": 0.5917413666421749
+      "games": 21279,
+      "sampleGames": 35987,
+      "confidencePct": 0.5912968571984327
     }
   }
 }
