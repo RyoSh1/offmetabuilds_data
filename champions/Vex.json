@@ -1,8 +1,22 @@
 {
   "championId": "Vex",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-11-30T22:53:14.828Z",
+  "generatedAt": "2026-12-01T23:51:06.618Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3040,
+        4628
+      ],
+      "names": [
+        "Seraph's Embrace",
+        "Horizon Focus"
+      ],
+      "games": 4,
+      "wins": 3,
+      "winrate": 0.75,
+      "score": 693664497.462823
+    },
     {
       "itemIds": [
         3121,
@@ -15,7 +29,7 @@
       "games": 4,
       "wins": 4,
       "winrate": 1,
-      "score": 309908847.6768516
+      "score": 318922535.3529139
     },
     {
       "itemIds": [
@@ -26,10 +40,10 @@
         "Kaenic Rookern",
         "Hextech Rocketbelt"
       ],
-      "games": 19,
+      "games": 20,
       "wins": 8,
-      "winrate": 0.42105263157894735,
-      "score": 197029751.41394162
+      "winrate": 0.4,
+      "score": 200358109.72909012
     },
     {
       "itemIds": [
@@ -43,7 +57,7 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 76253416.50974686
+      "score": 81503625.71407546
     },
     {
       "itemIds": [
@@ -57,21 +71,7 @@
       "games": 4,
       "wins": 3,
       "winrate": 0.75,
-      "score": 8847193.408594549
-    },
-    {
-      "itemIds": [
-        3100,
-        3102
-      ],
-      "names": [
-        "Lich Bane",
-        "Banshee's Veil"
-      ],
-      "games": 3,
-      "wins": 3,
-      "winrate": 1,
-      "score": 5395337.07233862
+      "score": 9005591.108618245
     }
   ],
   "builds": [
@@ -79,7 +79,159 @@
       "id": "Vex-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 12693,
+      "totalGames": 13513,
+      "patchesUsed": [
+        "16.23",
+        "16.22"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 2503,
+          "name": "Blackfire Torch",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 2594
+        },
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 211
+        },
+        {
+          "itemId": 4628,
+          "name": "Horizon Focus",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 47
+        },
+        {
+          "itemId": 4629,
+          "name": "Cosmic Drive",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 140
+        },
+        {
+          "itemId": 3137,
+          "name": "Cryptbloom",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 381
+        },
+        {
+          "itemId": 3040,
+          "name": "Seraph's Embrace",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3040,
+          4628
+        ],
+        "names": [
+          "Seraph's Embrace",
+          "Horizon Focus"
+        ],
+        "games": 4,
+        "wins": 3,
+        "winrate": 0.75,
+        "score": 693664497.462823
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8010,
+          "name": "Conqueror"
+        },
+        "primaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          },
+          {
+            "id": 8226,
+            "name": "Manaflow Band"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5007,
+            "name": "Ability Haste"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 3,
+        "confidencePct": 0.75
+      },
+      "position": {
+        "role": "BOTTOM",
+        "games": 3,
+        "sampleGames": 4,
+        "confidencePct": 0.75
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 2,
+        "sampleGames": 2,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Vex-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 13513,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -93,7 +245,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 200
+          "purchaseSamples": 211
         },
         {
           "itemId": 6653,
@@ -101,7 +253,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 221
+          "purchaseSamples": 229
         },
         {
           "itemId": 3157,
@@ -109,7 +261,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 4237
+          "purchaseSamples": 4437
         },
         {
           "itemId": 3137,
@@ -117,7 +269,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 366
+          "purchaseSamples": 381
         },
         {
           "itemId": 3089,
@@ -125,7 +277,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 2279
+          "purchaseSamples": 2383
         },
         {
           "itemId": 3121,
@@ -148,7 +300,7 @@
         "games": 4,
         "wins": 4,
         "winrate": 1,
-        "score": 309908847.6768516
+        "score": 318922535.3529139
       },
       "runes": {
         "primaryStyle": {
@@ -228,10 +380,10 @@
       }
     },
     {
-      "id": "Vex-2",
-      "buildIndex": 1,
+      "id": "Vex-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 12693,
+      "totalGames": 13513,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -245,7 +397,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 2527
+          "purchaseSamples": 2594
         },
         {
           "itemId": 3175,
@@ -253,7 +405,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 200
+          "purchaseSamples": 211
         },
         {
           "itemId": 2504,
@@ -261,7 +413,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 19
+          "purchaseSamples": 21
         },
         {
           "itemId": 3152,
@@ -269,7 +421,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 494
+          "purchaseSamples": 500
         },
         {
           "itemId": 6653,
@@ -277,7 +429,15 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 221
+          "purchaseSamples": 229
+        },
+        {
+          "itemId": 3157,
+          "name": "Zhonya's Hourglass",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 4437
         }
       ],
       "seedPair": {
@@ -289,10 +449,10 @@
           "Kaenic Rookern",
           "Hextech Rocketbelt"
         ],
-        "games": 19,
+        "games": 20,
         "wins": 8,
-        "winrate": 0.42105263157894735,
-        "score": 197029751.41394162
+        "winrate": 0.4,
+        "score": 200358109.72909012
       },
       "runes": {
         "primaryStyle": {
@@ -345,15 +505,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 19,
+        "sampleGames": 20,
         "games": 18,
-        "confidencePct": 0.9473684210526315
+        "confidencePct": 0.9
       },
       "position": {
         "role": "UTILITY",
         "games": 18,
-        "sampleGames": 19,
-        "confidencePct": 0.9473684210526315
+        "sampleGames": 20,
+        "confidencePct": 0.9
       },
       "skillOrder": {
         "order": [
@@ -361,21 +521,21 @@
           "W",
           "E"
         ],
-        "games": 19,
-        "sampleGames": 19,
+        "games": 20,
+        "sampleGames": 20,
         "confidencePct": 1
       },
       "asWholeSet": {
-        "games": 1,
+        "games": 0,
         "wins": 0,
-        "winrate": 0
+        "winrate": null
       }
     },
     {
-      "id": "Vex-3",
-      "buildIndex": 2,
+      "id": "Vex-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 12693,
+      "totalGames": 13513,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -397,7 +557,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 200
+          "purchaseSamples": 211
         },
         {
           "itemId": 3152,
@@ -405,7 +565,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 494
+          "purchaseSamples": 500
         },
         {
           "itemId": 3157,
@@ -413,7 +573,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 4237
+          "purchaseSamples": 4437
         },
         {
           "itemId": 3041,
@@ -421,7 +581,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 1045
+          "purchaseSamples": 1093
         },
         {
           "itemId": 3102,
@@ -429,7 +589,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 254
+          "purchaseSamples": 265
         }
       ],
       "seedPair": {
@@ -444,7 +604,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 76253416.50974686
+        "score": 81503625.71407546
       },
       "runes": {
         "primaryStyle": {
@@ -524,162 +684,10 @@
       }
     },
     {
-      "id": "Vex-4",
-      "buildIndex": 3,
-      "rarityVariant": "normal",
-      "totalGames": 12693,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 2503,
-          "name": "Blackfire Torch",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 2527
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 200
-        },
-        {
-          "itemId": 4629,
-          "name": "Cosmic Drive",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 136
-        },
-        {
-          "itemId": 6653,
-          "name": "Liandry's Torment",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 221
-        },
-        {
-          "itemId": 3137,
-          "name": "Cryptbloom",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 366
-        },
-        {
-          "itemId": 3040,
-          "name": "Seraph's Embrace",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          2503,
-          3040
-        ],
-        "names": [
-          "Blackfire Torch",
-          "Seraph's Embrace"
-        ],
-        "games": 4,
-        "wins": 3,
-        "winrate": 0.75,
-        "score": 8847193.408594549
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8230,
-          "name": "Stormraider's Surge"
-        },
-        "primaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          },
-          {
-            "id": 8237,
-            "name": "Scorch"
-          }
-        ],
-        "subStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 9105,
-            "name": "Legend: Haste"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5007,
-            "name": "Ability Haste"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 4,
-        "games": 2,
-        "confidencePct": 0.5
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 2,
-        "sampleGames": 4,
-        "confidencePct": 0.5
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
       "id": "Vex-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 12693,
+      "totalGames": 13513,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -693,7 +701,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 248
+          "purchaseSamples": 270
         },
         {
           "itemId": 3100,
@@ -701,7 +709,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 9
+          "purchaseSamples": 13
         },
         {
           "itemId": 3175,
@@ -709,7 +717,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 200
+          "purchaseSamples": 211
         },
         {
           "itemId": 3102,
@@ -717,7 +725,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 254
+          "purchaseSamples": 265
         },
         {
           "itemId": 3089,
@@ -725,7 +733,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 2279
+          "purchaseSamples": 2383
         },
         {
           "itemId": 3135,
@@ -733,7 +741,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 969
+          "purchaseSamples": 1013
         }
       ],
       "seedPair": {
@@ -748,7 +756,7 @@
         "games": 3,
         "wins": 3,
         "winrate": 1,
-        "score": 5395337.07233862
+        "score": 4531990.788645333
       },
       "runes": {
         "primaryStyle": {
@@ -829,14 +837,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 12693,
+    "totalGames": 13513,
     "patchesUsed": [
       "16.23",
       "16.22"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5146143543685496,
+    "winrate": 0.5157996003848146,
     "items": [
       {
         "itemId": 6655,
@@ -844,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 8264
+        "purchaseSamples": 8695
       },
       {
         "itemId": 3175,
@@ -852,7 +860,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 200
+        "purchaseSamples": 211
       },
       {
         "itemId": 4645,
@@ -860,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 7529
+        "purchaseSamples": 7922
       },
       {
         "itemId": 4646,
@@ -868,7 +876,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 3691
+        "purchaseSamples": 3876
       },
       {
         "itemId": 3157,
@@ -876,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 4237
+        "purchaseSamples": 4437
       },
       {
         "itemId": 3089,
@@ -884,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 2279
+        "purchaseSamples": 2383
       }
     ],
     "runes": {
@@ -938,15 +946,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 12693,
-      "games": 4766,
-      "confidencePct": 0.3754825494366974
+      "sampleGames": 13513,
+      "games": 5094,
+      "confidencePct": 0.37697032487234516
     },
     "position": {
       "role": "MIDDLE",
-      "games": 11510,
-      "sampleGames": 12693,
-      "confidencePct": 0.9067990230835894
+      "games": 12244,
+      "sampleGames": 13513,
+      "confidencePct": 0.9060904314363946
     },
     "skillOrder": {
       "order": [
@@ -954,9 +962,9 @@
         "W",
         "E"
       ],
-      "games": 12102,
-      "sampleGames": 12669,
-      "confidencePct": 0.9552450864314468
+      "games": 12676,
+      "sampleGames": 13267,
+      "confidencePct": 0.9554533805683274
     }
   }
 }

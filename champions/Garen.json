@@ -1,8 +1,22 @@
 {
   "championId": "Garen",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-11-30T22:53:14.828Z",
+  "generatedAt": "2026-12-01T23:51:06.618Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3181,
+        6665
+      ],
+      "names": [
+        "Hullbreaker",
+        "Jak'Sho, The Protean"
+      ],
+      "games": 7,
+      "wins": 4,
+      "winrate": 0.5714285714285714,
+      "score": 64110349.13601388
+    },
     {
       "itemIds": [
         2504,
@@ -15,7 +29,7 @@
       "games": 3,
       "wins": 1,
       "winrate": 0.3333333333333333,
-      "score": 57171179.67566521
+      "score": 58227371.12482031
     },
     {
       "itemIds": [
@@ -29,21 +43,7 @@
       "games": 3,
       "wins": 3,
       "winrate": 1,
-      "score": 51252387.92278046
-    },
-    {
-      "itemIds": [
-        3181,
-        6665
-      ],
-      "names": [
-        "Hullbreaker",
-        "Jak'Sho, The Protean"
-      ],
-      "games": 6,
-      "wins": 3,
-      "winrate": 0.5,
-      "score": 48530995.70925782
+      "score": 52361661.45149047
     },
     {
       "itemIds": [
@@ -57,7 +57,7 @@
       "games": 15,
       "wins": 10,
       "winrate": 0.6666666666666666,
-      "score": 40592588.95732181
+      "score": 42186387.69069373
     },
     {
       "itemIds": [
@@ -68,10 +68,10 @@
         "Mercurial Scimitar",
         "Gunmetal Greaves"
       ],
-      "games": 3,
+      "games": 4,
       "wins": 3,
-      "winrate": 1,
-      "score": 38491320.3078586
+      "winrate": 0.75,
+      "score": 39681472.7611168
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Garen-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 26144,
+      "totalGames": 28502,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -93,7 +93,159 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 15564
+          "purchaseSamples": 16560
+        },
+        {
+          "itemId": 3172,
+          "name": "Gunmetal Greaves",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 1
+        },
+        {
+          "itemId": 3181,
+          "name": "Hullbreaker",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 393
+        },
+        {
+          "itemId": 6665,
+          "name": "Jak'Sho, The Protean",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 88
+        },
+        {
+          "itemId": 3156,
+          "name": "Maw of Malmortius",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 112
+        },
+        {
+          "itemId": 3031,
+          "name": "Infinity Edge",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 1821
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3181,
+          6665
+        ],
+        "names": [
+          "Hullbreaker",
+          "Jak'Sho, The Protean"
+        ],
+        "games": 7,
+        "wins": 4,
+        "winrate": 0.5714285714285714,
+        "score": 64110349.13601388
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8230,
+          "name": "Stormraider's Surge"
+        },
+        "primaryPerks": [
+          {
+            "id": 8224,
+            "name": "Axiom Arcanist"
+          },
+          {
+            "id": 8234,
+            "name": "Celerity"
+          },
+          {
+            "id": 8236,
+            "name": "Gathering Storm"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8451,
+            "name": "Overgrowth"
+          },
+          {
+            "id": 8444,
+            "name": "Second Wind"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 7,
+        "games": 2,
+        "confidencePct": 0.2857142857142857
+      },
+      "position": {
+        "role": "MIDDLE",
+        "games": 6,
+        "sampleGames": 7,
+        "confidencePct": 0.8571428571428571
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 4,
+        "sampleGames": 6,
+        "confidencePct": 0.6666666666666666
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Garen-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 28502,
+      "patchesUsed": [
+        "16.23",
+        "16.22"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3006,
+          "name": "Berserker's Greaves",
+          "isBoots": true,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 16560
         },
         {
           "itemId": 3172,
@@ -109,7 +261,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 57
+          "purchaseSamples": 64
         },
         {
           "itemId": 3109,
@@ -125,7 +277,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 84
+          "purchaseSamples": 86
         },
         {
           "itemId": 6665,
@@ -133,7 +285,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 86
+          "purchaseSamples": 88
         }
       ],
       "seedPair": {
@@ -148,7 +300,7 @@
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 57171179.67566521
+        "score": 58227371.12482031
       },
       "runes": {
         "primaryStyle": {
@@ -228,10 +380,10 @@
       }
     },
     {
-      "id": "Garen-2",
-      "buildIndex": 1,
+      "id": "Garen-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 26144,
+      "totalGames": 28502,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -245,7 +397,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 15564
+          "purchaseSamples": 16560
         },
         {
           "itemId": 3078,
@@ -253,7 +405,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 376
+          "purchaseSamples": 396
         },
         {
           "itemId": 3172,
@@ -269,7 +421,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 76
+          "purchaseSamples": 82
         },
         {
           "itemId": 3156,
@@ -277,7 +429,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 100
+          "purchaseSamples": 112
         },
         {
           "itemId": 3026,
@@ -285,7 +437,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 229
+          "purchaseSamples": 243
         }
       ],
       "seedPair": {
@@ -300,7 +452,7 @@
         "games": 3,
         "wins": 3,
         "winrate": 1,
-        "score": 51252387.92278046
+        "score": 52361661.45149047
       },
       "runes": {
         "primaryStyle": {
@@ -380,162 +532,10 @@
       }
     },
     {
-      "id": "Garen-3",
-      "buildIndex": 2,
-      "rarityVariant": "normal",
-      "totalGames": 26144,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3006,
-          "name": "Berserker's Greaves",
-          "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 15564
-        },
-        {
-          "itemId": 3172,
-          "name": "Gunmetal Greaves",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 1
-        },
-        {
-          "itemId": 3181,
-          "name": "Hullbreaker",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 357
-        },
-        {
-          "itemId": 6665,
-          "name": "Jak'Sho, The Protean",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 86
-        },
-        {
-          "itemId": 3156,
-          "name": "Maw of Malmortius",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 100
-        },
-        {
-          "itemId": 3031,
-          "name": "Infinity Edge",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 1621
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3181,
-          6665
-        ],
-        "names": [
-          "Hullbreaker",
-          "Jak'Sho, The Protean"
-        ],
-        "games": 6,
-        "wins": 3,
-        "winrate": 0.5,
-        "score": 48530995.70925782
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8230,
-          "name": "Stormraider's Surge"
-        },
-        "primaryPerks": [
-          {
-            "id": 8224,
-            "name": "Axiom Arcanist"
-          },
-          {
-            "id": 8234,
-            "name": "Celerity"
-          },
-          {
-            "id": 8236,
-            "name": "Gathering Storm"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8451,
-            "name": "Overgrowth"
-          },
-          {
-            "id": 8444,
-            "name": "Second Wind"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 6,
-        "games": 2,
-        "confidencePct": 0.3333333333333333
-      },
-      "position": {
-        "role": "MIDDLE",
-        "games": 5,
-        "sampleGames": 6,
-        "confidencePct": 0.8333333333333334
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 4,
-        "sampleGames": 6,
-        "confidencePct": 0.6666666666666666
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
       "id": "Garen-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 26144,
+      "totalGames": 28502,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -549,7 +549,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 15564
+          "purchaseSamples": 16560
         },
         {
           "itemId": 3172,
@@ -565,7 +565,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 1437
+          "purchaseSamples": 1608
         },
         {
           "itemId": 3031,
@@ -573,23 +573,23 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 1621
-        },
-        {
-          "itemId": 6333,
-          "name": "Death's Dance",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 458
+          "purchaseSamples": 1821
         },
         {
           "itemId": 3139,
           "name": "Mercurial Scimitar",
           "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 36
+        },
+        {
+          "itemId": 3026,
+          "name": "Guardian Angel",
+          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 32
+          "purchaseSamples": 243
         }
       ],
       "seedPair": {
@@ -601,10 +601,10 @@
           "Mercurial Scimitar",
           "Gunmetal Greaves"
         ],
-        "games": 3,
+        "games": 4,
         "wins": 3,
-        "winrate": 1,
-        "score": 38491320.3078586
+        "winrate": 0.75,
+        "score": 39681472.7611168
       },
       "runes": {
         "primaryStyle": {
@@ -657,14 +657,14 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 3,
+        "sampleGames": 4,
         "games": 2,
-        "confidencePct": 0.6666666666666666
+        "confidencePct": 0.5
       },
       "position": {
         "role": "MIDDLE",
-        "games": 3,
-        "sampleGames": 3,
+        "games": 4,
+        "sampleGames": 4,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -673,8 +673,8 @@
           "Q",
           "W"
         ],
-        "games": 3,
-        "sampleGames": 3,
+        "games": 4,
+        "sampleGames": 4,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -687,7 +687,7 @@
       "id": "Garen-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 26144,
+      "totalGames": 28502,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -701,15 +701,15 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 15564
+          "purchaseSamples": 16560
         },
         {
           "itemId": 6696,
           "name": "Axiom Arc",
           "isBoots": false,
           "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 9
+          "medianPurchaseOrder": 2.5,
+          "purchaseSamples": 10
         },
         {
           "itemId": 3071,
@@ -717,7 +717,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 2168
+          "purchaseSamples": 2283
         },
         {
           "itemId": 2517,
@@ -725,7 +725,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 211
+          "purchaseSamples": 231
         },
         {
           "itemId": 6333,
@@ -733,7 +733,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 458
+          "purchaseSamples": 497
         },
         {
           "itemId": 3026,
@@ -741,7 +741,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 229
+          "purchaseSamples": 243
         }
       ],
       "seedPair": {
@@ -756,7 +756,7 @@
         "games": 6,
         "wins": 5,
         "winrate": 0.8333333333333334,
-        "score": 25770031.920921806
+        "score": 25116367.93976163
       },
       "runes": {
         "primaryStyle": {
@@ -837,14 +837,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 26144,
+    "totalGames": 28502,
     "patchesUsed": [
       "16.23",
       "16.22"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.49453029375764995,
+    "winrate": 0.4927724370219634,
     "items": [
       {
         "itemId": 3006,
@@ -852,7 +852,7 @@
         "isBoots": true,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 15564
+        "purchaseSamples": 16560
       },
       {
         "itemId": 6631,
@@ -860,7 +860,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 24443
+        "purchaseSamples": 26150
       },
       {
         "itemId": 3046,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 11627
+        "purchaseSamples": 12485
       },
       {
         "itemId": 3142,
@@ -876,7 +876,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 8270
+        "purchaseSamples": 8847
       },
       {
         "itemId": 3033,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 7360
+        "purchaseSamples": 7926
       },
       {
         "itemId": 3742,
@@ -892,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 4840
+        "purchaseSamples": 5137
       }
     ],
     "runes": {
@@ -946,15 +946,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 26144,
-      "games": 8512,
-      "confidencePct": 0.32558139534883723
+      "sampleGames": 28502,
+      "games": 9091,
+      "confidencePct": 0.3189600729773349
     },
     "position": {
       "role": "TOP",
-      "games": 23110,
-      "sampleGames": 26144,
-      "confidencePct": 0.8839504283965728
+      "games": 25222,
+      "sampleGames": 28502,
+      "confidencePct": 0.8849203564662129
     },
     "skillOrder": {
       "order": [
@@ -962,9 +962,9 @@
         "Q",
         "W"
       ],
-      "games": 24264,
-      "sampleGames": 26054,
-      "confidencePct": 0.9312965379596223
+      "games": 25986,
+      "sampleGames": 27874,
+      "confidencePct": 0.9322666283992251
     }
   }
 }
