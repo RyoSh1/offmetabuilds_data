@@ -1,21 +1,21 @@
 {
   "championId": "Cassiopeia",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-02T23:11:43.962Z",
+  "generatedAt": "2026-12-05T00:54:35.979Z",
   "corePairs": [
     {
       "itemIds": [
-        4629,
-        4645
+        3165,
+        4633
       ],
       "names": [
-        "Cosmic Drive",
-        "Shadowflame"
+        "Morellonomicon",
+        "Riftmaker"
       ],
-      "games": 32,
-      "wins": 16,
-      "winrate": 0.5,
-      "score": 32115755.471004825
+      "games": 3,
+      "wins": 3,
+      "winrate": 1,
+      "score": 21057352.553514335
     },
     {
       "itemIds": [
@@ -26,38 +26,10 @@
         "Void Staff",
         "Shadowflame"
       ],
-      "games": 39,
-      "wins": 18,
-      "winrate": 0.46153846153846156,
-      "score": 30430096.061569322
-    },
-    {
-      "itemIds": [
-        3135,
-        4401
-      ],
-      "names": [
-        "Void Staff",
-        "Force of Nature"
-      ],
-      "games": 6,
-      "wins": 4,
-      "winrate": 0.6666666666666666,
-      "score": 27079811.193777554
-    },
-    {
-      "itemIds": [
-        2065,
-        4629
-      ],
-      "names": [
-        "Shurelya's Battlesong",
-        "Cosmic Drive"
-      ],
-      "games": 6,
-      "wins": 4,
-      "winrate": 0.6666666666666666,
-      "score": 23236343.81324143
+      "games": 31,
+      "wins": 15,
+      "winrate": 0.4838709677419355,
+      "score": 20565514.99912006
     },
     {
       "itemIds": [
@@ -68,10 +40,38 @@
         "Rabadon's Deathcap",
         "Shadowflame"
       ],
-      "games": 69,
-      "wins": 35,
-      "winrate": 0.5072463768115942,
-      "score": 23104963.67031236
+      "games": 54,
+      "wins": 31,
+      "winrate": 0.5740740740740741,
+      "score": 15501497.842127891
+    },
+    {
+      "itemIds": [
+        3041,
+        4629
+      ],
+      "names": [
+        "Mejai's Soulstealer",
+        "Cosmic Drive"
+      ],
+      "games": 20,
+      "wins": 20,
+      "winrate": 1,
+      "score": 15331568.144747902
+    },
+    {
+      "itemIds": [
+        3102,
+        4629
+      ],
+      "names": [
+        "Banshee's Veil",
+        "Cosmic Drive"
+      ],
+      "games": 12,
+      "wins": 8,
+      "winrate": 0.6666666666666666,
+      "score": 14941277.663682982
     }
   ],
   "builds": [
@@ -79,10 +79,9 @@
       "id": "Cassiopeia-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 21887,
+      "totalGames": 12354,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -93,23 +92,23 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 21
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 4633,
+          "name": "Riftmaker",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 97
         },
         {
           "itemId": 4629,
           "name": "Cosmic Drive",
           "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 609
-        },
-        {
-          "itemId": 4645,
-          "name": "Shadowflame",
-          "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 280
+          "purchaseSamples": 337
         },
         {
           "itemId": 3135,
@@ -117,7 +116,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 726
+          "purchaseSamples": 404
         },
         {
           "itemId": 3089,
@@ -125,30 +124,332 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 1604
+          "purchaseSamples": 941
+        },
+        {
+          "itemId": 3165,
+          "name": "Morellonomicon",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 106
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3165,
+          4633
+        ],
+        "names": [
+          "Morellonomicon",
+          "Riftmaker"
+        ],
+        "games": 3,
+        "wins": 3,
+        "winrate": 1,
+        "score": 21057352.553514335
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8010,
+          "name": "Conqueror"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
+          },
+          {
+            "id": 8299,
+            "name": "Last Stand"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8429,
+            "name": "Conditioning"
+          },
+          {
+            "id": 8451,
+            "name": "Overgrowth"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5007,
+            "name": "Ability Haste"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
+      },
+      "position": {
+        "role": "TOP",
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
+      "skillOrder": {
+        "order": [
+          "E",
+          "Q",
+          "W"
+        ],
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Cassiopeia-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 12354,
+      "patchesUsed": [
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3170,
+          "name": "Swiftmarch",
+          "isBoots": true,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 4645,
+          "name": "Shadowflame",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 193
+        },
+        {
+          "itemId": 4629,
+          "name": "Cosmic Drive",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 337
+        },
+        {
+          "itemId": 3135,
+          "name": "Void Staff",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 404
+        },
+        {
+          "itemId": 3089,
+          "name": "Rabadon's Deathcap",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 941
+        },
+        {
+          "itemId": 3102,
+          "name": "Banshee's Veil",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 170
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3135,
+          4645
+        ],
+        "names": [
+          "Void Staff",
+          "Shadowflame"
+        ],
+        "games": 31,
+        "wins": 15,
+        "winrate": 0.4838709677419355,
+        "score": 20565514.99912006
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8992,
+          "name": "Deathfire Touch"
+        },
+        "primaryPerks": [
+          {
+            "id": 8226,
+            "name": "Manaflow Band"
+          },
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          },
+          {
+            "id": 8236,
+            "name": "Gathering Storm"
+          }
+        ],
+        "subStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 31,
+        "games": 5,
+        "confidencePct": 0.16129032258064516
+      },
+      "position": {
+        "role": "BOTTOM",
+        "games": 29,
+        "sampleGames": 31,
+        "confidencePct": 0.9354838709677419
+      },
+      "skillOrder": {
+        "order": [
+          "E",
+          "Q",
+          "W"
+        ],
+        "games": 25,
+        "sampleGames": 31,
+        "confidencePct": 0.8064516129032258
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Cassiopeia-3",
+      "buildIndex": 2,
+      "rarityVariant": "normal",
+      "totalGames": 12354,
+      "patchesUsed": [
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3170,
+          "name": "Swiftmarch",
+          "isBoots": true,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 4629,
+          "name": "Cosmic Drive",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 337
+        },
+        {
+          "itemId": 2065,
+          "name": "Shurelya's Battlesong",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 30
         },
         {
           "itemId": 3041,
           "name": "Mejai's Soulstealer",
           "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 528
+        },
+        {
+          "itemId": 3135,
+          "name": "Void Staff",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 404
+        },
+        {
+          "itemId": 3089,
+          "name": "Rabadon's Deathcap",
+          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 932
+          "purchaseSamples": 941
         }
       ],
       "seedPair": {
         "itemIds": [
-          4629,
-          4645
+          3041,
+          4629
         ],
         "names": [
-          "Cosmic Drive",
-          "Shadowflame"
+          "Mejai's Soulstealer",
+          "Cosmic Drive"
         ],
-        "games": 32,
-        "wins": 16,
-        "winrate": 0.5,
-        "score": 32115755.471004825
+        "games": 20,
+        "wins": 20,
+        "winrate": 1,
+        "score": 15331568.144747902
       },
       "runes": {
         "primaryStyle": {
@@ -189,6 +490,157 @@
         ],
         "statPerks": [
           {
+            "id": 5007,
+            "name": "Ability Haste"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 20,
+        "games": 7,
+        "confidencePct": 0.35
+      },
+      "position": {
+        "role": "BOTTOM",
+        "games": 10,
+        "sampleGames": 20,
+        "confidencePct": 0.5
+      },
+      "skillOrder": {
+        "order": [
+          "E",
+          "Q",
+          "W"
+        ],
+        "games": 18,
+        "sampleGames": 19,
+        "confidencePct": 0.9473684210526315
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Cassiopeia-4",
+      "buildIndex": 3,
+      "rarityVariant": "normal",
+      "totalGames": 12354,
+      "patchesUsed": [
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3170,
+          "name": "Swiftmarch",
+          "isBoots": true,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 4633,
+          "name": "Riftmaker",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 97
+        },
+        {
+          "itemId": 4629,
+          "name": "Cosmic Drive",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 337
+        },
+        {
+          "itemId": 3102,
+          "name": "Banshee's Veil",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 170
+        },
+        {
+          "itemId": 3041,
+          "name": "Mejai's Soulstealer",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 528
+        },
+        {
+          "itemId": 3165,
+          "name": "Morellonomicon",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 106
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3102,
+          3165
+        ],
+        "names": [
+          "Banshee's Veil",
+          "Morellonomicon"
+        ],
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 10497017.522293976
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8992,
+          "name": "Deathfire Touch"
+        },
+        "primaryPerks": [
+          {
+            "id": 8226,
+            "name": "Manaflow Band"
+          },
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          },
+          {
+            "id": 8237,
+            "name": "Scorch"
+          }
+        ],
+        "subStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          },
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          }
+        ],
+        "statPerks": [
+          {
             "id": 5008,
             "name": "Adaptive Force"
           },
@@ -201,15 +653,15 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 32,
-        "games": 28,
-        "confidencePct": 0.875
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
       },
       "position": {
         "role": "BOTTOM",
-        "games": 22,
-        "sampleGames": 32,
-        "confidencePct": 0.6875
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
       },
       "skillOrder": {
         "order": [
@@ -217,8 +669,8 @@
           "Q",
           "W"
         ],
-        "games": 32,
-        "sampleGames": 32,
+        "games": 2,
+        "sampleGames": 2,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -228,13 +680,12 @@
       }
     },
     {
-      "id": "Cassiopeia-2",
-      "buildIndex": 1,
+      "id": "Cassiopeia-5",
+      "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 21887,
+      "totalGames": 12354,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -245,7 +696,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 3684
+          "purchaseSamples": 2085
         },
         {
           "itemId": 3170,
@@ -253,39 +704,39 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 21
-        },
-        {
-          "itemId": 4629,
-          "name": "Cosmic Drive",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 609
+          "purchaseSamples": 6
         },
         {
           "itemId": 3135,
           "name": "Void Staff",
           "isBoots": false,
-          "order": 4,
+          "order": 3,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 726
+          "purchaseSamples": 404
         },
         {
           "itemId": 4401,
           "name": "Force of Nature",
           "isBoots": false,
-          "order": 5,
+          "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 32
+          "purchaseSamples": 21
         },
         {
           "itemId": 3089,
           "name": "Rabadon's Deathcap",
           "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 941
+        },
+        {
+          "itemId": 3157,
+          "name": "Zhonya's Hourglass",
+          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 1604
+          "purchaseSamples": 1818
         }
       ],
       "seedPair": {
@@ -297,10 +748,10 @@
           "Void Staff",
           "Force of Nature"
         ],
-        "games": 6,
-        "wins": 4,
-        "winrate": 0.6666666666666666,
-        "score": 27079811.193777554
+        "games": 4,
+        "wins": 2,
+        "winrate": 0.5,
+        "score": 10042867.398114271
       },
       "runes": {
         "primaryStyle": {
@@ -353,14 +804,14 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 6,
+        "sampleGames": 4,
         "games": 2,
-        "confidencePct": 0.3333333333333333
+        "confidencePct": 0.5
       },
       "position": {
-        "role": "BOTTOM",
-        "games": 3,
-        "sampleGames": 6,
+        "role": "TOP",
+        "games": 2,
+        "sampleGames": 4,
         "confidencePct": 0.5
       },
       "skillOrder": {
@@ -369,465 +820,9 @@
           "Q",
           "W"
         ],
-        "games": 4,
-        "sampleGames": 6,
-        "confidencePct": 0.6666666666666666
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Cassiopeia-3",
-      "buildIndex": 2,
-      "rarityVariant": "normal",
-      "totalGames": 21887,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3170,
-          "name": "Swiftmarch",
-          "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 21
-        },
-        {
-          "itemId": 4633,
-          "name": "Riftmaker",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 180
-        },
-        {
-          "itemId": 8010,
-          "name": "Bloodletter's Curse",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 2204
-        },
-        {
-          "itemId": 3102,
-          "name": "Banshee's Veil",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 332
-        },
-        {
-          "itemId": 3041,
-          "name": "Mejai's Soulstealer",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 932
-        },
-        {
-          "itemId": 3165,
-          "name": "Morellonomicon",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5.5,
-          "purchaseSamples": 214
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3165,
-          4633
-        ],
-        "names": [
-          "Morellonomicon",
-          "Riftmaker"
-        ],
-        "games": 4,
-        "wins": 3,
-        "winrate": 0.75,
-        "score": 18784429.5387457
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8010,
-          "name": "Conqueror"
-        },
-        "primaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 9105,
-            "name": "Legend: Haste"
-          },
-          {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5007,
-            "name": "Ability Haste"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5013,
-            "name": "Tenacity/Slow Resist"
-          }
-        ],
-        "sampleGames": 4,
-        "games": 1,
-        "confidencePct": 0.25
-      },
-      "position": {
-        "role": "TOP",
         "games": 3,
         "sampleGames": 4,
         "confidencePct": 0.75
-      },
-      "skillOrder": {
-        "order": [
-          "E",
-          "Q",
-          "W"
-        ],
-        "games": 3,
-        "sampleGames": 4,
-        "confidencePct": 0.75
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Cassiopeia-4",
-      "buildIndex": 3,
-      "rarityVariant": "normal",
-      "totalGames": 21887,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3170,
-          "name": "Swiftmarch",
-          "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 21
-        },
-        {
-          "itemId": 4633,
-          "name": "Riftmaker",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 180
-        },
-        {
-          "itemId": 4645,
-          "name": "Shadowflame",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 280
-        },
-        {
-          "itemId": 3041,
-          "name": "Mejai's Soulstealer",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 932
-        },
-        {
-          "itemId": 3135,
-          "name": "Void Staff",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 726
-        },
-        {
-          "itemId": 3165,
-          "name": "Morellonomicon",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5.5,
-          "purchaseSamples": 214
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3041,
-          4633
-        ],
-        "names": [
-          "Mejai's Soulstealer",
-          "Riftmaker"
-        ],
-        "games": 9,
-        "wins": 9,
-        "winrate": 1,
-        "score": 17687205.99194449
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8010,
-          "name": "Conqueror"
-        },
-        "primaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 9105,
-            "name": "Legend: Haste"
-          },
-          {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 9,
-        "games": 2,
-        "confidencePct": 0.2222222222222222
-      },
-      "position": {
-        "role": "TOP",
-        "games": 4,
-        "sampleGames": 9,
-        "confidencePct": 0.4444444444444444
-      },
-      "skillOrder": {
-        "order": [
-          "E",
-          "Q",
-          "W"
-        ],
-        "games": 9,
-        "sampleGames": 9,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Cassiopeia-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 21887,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 2503,
-          "name": "Blackfire Torch",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 3684
-        },
-        {
-          "itemId": 3170,
-          "name": "Swiftmarch",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 21
-        },
-        {
-          "itemId": 4645,
-          "name": "Shadowflame",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 280
-        },
-        {
-          "itemId": 4629,
-          "name": "Cosmic Drive",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 609
-        },
-        {
-          "itemId": 3137,
-          "name": "Cryptbloom",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 402
-        },
-        {
-          "itemId": 3089,
-          "name": "Rabadon's Deathcap",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 1604
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3137,
-          4645
-        ],
-        "names": [
-          "Cryptbloom",
-          "Shadowflame"
-        ],
-        "games": 13,
-        "wins": 5,
-        "winrate": 0.38461538461538464,
-        "score": 14697542.606023064
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8992,
-          "name": "Deathfire Touch"
-        },
-        "primaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          },
-          {
-            "id": 8237,
-            "name": "Scorch"
-          }
-        ],
-        "subStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          },
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 13,
-        "games": 3,
-        "confidencePct": 0.23076923076923078
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 9,
-        "sampleGames": 13,
-        "confidencePct": 0.6923076923076923
-      },
-      "skillOrder": {
-        "order": [
-          "E",
-          "Q",
-          "W"
-        ],
-        "games": 13,
-        "sampleGames": 13,
-        "confidencePct": 1
       },
       "asWholeSet": {
         "games": 0,
@@ -837,14 +832,13 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 21887,
+    "totalGames": 12354,
     "patchesUsed": [
-      "16.23",
-      "16.22"
+      "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.4976470050715036,
+    "winrate": 0.4910960012951271,
     "items": [
       {
         "itemId": 6657,
@@ -852,7 +846,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 13654
+        "purchaseSamples": 7401
       },
       {
         "itemId": 3170,
@@ -860,7 +854,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 21
+        "purchaseSamples": 6
       },
       {
         "itemId": 3116,
@@ -868,7 +862,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 13503
+        "purchaseSamples": 7390
       },
       {
         "itemId": 6653,
@@ -876,7 +870,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 5185
+        "purchaseSamples": 2835
       },
       {
         "itemId": 3157,
@@ -884,7 +878,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 5,
-        "purchaseSamples": 3411
+        "purchaseSamples": 1818
       },
       {
         "itemId": 3040,
@@ -924,12 +918,12 @@
       },
       "secondaryPerks": [
         {
-          "id": 8014,
-          "name": "Coup de Grace"
-        },
-        {
           "id": 8009,
           "name": "Presence of Mind"
+        },
+        {
+          "id": 8014,
+          "name": "Coup de Grace"
         }
       ],
       "statPerks": [
@@ -946,15 +940,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 21887,
-      "games": 4270,
-      "confidencePct": 0.19509297756659205
+      "sampleGames": 12354,
+      "games": 2527,
+      "confidencePct": 0.20454913388376234
     },
     "position": {
       "role": "MIDDLE",
-      "games": 13038,
-      "sampleGames": 21887,
-      "confidencePct": 0.5956960752958377
+      "games": 7258,
+      "sampleGames": 12354,
+      "confidencePct": 0.5875020236360693
     },
     "skillOrder": {
       "order": [
@@ -962,9 +956,9 @@
         "Q",
         "W"
       ],
-      "games": 21016,
-      "sampleGames": 21716,
-      "confidencePct": 0.9677657027076809
+      "games": 11666,
+      "sampleGames": 12009,
+      "confidencePct": 0.9714380881005912
     }
   }
 }

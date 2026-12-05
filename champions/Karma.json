@@ -1,7 +1,7 @@
 {
   "championId": "Karma",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-02T23:11:43.962Z",
+  "generatedAt": "2026-12-05T00:54:35.979Z",
   "corePairs": [
     {
       "itemIds": [
@@ -12,52 +12,24 @@
         "Rabadon's Deathcap",
         "Shadowflame"
       ],
-      "games": 49,
-      "wins": 26,
-      "winrate": 0.5306122448979592,
-      "score": 1837252700.6440744
+      "games": 34,
+      "wins": 20,
+      "winrate": 0.5882352941176471,
+      "score": 1492555134.732358
     },
     {
       "itemIds": [
-        3089,
-        4646
+        4645,
+        6655
       ],
       "names": [
-        "Rabadon's Deathcap",
-        "Stormsurge"
+        "Shadowflame",
+        "Luden's Echo"
       ],
       "games": 38,
-      "wins": 19,
-      "winrate": 0.5,
-      "score": 1782017816.0703285
-    },
-    {
-      "itemIds": [
-        3089,
-        3135
-      ],
-      "names": [
-        "Rabadon's Deathcap",
-        "Void Staff"
-      ],
-      "games": 12,
-      "wins": 7,
-      "winrate": 0.5833333333333334,
-      "score": 1731984765.3232324
-    },
-    {
-      "itemIds": [
-        3135,
-        4646
-      ],
-      "names": [
-        "Void Staff",
-        "Stormsurge"
-      ],
-      "games": 9,
-      "wins": 6,
-      "winrate": 0.6666666666666666,
-      "score": 1537318978.082133
+      "wins": 20,
+      "winrate": 0.5263157894736842,
+      "score": 1241105880.3702888
     },
     {
       "itemIds": [
@@ -68,10 +40,38 @@
         "Shadowflame",
         "Stormsurge"
       ],
-      "games": 41,
-      "wins": 21,
-      "winrate": 0.5121951219512195,
-      "score": 1536673322.5808055
+      "games": 25,
+      "wins": 16,
+      "winrate": 0.64,
+      "score": 1234988570.6824477
+    },
+    {
+      "itemIds": [
+        3089,
+        4646
+      ],
+      "names": [
+        "Rabadon's Deathcap",
+        "Stormsurge"
+      ],
+      "games": 24,
+      "wins": 11,
+      "winrate": 0.4583333333333333,
+      "score": 1093450619.5353248
+    },
+    {
+      "itemIds": [
+        3135,
+        4646
+      ],
+      "names": [
+        "Void Staff",
+        "Stormsurge"
+      ],
+      "games": 6,
+      "wins": 4,
+      "winrate": 0.6666666666666666,
+      "score": 1089301445.0153694
     }
   ],
   "builds": [
@@ -79,61 +79,60 @@
       "id": "Karma-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 52119,
+      "totalGames": 31946,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
       "items": [
         {
+          "itemId": 6655,
+          "name": "Luden's Echo",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 177
+        },
+        {
           "itemId": 3158,
           "name": "Ionian Boots of Lucidity",
           "isBoots": true,
-          "order": 1,
+          "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 45633
+          "purchaseSamples": 27176
         },
         {
           "itemId": 4645,
           "name": "Shadowflame",
           "isBoots": false,
-          "order": 2,
+          "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 331
+          "purchaseSamples": 197
         },
         {
           "itemId": 4646,
           "name": "Stormsurge",
           "isBoots": false,
-          "order": 3,
+          "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 216
+          "purchaseSamples": 126
         },
         {
           "itemId": 4628,
           "name": "Horizon Focus",
           "isBoots": false,
-          "order": 4,
+          "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 656
+          "purchaseSamples": 425
         },
         {
           "itemId": 3089,
           "name": "Rabadon's Deathcap",
           "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 225
-        },
-        {
-          "itemId": 3135,
-          "name": "Void Staff",
-          "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 39
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 130
         }
       ],
       "seedPair": {
@@ -145,10 +144,10 @@
           "Rabadon's Deathcap",
           "Shadowflame"
         ],
-        "games": 49,
-        "wins": 26,
-        "winrate": 0.5306122448979592,
-        "score": 1837252700.6440744
+        "games": 34,
+        "wins": 20,
+        "winrate": 0.5882352941176471,
+        "score": 1492555134.732358
       },
       "runes": {
         "primaryStyle": {
@@ -161,12 +160,12 @@
         },
         "primaryPerks": [
           {
-            "id": 8226,
-            "name": "Manaflow Band"
+            "id": 8224,
+            "name": "Axiom Arcanist"
           },
           {
-            "id": 8233,
-            "name": "Absolute Focus"
+            "id": 8210,
+            "name": "Transcendence"
           },
           {
             "id": 8237,
@@ -174,17 +173,17 @@
           }
         ],
         "subStyle": {
-          "id": 8100,
-          "name": "Domination"
+          "id": 8400,
+          "name": "Resolve"
         },
         "secondaryPerks": [
           {
-            "id": 8137,
-            "name": "Sixth Sense"
+            "id": 8473,
+            "name": "Bone Plating"
           },
           {
-            "id": 8106,
-            "name": "Ultimate Hunter"
+            "id": 8453,
+            "name": "Revitalize"
           }
         ],
         "statPerks": [
@@ -197,19 +196,19 @@
             "name": "Adaptive Force"
           },
           {
-            "id": 5011,
-            "name": "Health"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 49,
-        "games": 5,
-        "confidencePct": 0.10204081632653061
+        "sampleGames": 34,
+        "games": 4,
+        "confidencePct": 0.11764705882352941
       },
       "position": {
         "role": "MIDDLE",
-        "games": 25,
-        "sampleGames": 49,
-        "confidencePct": 0.5102040816326531
+        "games": 14,
+        "sampleGames": 34,
+        "confidencePct": 0.4117647058823529
       },
       "skillOrder": {
         "order": [
@@ -217,9 +216,9 @@
           "E",
           "W"
         ],
-        "games": 38,
-        "sampleGames": 48,
-        "confidencePct": 0.7916666666666666
+        "games": 27,
+        "sampleGames": 33,
+        "confidencePct": 0.8181818181818182
       },
       "asWholeSet": {
         "games": 0,
@@ -231,21 +230,20 @@
       "id": "Karma-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 52119,
+      "totalGames": 31946,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 6655,
-          "name": "Luden's Echo",
+          "itemId": 2503,
+          "name": "Blackfire Torch",
           "isBoots": false,
           "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 322
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 68
         },
         {
           "itemId": 3158,
@@ -253,23 +251,23 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 45633
+          "purchaseSamples": 27176
+        },
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 98
         },
         {
           "itemId": 4645,
           "name": "Shadowflame",
           "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 331
-        },
-        {
-          "itemId": 4628,
-          "name": "Horizon Focus",
-          "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 656
+          "purchaseSamples": 197
         },
         {
           "itemId": 3137,
@@ -277,7 +275,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 140
+          "purchaseSamples": 59
         },
         {
           "itemId": 3089,
@@ -285,174 +283,22 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 225
+          "purchaseSamples": 130
         }
       ],
       "seedPair": {
         "itemIds": [
-          3137,
-          6655
+          2503,
+          6653
         ],
         "names": [
-          "Cryptbloom",
-          "Luden's Echo"
-        ],
-        "games": 24,
-        "wins": 15,
-        "winrate": 0.625,
-        "score": 1448377665.5094647
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8214,
-          "name": "Summon Aery"
-        },
-        "primaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          },
-          {
-            "id": 8236,
-            "name": "Gathering Storm"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8453,
-            "name": "Revitalize"
-          },
-          {
-            "id": 8473,
-            "name": "Bone Plating"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5007,
-            "name": "Ability Haste"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 24,
-        "games": 5,
-        "confidencePct": 0.20833333333333334
-      },
-      "position": {
-        "role": "MIDDLE",
-        "games": 18,
-        "sampleGames": 24,
-        "confidencePct": 0.75
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 21,
-        "sampleGames": 23,
-        "confidencePct": 0.9130434782608695
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Karma-3",
-      "buildIndex": 2,
-      "rarityVariant": "normal",
-      "totalGames": 52119,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6657,
-          "name": "Rod of Ages",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 150
-        },
-        {
-          "itemId": 3158,
-          "name": "Ionian Boots of Lucidity",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 45633
-        },
-        {
-          "itemId": 3110,
-          "name": "Frozen Heart",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 171
-        },
-        {
-          "itemId": 3065,
-          "name": "Spirit Visage",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 104
-        },
-        {
-          "itemId": 6653,
-          "name": "Liandry's Torment",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 171
-        },
-        {
-          "itemId": 3121,
-          "name": "Fimbulwinter",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3110,
-          3121
-        ],
-        "names": [
-          "Frozen Heart",
-          "Fimbulwinter"
+          "Blackfire Torch",
+          "Liandry's Torment"
         ],
         "games": 11,
-        "wins": 6,
-        "winrate": 0.5454545454545454,
-        "score": 1315552181.4009733
+        "wins": 5,
+        "winrate": 0.45454545454545453,
+        "score": 873634699.2492524
       },
       "runes": {
         "primaryStyle": {
@@ -460,21 +306,21 @@
           "name": "Sorcery"
         },
         "keystone": {
-          "id": 8214,
-          "name": "Summon Aery"
+          "id": 8992,
+          "name": "Deathfire Touch"
         },
         "primaryPerks": [
           {
-            "id": 8226,
-            "name": "Manaflow Band"
+            "id": 8224,
+            "name": "Axiom Arcanist"
           },
           {
             "id": 8210,
             "name": "Transcendence"
           },
           {
-            "id": 8236,
-            "name": "Gathering Storm"
+            "id": 8237,
+            "name": "Scorch"
           }
         ],
         "subStyle": {
@@ -483,8 +329,8 @@
         },
         "secondaryPerks": [
           {
-            "id": 8463,
-            "name": "Font of Life"
+            "id": 8444,
+            "name": "Second Wind"
           },
           {
             "id": 8453,
@@ -493,8 +339,8 @@
         ],
         "statPerks": [
           {
-            "id": 5007,
-            "name": "Ability Haste"
+            "id": 5008,
+            "name": "Adaptive Force"
           },
           {
             "id": 5008,
@@ -510,10 +356,10 @@
         "confidencePct": 0.18181818181818182
       },
       "position": {
-        "role": "TOP",
-        "games": 9,
+        "role": "MIDDLE",
+        "games": 6,
         "sampleGames": 11,
-        "confidencePct": 0.8181818181818182
+        "confidencePct": 0.5454545454545454
       },
       "skillOrder": {
         "order": [
@@ -532,165 +378,12 @@
       }
     },
     {
-      "id": "Karma-4",
-      "buildIndex": 3,
+      "id": "Karma-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 52119,
+      "totalGames": 31946,
       "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3158,
-          "name": "Ionian Boots of Lucidity",
-          "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 45633
-        },
-        {
-          "itemId": 4629,
-          "name": "Cosmic Drive",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 448
-        },
-        {
-          "itemId": 4628,
-          "name": "Horizon Focus",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 656
-        },
-        {
-          "itemId": 8010,
-          "name": "Bloodletter's Curse",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 52
-        },
-        {
-          "itemId": 3143,
-          "name": "Randuin's Omen",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 50
-        },
-        {
-          "itemId": 3040,
-          "name": "Seraph's Embrace",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3040,
-          8010
-        ],
-        "names": [
-          "Seraph's Embrace",
-          "Bloodletter's Curse"
-        ],
-        "games": 9,
-        "wins": 7,
-        "winrate": 0.7777777777777778,
-        "score": 1244688900.0053732
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8229,
-          "name": "Arcane Comet"
-        },
-        "primaryPerks": [
-          {
-            "id": 8224,
-            "name": "Axiom Arcanist"
-          },
-          {
-            "id": 8234,
-            "name": "Celerity"
-          },
-          {
-            "id": 8236,
-            "name": "Gathering Storm"
-          }
-        ],
-        "subStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 9105,
-            "name": "Legend: Haste"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5007,
-            "name": "Ability Haste"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 9,
-        "games": 9,
-        "confidencePct": 1
-      },
-      "position": {
-        "role": "TOP",
-        "games": 9,
-        "sampleGames": 9,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 9,
-        "sampleGames": 9,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Karma-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 52119,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -701,7 +394,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 150
+          "purchaseSamples": 100
         },
         {
           "itemId": 3118,
@@ -709,7 +402,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 4799
+          "purchaseSamples": 2819
         },
         {
           "itemId": 3158,
@@ -717,7 +410,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 45633
+          "purchaseSamples": 27176
         },
         {
           "itemId": 3003,
@@ -725,7 +418,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 217
+          "purchaseSamples": 141
         },
         {
           "itemId": 3121,
@@ -756,7 +449,7 @@
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 1180241567.76402
+        "score": 870089958.9997882
       },
       "runes": {
         "primaryStyle": {
@@ -834,17 +527,318 @@
         "wins": 0,
         "winrate": null
       }
+    },
+    {
+      "id": "Karma-4",
+      "buildIndex": 3,
+      "rarityVariant": "normal",
+      "totalGames": 31946,
+      "patchesUsed": [
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 2503,
+          "name": "Blackfire Torch",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 68
+        },
+        {
+          "itemId": 3158,
+          "name": "Ionian Boots of Lucidity",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 27176
+        },
+        {
+          "itemId": 4629,
+          "name": "Cosmic Drive",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 271
+        },
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 98
+        },
+        {
+          "itemId": 8010,
+          "name": "Bloodletter's Curse",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 33
+        },
+        {
+          "itemId": 3040,
+          "name": "Seraph's Embrace",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3040,
+          8010
+        ],
+        "names": [
+          "Seraph's Embrace",
+          "Bloodletter's Curse"
+        ],
+        "games": 4,
+        "wins": 4,
+        "winrate": 1,
+        "score": 633887365.8157308
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8229,
+          "name": "Arcane Comet"
+        },
+        "primaryPerks": [
+          {
+            "id": 8224,
+            "name": "Axiom Arcanist"
+          },
+          {
+            "id": 8234,
+            "name": "Celerity"
+          },
+          {
+            "id": 8236,
+            "name": "Gathering Storm"
+          }
+        ],
+        "subStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5007,
+            "name": "Ability Haste"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 3,
+        "confidencePct": 0.75
+      },
+      "position": {
+        "role": "TOP",
+        "games": 3,
+        "sampleGames": 4,
+        "confidencePct": 0.75
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Karma-5",
+      "buildIndex": 4,
+      "rarityVariant": "normal",
+      "totalGames": 31946,
+      "patchesUsed": [
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6657,
+          "name": "Rod of Ages",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 100
+        },
+        {
+          "itemId": 3158,
+          "name": "Ionian Boots of Lucidity",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 27176
+        },
+        {
+          "itemId": 3110,
+          "name": "Frozen Heart",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 95
+        },
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 98
+        },
+        {
+          "itemId": 3065,
+          "name": "Spirit Visage",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 56
+        },
+        {
+          "itemId": 3121,
+          "name": "Fimbulwinter",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3110,
+          3121
+        ],
+        "names": [
+          "Frozen Heart",
+          "Fimbulwinter"
+        ],
+        "games": 4,
+        "wins": 3,
+        "winrate": 0.75,
+        "score": 614817641.5833719
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8992,
+          "name": "Deathfire Touch"
+        },
+        "primaryPerks": [
+          {
+            "id": 8224,
+            "name": "Axiom Arcanist"
+          },
+          {
+            "id": 8233,
+            "name": "Absolute Focus"
+          },
+          {
+            "id": 8232,
+            "name": "Waterwalking"
+          }
+        ],
+        "subStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8126,
+            "name": "Cheap Shot"
+          },
+          {
+            "id": 8106,
+            "name": "Ultimate Hunter"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 2,
+        "confidencePct": 0.5
+      },
+      "position": {
+        "role": "TOP",
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
     }
   ],
   "metaBuild": {
-    "totalGames": 52119,
+    "totalGames": 31946,
     "patchesUsed": [
-      "16.23",
-      "16.22"
+      "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.4808802931752336,
+    "winrate": 0.48297126400801355,
     "items": [
       {
         "itemId": 6620,
@@ -852,7 +846,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 30949
+        "purchaseSamples": 19001
       },
       {
         "itemId": 3158,
@@ -860,7 +854,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 45633
+        "purchaseSamples": 27176
       },
       {
         "itemId": 6617,
@@ -868,7 +862,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 28472
+        "purchaseSamples": 16981
       },
       {
         "itemId": 3222,
@@ -876,7 +870,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 12308
+        "purchaseSamples": 7265
       },
       {
         "itemId": 3107,
@@ -884,7 +878,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 9286
+        "purchaseSamples": 5465
       },
       {
         "itemId": 2065,
@@ -892,7 +886,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 8046
+        "purchaseSamples": 4560
       }
     ],
     "runes": {
@@ -946,15 +940,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 52119,
-      "games": 13142,
-      "confidencePct": 0.2521537251290316
+      "sampleGames": 31946,
+      "games": 7867,
+      "confidencePct": 0.24625931258999562
     },
     "position": {
       "role": "UTILITY",
-      "games": 49533,
-      "sampleGames": 52119,
-      "confidencePct": 0.9503827778737121
+      "games": 30294,
+      "sampleGames": 31946,
+      "confidencePct": 0.9482877355537469
     },
     "skillOrder": {
       "order": [
@@ -962,9 +956,9 @@
         "E",
         "W"
       ],
-      "games": 25694,
-      "sampleGames": 51657,
-      "confidencePct": 0.497396287047254
+      "games": 15239,
+      "sampleGames": 30960,
+      "confidencePct": 0.4922157622739018
     }
   }
 }

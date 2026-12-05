@@ -1,22 +1,8 @@
 {
   "championId": "Gangplank",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-02T23:11:43.962Z",
+  "generatedAt": "2026-12-05T00:54:35.979Z",
   "corePairs": [
-    {
-      "itemIds": [
-        3100,
-        4646
-      ],
-      "names": [
-        "Lich Bane",
-        "Stormsurge"
-      ],
-      "games": 3,
-      "wins": 3,
-      "winrate": 1,
-      "score": 856755518.6212983
-    },
     {
       "itemIds": [
         3100,
@@ -26,24 +12,24 @@
         "Lich Bane",
         "Axiom Arc"
       ],
-      "games": 3,
+      "games": 4,
       "wins": 3,
-      "winrate": 1,
-      "score": 354477065.53547794
+      "winrate": 0.75,
+      "score": 286915432.16323394
     },
     {
       "itemIds": [
-        3041,
-        3100
+        4628,
+        6696
       ],
       "names": [
-        "Mejai's Soulstealer",
-        "Lich Bane"
+        "Horizon Focus",
+        "Axiom Arc"
       ],
-      "games": 4,
-      "wins": 2,
-      "winrate": 0.5,
-      "score": 326630909.45033175
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 275439050.38726974
     },
     {
       "itemIds": [
@@ -54,24 +40,38 @@
         "Horizon Focus",
         "Liandry's Torment"
       ],
-      "games": 4,
-      "wins": 3,
-      "winrate": 0.75,
-      "score": 259962932.09717458
-    },
-    {
-      "itemIds": [
-        4646,
-        6653
-      ],
-      "names": [
-        "Stormsurge",
-        "Liandry's Torment"
-      ],
       "games": 5,
       "wins": 3,
       "winrate": 0.6,
-      "score": 243838820.76733604
+      "score": 222201934.30397695
+    },
+    {
+      "itemIds": [
+        3118,
+        4628
+      ],
+      "names": [
+        "Malignance",
+        "Horizon Focus"
+      ],
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 104229446.86603326
+    },
+    {
+      "itemIds": [
+        3118,
+        3157
+      ],
+      "names": [
+        "Malignance",
+        "Zhonya's Hourglass"
+      ],
+      "games": 4,
+      "wins": 2,
+      "winrate": 0.5,
+      "score": 80333450.55992551
     }
   ],
   "builds": [
@@ -79,10 +79,9 @@
       "id": "Gangplank-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 29585,
+      "totalGames": 17482,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -93,7 +92,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 60
+          "purchaseSamples": 40
         },
         {
           "itemId": 3047,
@@ -101,175 +100,23 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 10051
-        },
-        {
-          "itemId": 3041,
-          "name": "Mejai's Soulstealer",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 27
+          "purchaseSamples": 5963
         },
         {
           "itemId": 6696,
           "name": "Axiom Arc",
           "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 51
-        },
-        {
-          "itemId": 6653,
-          "name": "Liandry's Torment",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 393
-        },
-        {
-          "itemId": 4646,
-          "name": "Stormsurge",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 7
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3100,
-          4646
-        ],
-        "names": [
-          "Lich Bane",
-          "Stormsurge"
-        ],
-        "games": 3,
-        "wins": 3,
-        "winrate": 1,
-        "score": 856755518.6212983
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8992,
-          "name": "Deathfire Touch"
-        },
-        "primaryPerks": [
-          {
-            "id": 8224,
-            "name": "Axiom Arcanist"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          },
-          {
-            "id": 8237,
-            "name": "Scorch"
-          }
-        ],
-        "subStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8139,
-            "name": "Taste of Blood"
-          },
-          {
-            "id": 8106,
-            "name": "Ultimate Hunter"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 3,
-        "games": 3,
-        "confidencePct": 1
-      },
-      "position": {
-        "role": "MIDDLE",
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 2,
-        "sampleGames": 2,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Gangplank-2",
-      "buildIndex": 1,
-      "rarityVariant": "normal",
-      "totalGames": 29585,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3100,
-          "name": "Lich Bane",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 60
-        },
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 10051
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 29
         },
         {
           "itemId": 3118,
           "name": "Malignance",
           "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 229
-        },
-        {
-          "itemId": 4628,
-          "name": "Horizon Focus",
-          "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 6
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 141
         },
         {
           "itemId": 6653,
@@ -277,30 +124,30 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 393
+          "purchaseSamples": 226
         },
         {
-          "itemId": 6696,
-          "name": "Axiom Arc",
+          "itemId": 4628,
+          "name": "Horizon Focus",
           "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 51
+          "medianPurchaseOrder": 4.5,
+          "purchaseSamples": 6
         }
       ],
       "seedPair": {
         "itemIds": [
-          4628,
-          6653
+          3100,
+          6696
         ],
         "names": [
-          "Horizon Focus",
-          "Liandry's Torment"
+          "Lich Bane",
+          "Axiom Arc"
         ],
         "games": 4,
         "wins": 3,
         "winrate": 0.75,
-        "score": 259962932.09717458
+        "score": 286915432.16323394
       },
       "runes": {
         "primaryStyle": {
@@ -369,24 +216,174 @@
           "E",
           "W"
         ],
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 2,
+        "wins": 1,
+        "winrate": 0.5
+      }
+    },
+    {
+      "id": "Gangplank-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 17482,
+      "patchesUsed": [
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3100,
+          "name": "Lich Bane",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 40
+        },
+        {
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 5963
+        },
+        {
+          "itemId": 3118,
+          "name": "Malignance",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 141
+        },
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 226
+        },
+        {
+          "itemId": 4645,
+          "name": "Shadowflame",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 30
+        },
+        {
+          "itemId": 3157,
+          "name": "Zhonya's Hourglass",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 38
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3118,
+          3157
+        ],
+        "names": [
+          "Malignance",
+          "Zhonya's Hourglass"
+        ],
+        "games": 4,
+        "wins": 2,
+        "winrate": 0.5,
+        "score": 80333450.55992551
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8229,
+          "name": "Arcane Comet"
+        },
+        "primaryPerks": [
+          {
+            "id": 8224,
+            "name": "Axiom Arcanist"
+          },
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          },
+          {
+            "id": 8237,
+            "name": "Scorch"
+          }
+        ],
+        "subStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8106,
+            "name": "Ultimate Hunter"
+          },
+          {
+            "id": 8139,
+            "name": "Taste of Blood"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 1,
+        "confidencePct": 0.25
+      },
+      "position": {
+        "role": "MIDDLE",
+        "games": 3,
+        "sampleGames": 4,
+        "confidencePct": 0.75
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
         "games": 4,
         "sampleGames": 4,
         "confidencePct": 1
       },
       "asWholeSet": {
-        "games": 1,
-        "wins": 1,
-        "winrate": 1
+        "games": 0,
+        "wins": 0,
+        "winrate": null
       }
     },
     {
       "id": "Gangplank-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 29585,
+      "totalGames": 17482,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -397,39 +394,39 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 98
-        },
-        {
-          "itemId": 2502,
-          "name": "Unending Despair",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 5
+          "purchaseSamples": 65
         },
         {
           "itemId": 3047,
           "name": "Plated Steelcaps",
           "isBoots": true,
-          "order": 3,
+          "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 10051
+          "purchaseSamples": 5963
         },
         {
           "itemId": 3065,
           "name": "Spirit Visage",
           "isBoots": false,
-          "order": 4,
+          "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 53
+          "purchaseSamples": 42
         },
         {
           "itemId": 6653,
           "name": "Liandry's Torment",
           "isBoots": false,
-          "order": 5,
+          "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 393
+          "purchaseSamples": 226
+        },
+        {
+          "itemId": 3161,
+          "name": "Spear of Shojin",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 130
         },
         {
           "itemId": 3121,
@@ -449,10 +446,10 @@
           "Spirit Visage",
           "Fimbulwinter"
         ],
-        "games": 37,
-        "wins": 20,
-        "winrate": 0.5405405405405406,
-        "score": 120331612.30068995
+        "games": 30,
+        "wins": 17,
+        "winrate": 0.5666666666666667,
+        "score": 75325392.01973122
       },
       "runes": {
         "primaryStyle": {
@@ -505,15 +502,15 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 37,
-        "games": 32,
-        "confidencePct": 0.8648648648648649
+        "sampleGames": 30,
+        "games": 28,
+        "confidencePct": 0.9333333333333333
       },
       "position": {
         "role": "TOP",
-        "games": 36,
-        "sampleGames": 37,
-        "confidencePct": 0.972972972972973
+        "games": 29,
+        "sampleGames": 30,
+        "confidencePct": 0.9666666666666667
       },
       "skillOrder": {
         "order": [
@@ -521,8 +518,8 @@
           "E",
           "W"
         ],
-        "games": 37,
-        "sampleGames": 37,
+        "games": 29,
+        "sampleGames": 29,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -535,21 +532,20 @@
       "id": "Gangplank-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 29585,
+      "totalGames": 17482,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 3078,
-          "name": "Trinity Force",
+          "itemId": 3100,
+          "name": "Lich Bane",
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 803
+          "purchaseSamples": 40
         },
         {
           "itemId": 3047,
@@ -557,54 +553,54 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 10051
+          "purchaseSamples": 5963
         },
         {
-          "itemId": 3095,
-          "name": "Stormrazor",
+          "itemId": 6696,
+          "name": "Axiom Arc",
           "isBoots": false,
           "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 59
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 29
         },
         {
-          "itemId": 3156,
-          "name": "Maw of Malmortius",
+          "itemId": 3118,
+          "name": "Malignance",
           "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 275
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 141
         },
         {
-          "itemId": 6333,
-          "name": "Death's Dance",
+          "itemId": 3137,
+          "name": "Cryptbloom",
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 779
+          "purchaseSamples": 13
         },
         {
-          "itemId": 2517,
-          "name": "Endless Hunger",
+          "itemId": 4645,
+          "name": "Shadowflame",
           "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 120
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 30
         }
       ],
       "seedPair": {
         "itemIds": [
-          3095,
-          3156
+          3100,
+          3137
         ],
         "names": [
-          "Stormrazor",
-          "Maw of Malmortius"
+          "Lich Bane",
+          "Cryptbloom"
         ],
-        "games": 3,
-        "wins": 2,
+        "games": 9,
+        "wins": 6,
         "winrate": 0.6666666666666666,
-        "score": 80453569.9238862
+        "score": 41630006.16499144
       },
       "runes": {
         "primaryStyle": {
@@ -617,16 +613,151 @@
         },
         "primaryPerks": [
           {
-            "id": 8275,
-            "name": "Nimbus Cloak"
+            "id": 8224,
+            "name": "Axiom Arcanist"
           },
           {
             "id": 8210,
             "name": "Transcendence"
           },
           {
-            "id": 8237,
-            "name": "Scorch"
+            "id": 8236,
+            "name": "Gathering Storm"
+          }
+        ],
+        "subStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8139,
+            "name": "Taste of Blood"
+          },
+          {
+            "id": 8106,
+            "name": "Ultimate Hunter"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 9,
+        "games": 3,
+        "confidencePct": 0.3333333333333333
+      },
+      "position": {
+        "role": "TOP",
+        "games": 9,
+        "sampleGames": 9,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 8,
+        "sampleGames": 8,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Gangplank-5",
+      "buildIndex": 4,
+      "rarityVariant": "normal",
+      "totalGames": 17482,
+      "patchesUsed": [
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3084,
+          "name": "Heartsteel",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 6662,
+          "name": "Iceborn Gauntlet",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 65
+        },
+        {
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 5963
+        },
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 226
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3084,
+          6662
+        ],
+        "names": [
+          "Heartsteel",
+          "Iceborn Gauntlet"
+        ],
+        "games": 5,
+        "wins": 4,
+        "winrate": 0.8,
+        "score": 31303584.122880347
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "keystone": {
+          "id": 8437,
+          "name": "Grasp of the Undying"
+        },
+        "primaryPerks": [
+          {
+            "id": 8446,
+            "name": "Demolish"
+          },
+          {
+            "id": 8473,
+            "name": "Bone Plating"
+          },
+          {
+            "id": 8451,
+            "name": "Overgrowth"
           }
         ],
         "subStyle": {
@@ -635,8 +766,8 @@
         },
         "secondaryPerks": [
           {
-            "id": 9104,
-            "name": "Legend: Alacrity"
+            "id": 9105,
+            "name": "Legend: Haste"
           },
           {
             "id": 8017,
@@ -657,167 +788,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 3,
-        "games": 1,
-        "confidencePct": 0.3333333333333333
-      },
-      "position": {
-        "role": "MIDDLE",
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
+        "sampleGames": 5,
         "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Gangplank-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 29585,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3078,
-          "name": "Trinity Force",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 803
-        },
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 10051
-        },
-        {
-          "itemId": 2523,
-          "name": "Hexoptics C44",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 38
-        },
-        {
-          "itemId": 3033,
-          "name": "Mortal Reminder",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 4244
-        },
-        {
-          "itemId": 6699,
-          "name": "Voltaic Cyclosword",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 3774
-        },
-        {
-          "itemId": 3143,
-          "name": "Randuin's Omen",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 113
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          2523,
-          3078
-        ],
-        "names": [
-          "Hexoptics C44",
-          "Trinity Force"
-        ],
-        "games": 8,
-        "wins": 3,
-        "winrate": 0.375,
-        "score": 60814509.876925364
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8300,
-          "name": "Inspiration"
-        },
-        "keystone": {
-          "id": 8369,
-          "name": "First Strike"
-        },
-        "primaryPerks": [
-          {
-            "id": 8321,
-            "name": "Cash Back"
-          },
-          {
-            "id": 8345,
-            "name": "Biscuit Delivery"
-          },
-          {
-            "id": 8347,
-            "name": "Cosmic Insight"
-          }
-        ],
-        "subStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "secondaryPerks": [
-          {
-            "id": 9105,
-            "name": "Legend: Haste"
-          },
-          {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5007,
-            "name": "Ability Haste"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 8,
-        "games": 8,
-        "confidencePct": 1
+        "confidencePct": 0.6
       },
       "position": {
-        "role": "MIDDLE",
+        "role": "TOP",
         "games": 5,
-        "sampleGames": 8,
-        "confidencePct": 0.625
+        "sampleGames": 5,
+        "confidencePct": 1
       },
       "skillOrder": {
         "order": [
@@ -825,26 +804,25 @@
           "E",
           "W"
         ],
-        "games": 8,
-        "sampleGames": 8,
+        "games": 5,
+        "sampleGames": 5,
         "confidencePct": 1
       },
       "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
+        "games": 3,
+        "wins": 3,
+        "winrate": 1
       }
     }
   ],
   "metaBuild": {
-    "totalGames": 29585,
+    "totalGames": 17482,
     "patchesUsed": [
-      "16.23",
-      "16.22"
+      "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5111374007098192,
+    "winrate": 0.5170461045646951,
     "items": [
       {
         "itemId": 3508,
@@ -852,7 +830,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 27490
+        "purchaseSamples": 15844
       },
       {
         "itemId": 3047,
@@ -860,7 +838,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 10051
+        "purchaseSamples": 5963
       },
       {
         "itemId": 6676,
@@ -868,7 +846,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 12326
+        "purchaseSamples": 7144
       },
       {
         "itemId": 3036,
@@ -876,7 +854,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 11551
+        "purchaseSamples": 6565
       },
       {
         "itemId": 6673,
@@ -884,7 +862,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 8726
+        "purchaseSamples": 5257
       },
       {
         "itemId": 3031,
@@ -892,7 +870,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 10521
+        "purchaseSamples": 6140
       }
     ],
     "runes": {
@@ -946,15 +924,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 29585,
-      "games": 6509,
-      "confidencePct": 0.2200101402737874
+      "sampleGames": 17482,
+      "games": 4039,
+      "confidencePct": 0.23103763871410593
     },
     "position": {
       "role": "TOP",
-      "games": 27236,
-      "sampleGames": 29585,
-      "confidencePct": 0.9206016562447186
+      "games": 16048,
+      "sampleGames": 17482,
+      "confidencePct": 0.917972771994051
     },
     "skillOrder": {
       "order": [
@@ -962,9 +940,9 @@
         "E",
         "W"
       ],
-      "games": 27961,
-      "sampleGames": 29303,
-      "confidencePct": 0.954202641367778
+      "games": 16052,
+      "sampleGames": 16893,
+      "confidencePct": 0.9502160658260818
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "championId": "Akali",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-02T23:11:43.962Z",
+  "generatedAt": "2026-12-05T00:54:35.979Z",
   "corePairs": [
     {
       "itemIds": [
@@ -12,52 +12,10 @@
         "Spear of Shojin",
         "Eclipse"
       ],
-      "games": 7,
+      "games": 6,
       "wins": 3,
-      "winrate": 0.42857142857142855,
-      "score": 254984676.21112555
-    },
-    {
-      "itemIds": [
-        6333,
-        6692
-      ],
-      "names": [
-        "Death's Dance",
-        "Eclipse"
-      ],
-      "games": 5,
-      "wins": 2,
-      "winrate": 0.4,
-      "score": 246974433.11089605
-    },
-    {
-      "itemIds": [
-        3050,
-        8020
-      ],
-      "names": [
-        "Zeke's Convergence",
-        "Abyssal Mask"
-      ],
-      "games": 3,
-      "wins": 2,
-      "winrate": 0.6666666666666666,
-      "score": 224430558.67930603
-    },
-    {
-      "itemIds": [
-        4633,
-        6653
-      ],
-      "names": [
-        "Riftmaker",
-        "Liandry's Torment"
-      ],
-      "games": 555,
-      "wins": 279,
-      "winrate": 0.5027027027027027,
-      "score": 194052251.41465944
+      "winrate": 0.5,
+      "score": 222684721.56529978
     },
     {
       "itemIds": [
@@ -68,10 +26,52 @@
         "Spear of Shojin",
         "Riftmaker"
       ],
-      "games": 29,
-      "wins": 18,
-      "winrate": 0.6206896551724138,
-      "score": 174717311.69818795
+      "games": 24,
+      "wins": 16,
+      "winrate": 0.6666666666666666,
+      "score": 131684245.2317402
+    },
+    {
+      "itemIds": [
+        6333,
+        6692
+      ],
+      "names": [
+        "Death's Dance",
+        "Eclipse"
+      ],
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 119720527.77378008
+    },
+    {
+      "itemIds": [
+        4633,
+        8010
+      ],
+      "names": [
+        "Riftmaker",
+        "Bloodletter's Curse"
+      ],
+      "games": 73,
+      "wins": 40,
+      "winrate": 0.547945205479452,
+      "score": 107575658.75506344
+    },
+    {
+      "itemIds": [
+        4633,
+        6653
+      ],
+      "names": [
+        "Riftmaker",
+        "Liandry's Torment"
+      ],
+      "games": 323,
+      "wins": 157,
+      "winrate": 0.48606811145510836,
+      "score": 102062306.87729287
     }
   ],
   "builds": [
@@ -79,10 +79,9 @@
       "id": "Akali-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 63200,
+      "totalGames": 36825,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -93,7 +92,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 39
+          "purchaseSamples": 28
         },
         {
           "itemId": 6692,
@@ -101,31 +100,39 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 42
+          "purchaseSamples": 22
+        },
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 1164
         },
         {
           "itemId": 3175,
           "name": "Spellslinger's Shoes",
           "isBoots": true,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 104
-        },
-        {
-          "itemId": 6333,
-          "name": "Death's Dance",
-          "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 17
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 55
         },
         {
-          "itemId": 3135,
-          "name": "Void Staff",
+          "itemId": 4633,
+          "name": "Riftmaker",
           "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 4923
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 700
+        },
+        {
+          "itemId": 8010,
+          "name": "Bloodletter's Curse",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 208
         }
       ],
       "seedPair": {
@@ -137,10 +144,145 @@
           "Spear of Shojin",
           "Eclipse"
         ],
-        "games": 7,
+        "games": 6,
         "wins": 3,
-        "winrate": 0.42857142857142855,
-        "score": 254984676.21112555
+        "winrate": 0.5,
+        "score": 222684721.56529978
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8010,
+          "name": "Conqueror"
+        },
+        "primaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
+          },
+          {
+            "id": 8014,
+            "name": "Coup de Grace"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8451,
+            "name": "Overgrowth"
+          },
+          {
+            "id": 8473,
+            "name": "Bone Plating"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 6,
+        "games": 1,
+        "confidencePct": 0.16666666666666666
+      },
+      "position": {
+        "role": "TOP",
+        "games": 5,
+        "sampleGames": 6,
+        "confidencePct": 0.8333333333333334
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 5,
+        "sampleGames": 5,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Akali-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 36825,
+      "patchesUsed": [
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6692,
+          "name": "Eclipse",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 22
+        },
+        {
+          "itemId": 3161,
+          "name": "Spear of Shojin",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 28
+        },
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 55
+        },
+        {
+          "itemId": 6333,
+          "name": "Death's Dance",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 10
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          6333,
+          6692
+        ],
+        "names": [
+          "Death's Dance",
+          "Eclipse"
+        ],
+        "games": 3,
+        "wins": 1,
+        "winrate": 0.3333333333333333,
+        "score": 119720527.77378008
       },
       "runes": {
         "primaryStyle": {
@@ -193,15 +335,15 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 7,
-        "games": 2,
-        "confidencePct": 0.2857142857142857
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
       },
       "position": {
         "role": "TOP",
-        "games": 6,
-        "sampleGames": 7,
-        "confidencePct": 0.8571428571428571
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
       },
       "skillOrder": {
         "order": [
@@ -209,90 +351,89 @@
           "E",
           "W"
         ],
-        "games": 7,
-        "sampleGames": 7,
+        "games": 3,
+        "sampleGames": 3,
         "confidencePct": 1
       },
       "asWholeSet": {
-        "games": 0,
+        "games": 2,
         "wins": 0,
-        "winrate": null
+        "winrate": 0
       }
     },
     {
-      "id": "Akali-2",
-      "buildIndex": 1,
+      "id": "Akali-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 63200,
+      "totalGames": 36825,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
       "items": [
         {
+          "itemId": 3084,
+          "name": "Heartsteel",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 8
+        },
+        {
           "itemId": 6653,
           "name": "Liandry's Torment",
           "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 1901
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 104
+          "purchaseSamples": 1164
         },
         {
           "itemId": 6662,
           "name": "Iceborn Gauntlet",
           "isBoots": false,
           "order": 3,
-          "medianPurchaseOrder": 2.5,
-          "purchaseSamples": 20
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 13
+        },
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
+          "order": 4,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 55
         },
         {
           "itemId": 4633,
           "name": "Riftmaker",
           "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1234
-        },
-        {
-          "itemId": 3050,
-          "name": "Zeke's Convergence",
-          "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 19
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 700
         },
         {
-          "itemId": 8020,
-          "name": "Abyssal Mask",
+          "itemId": 8010,
+          "name": "Bloodletter's Curse",
           "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 45
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 208
         }
       ],
       "seedPair": {
         "itemIds": [
-          3050,
-          8020
+          3084,
+          4633
         ],
         "names": [
-          "Zeke's Convergence",
-          "Abyssal Mask"
+          "Heartsteel",
+          "Riftmaker"
         ],
-        "games": 3,
-        "wins": 2,
-        "winrate": 0.6666666666666666,
-        "score": 224430558.67930603
+        "games": 7,
+        "wins": 4,
+        "winrate": 0.5714285714285714,
+        "score": 60754052.03399912
       },
       "runes": {
         "primaryStyle": {
@@ -323,12 +464,163 @@
         },
         "secondaryPerks": [
           {
-            "id": 8451,
-            "name": "Overgrowth"
-          },
-          {
             "id": 8444,
             "name": "Second Wind"
+          },
+          {
+            "id": 8451,
+            "name": "Overgrowth"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 7,
+        "games": 3,
+        "confidencePct": 0.42857142857142855
+      },
+      "position": {
+        "role": "TOP",
+        "games": 6,
+        "sampleGames": 7,
+        "confidencePct": 0.8571428571428571
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 7,
+        "sampleGames": 7,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Akali-4",
+      "buildIndex": 3,
+      "rarityVariant": "normal",
+      "totalGames": 36825,
+      "patchesUsed": [
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 1164
+        },
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 55
+        },
+        {
+          "itemId": 4633,
+          "name": "Riftmaker",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 700
+        },
+        {
+          "itemId": 3157,
+          "name": "Zhonya's Hourglass",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 11643
+        },
+        {
+          "itemId": 3065,
+          "name": "Spirit Visage",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4.5,
+          "purchaseSamples": 4
+        },
+        {
+          "itemId": 3135,
+          "name": "Void Staff",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 2718
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3065,
+          4633
+        ],
+        "names": [
+          "Spirit Visage",
+          "Riftmaker"
+        ],
+        "games": 3,
+        "wins": 3,
+        "winrate": 1,
+        "score": 60073771.23826349
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8010,
+          "name": "Conqueror"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8321,
+            "name": "Cash Back"
+          },
+          {
+            "id": 8313,
+            "name": "Triple Tonic"
           }
         ],
         "statPerks": [
@@ -372,317 +664,12 @@
       }
     },
     {
-      "id": "Akali-3",
-      "buildIndex": 2,
-      "rarityVariant": "normal",
-      "totalGames": 63200,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3084,
-          "name": "Heartsteel",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 13
-        },
-        {
-          "itemId": 6653,
-          "name": "Liandry's Torment",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 1901
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 104
-        },
-        {
-          "itemId": 6662,
-          "name": "Iceborn Gauntlet",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 2.5,
-          "purchaseSamples": 20
-        },
-        {
-          "itemId": 4633,
-          "name": "Riftmaker",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1234
-        },
-        {
-          "itemId": 8010,
-          "name": "Bloodletter's Curse",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 387
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          4633,
-          6653
-        ],
-        "names": [
-          "Riftmaker",
-          "Liandry's Torment"
-        ],
-        "games": 555,
-        "wins": 279,
-        "winrate": 0.5027027027027027,
-        "score": 194052251.41465944
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8010,
-          "name": "Conqueror"
-        },
-        "primaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 9105,
-            "name": "Legend: Haste"
-          },
-          {
-            "id": 8014,
-            "name": "Coup de Grace"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8451,
-            "name": "Overgrowth"
-          },
-          {
-            "id": 8444,
-            "name": "Second Wind"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 555,
-        "games": 157,
-        "confidencePct": 0.2828828828828829
-      },
-      "position": {
-        "role": "TOP",
-        "games": 396,
-        "sampleGames": 555,
-        "confidencePct": 0.7135135135135136
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 552,
-        "sampleGames": 553,
-        "confidencePct": 0.9981916817359855
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Akali-4",
-      "buildIndex": 3,
-      "rarityVariant": "normal",
-      "totalGames": 63200,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3161,
-          "name": "Spear of Shojin",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 39
-        },
-        {
-          "itemId": 6692,
-          "name": "Eclipse",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 42
-        },
-        {
-          "itemId": 6653,
-          "name": "Liandry's Torment",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 1901
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
-          "order": 4,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 104
-        },
-        {
-          "itemId": 4633,
-          "name": "Riftmaker",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1234
-        },
-        {
-          "itemId": 3135,
-          "name": "Void Staff",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 4923
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3161,
-          4633
-        ],
-        "names": [
-          "Spear of Shojin",
-          "Riftmaker"
-        ],
-        "games": 29,
-        "wins": 18,
-        "winrate": 0.6206896551724138,
-        "score": 174717311.69818795
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8010,
-          "name": "Conqueror"
-        },
-        "primaryPerks": [
-          {
-            "id": 9111,
-            "name": "Triumph"
-          },
-          {
-            "id": 9104,
-            "name": "Legend: Alacrity"
-          },
-          {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8451,
-            "name": "Overgrowth"
-          },
-          {
-            "id": 8444,
-            "name": "Second Wind"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 29,
-        "games": 7,
-        "confidencePct": 0.2413793103448276
-      },
-      "position": {
-        "role": "TOP",
-        "games": 29,
-        "sampleGames": 29,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 29,
-        "sampleGames": 29,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
       "id": "Akali-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 63200,
+      "totalGames": 36825,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -693,7 +680,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 1901
+          "purchaseSamples": 1164
         },
         {
           "itemId": 3175,
@@ -701,7 +688,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 104
+          "purchaseSamples": 55
         },
         {
           "itemId": 4633,
@@ -709,7 +696,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 1234
+          "purchaseSamples": 700
         },
         {
           "itemId": 3100,
@@ -717,7 +704,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 1956
+          "purchaseSamples": 1038
         },
         {
           "itemId": 8010,
@@ -725,7 +712,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 387
+          "purchaseSamples": 208
         },
         {
           "itemId": 3165,
@@ -733,7 +720,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 157
+          "purchaseSamples": 91
         }
       ],
       "seedPair": {
@@ -745,32 +732,32 @@
           "Morellonomicon",
           "Bloodletter's Curse"
         ],
-        "games": 8,
-        "wins": 6,
-        "winrate": 0.75,
-        "score": 70516305.64148529
+        "games": 5,
+        "wins": 4,
+        "winrate": 0.8,
+        "score": 47743928.18188801
       },
       "runes": {
         "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
+          "id": 8100,
+          "name": "Domination"
         },
         "keystone": {
-          "id": 8010,
-          "name": "Conqueror"
+          "id": 8112,
+          "name": "Electrocute"
         },
         "primaryPerks": [
           {
-            "id": 8009,
-            "name": "Presence of Mind"
+            "id": 8143,
+            "name": "Sudden Impact"
           },
           {
-            "id": 9105,
-            "name": "Legend: Haste"
+            "id": 8140,
+            "name": "Grisly Mementos"
           },
           {
-            "id": 8014,
-            "name": "Coup de Grace"
+            "id": 8106,
+            "name": "Ultimate Hunter"
           }
         ],
         "subStyle": {
@@ -779,37 +766,37 @@
         },
         "secondaryPerks": [
           {
-            "id": 8444,
-            "name": "Second Wind"
-          },
-          {
             "id": 8451,
             "name": "Overgrowth"
+          },
+          {
+            "id": 8444,
+            "name": "Second Wind"
           }
         ],
         "statPerks": [
           {
-            "id": 5005,
-            "name": "Attack Speed"
+            "id": 5008,
+            "name": "Adaptive Force"
           },
           {
             "id": 5008,
             "name": "Adaptive Force"
           },
           {
-            "id": 5011,
-            "name": "Health"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 8,
-        "games": 1,
-        "confidencePct": 0.125
+        "sampleGames": 5,
+        "games": 2,
+        "confidencePct": 0.4
       },
       "position": {
         "role": "TOP",
-        "games": 6,
-        "sampleGames": 8,
-        "confidencePct": 0.75
+        "games": 3,
+        "sampleGames": 5,
+        "confidencePct": 0.6
       },
       "skillOrder": {
         "order": [
@@ -817,8 +804,8 @@
           "E",
           "W"
         ],
-        "games": 8,
-        "sampleGames": 8,
+        "games": 4,
+        "sampleGames": 4,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -829,14 +816,13 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 63200,
+    "totalGames": 36825,
     "patchesUsed": [
-      "16.23",
-      "16.22"
+      "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.4924841772151899,
+    "winrate": 0.49015614392396467,
     "items": [
       {
         "itemId": 3146,
@@ -844,7 +830,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 55436
+        "purchaseSamples": 31909
       },
       {
         "itemId": 3175,
@@ -852,7 +838,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 104
+        "purchaseSamples": 55
       },
       {
         "itemId": 4645,
@@ -860,7 +846,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 41341
+        "purchaseSamples": 23725
       },
       {
         "itemId": 4646,
@@ -868,7 +854,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 8082
+        "purchaseSamples": 4309
       },
       {
         "itemId": 3157,
@@ -876,7 +862,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 20623
+        "purchaseSamples": 11643
       },
       {
         "itemId": 3089,
@@ -884,7 +870,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 10141
+        "purchaseSamples": 5611
       }
     ],
     "runes": {
@@ -934,19 +920,19 @@
           "name": "Adaptive Force"
         },
         {
-          "id": 5001,
-          "name": "Health Scaling"
+          "id": 5011,
+          "name": "Health"
         }
       ],
-      "sampleGames": 63200,
-      "games": 21118,
-      "confidencePct": 0.33414556962025316
+      "sampleGames": 36825,
+      "games": 12333,
+      "confidencePct": 0.334908350305499
     },
     "position": {
       "role": "MIDDLE",
-      "games": 43877,
-      "sampleGames": 63200,
-      "confidencePct": 0.6942563291139241
+      "games": 25635,
+      "sampleGames": 36825,
+      "confidencePct": 0.6961303462321792
     },
     "skillOrder": {
       "order": [
@@ -954,9 +940,9 @@
         "E",
         "W"
       ],
-      "games": 60983,
-      "sampleGames": 62606,
-      "confidencePct": 0.9740759671596971
+      "games": 34765,
+      "sampleGames": 35707,
+      "confidencePct": 0.9736186181981125
     }
   }
 }

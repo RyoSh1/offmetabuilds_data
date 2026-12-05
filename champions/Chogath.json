@@ -1,7 +1,7 @@
 {
   "championId": "Chogath",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-02T23:11:43.962Z",
+  "generatedAt": "2026-12-05T00:54:35.979Z",
   "corePairs": [
     {
       "itemIds": [
@@ -12,24 +12,10 @@
         "Locket of the Iron Solari",
         "Mikael's Blessing"
       ],
-      "games": 20,
-      "wins": 11,
-      "winrate": 0.55,
-      "score": 3306557101.4295006
-    },
-    {
-      "itemIds": [
-        3137,
-        4005
-      ],
-      "names": [
-        "Cryptbloom",
-        "Imperial Mandate"
-      ],
-      "games": 27,
-      "wins": 15,
-      "winrate": 0.5555555555555556,
-      "score": 2693609317.3925076
+      "games": 10,
+      "wins": 7,
+      "winrate": 0.7,
+      "score": 1962966991.7817273
     },
     {
       "itemIds": [
@@ -40,38 +26,52 @@
         "Knight's Vow",
         "Locket of the Iron Solari"
       ],
-      "games": 57,
-      "wins": 35,
-      "winrate": 0.6140350877192983,
-      "score": 2265854860.8554497
+      "games": 28,
+      "wins": 17,
+      "winrate": 0.6071428571428571,
+      "score": 1137682140.7311394
+    },
+    {
+      "itemIds": [
+        2503,
+        3089
+      ],
+      "names": [
+        "Blackfire Torch",
+        "Rabadon's Deathcap"
+      ],
+      "games": 5,
+      "wins": 4,
+      "winrate": 0.8,
+      "score": 703088973.2296154
+    },
+    {
+      "itemIds": [
+        3078,
+        3748
+      ],
+      "names": [
+        "Trinity Force",
+        "Titanic Hydra"
+      ],
+      "games": 3,
+      "wins": 2,
+      "winrate": 0.6666666666666666,
+      "score": 654242701.4576793
     },
     {
       "itemIds": [
         3089,
-        3137
+        4005
       ],
       "names": [
         "Rabadon's Deathcap",
-        "Cryptbloom"
+        "Imperial Mandate"
       ],
-      "games": 14,
-      "wins": 8,
-      "winrate": 0.5714285714285714,
-      "score": 1248721898.9047198
-    },
-    {
-      "itemIds": [
-        3137,
-        3157
-      ],
-      "names": [
-        "Cryptbloom",
-        "Zhonya's Hourglass"
-      ],
-      "games": 10,
-      "wins": 6,
-      "winrate": 0.6,
-      "score": 776527747.9881274
+      "games": 25,
+      "wins": 13,
+      "winrate": 0.52,
+      "score": 620299198.8432761
     }
   ],
   "builds": [
@@ -79,29 +79,28 @@
       "id": "Chogath-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 38919,
+      "totalGames": 22533,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 3152,
-          "name": "Hextech Rocketbelt",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 14522
-        },
-        {
           "itemId": 3222,
           "name": "Mikael's Blessing",
           "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 26
+        },
+        {
+          "itemId": 4005,
+          "name": "Imperial Mandate",
+          "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 38
+          "purchaseSamples": 175
         },
         {
           "itemId": 3009,
@@ -109,7 +108,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 18898
+          "purchaseSamples": 10729
         },
         {
           "itemId": 3190,
@@ -117,23 +116,23 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 140
+          "purchaseSamples": 74
+        },
+        {
+          "itemId": 2065,
+          "name": "Shurelya's Battlesong",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 119
         },
         {
           "itemId": 3109,
           "name": "Knight's Vow",
           "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 467
-        },
-        {
-          "itemId": 2504,
-          "name": "Kaenic Rookern",
-          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 4308
+          "purchaseSamples": 271
         }
       ],
       "seedPair": {
@@ -145,10 +144,10 @@
           "Locket of the Iron Solari",
           "Mikael's Blessing"
         ],
-        "games": 20,
-        "wins": 11,
-        "winrate": 0.55,
-        "score": 3306557101.4295006
+        "games": 10,
+        "wins": 7,
+        "winrate": 0.7,
+        "score": 1962966991.7817273
       },
       "runes": {
         "primaryStyle": {
@@ -179,12 +178,12 @@
         },
         "secondaryPerks": [
           {
-            "id": 9105,
-            "name": "Legend: Haste"
-          },
-          {
             "id": 8009,
             "name": "Presence of Mind"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
           }
         ],
         "statPerks": [
@@ -201,15 +200,15 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 20,
-        "games": 16,
-        "confidencePct": 0.8
+        "sampleGames": 10,
+        "games": 10,
+        "confidencePct": 1
       },
       "position": {
         "role": "UTILITY",
-        "games": 19,
-        "sampleGames": 20,
-        "confidencePct": 0.95
+        "games": 10,
+        "sampleGames": 10,
+        "confidencePct": 1
       },
       "skillOrder": {
         "order": [
@@ -217,9 +216,9 @@
           "Q",
           "E"
         ],
-        "games": 15,
-        "sampleGames": 20,
-        "confidencePct": 0.75
+        "games": 5,
+        "sampleGames": 10,
+        "confidencePct": 0.5
       },
       "asWholeSet": {
         "games": 0,
@@ -231,10 +230,9 @@
       "id": "Chogath-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 38919,
+      "totalGames": 22533,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -244,8 +242,8 @@
           "name": "Blackfire Torch",
           "isBoots": false,
           "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 31
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 21
         },
         {
           "itemId": 4005,
@@ -253,7 +251,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 288
+          "purchaseSamples": 175
         },
         {
           "itemId": 3009,
@@ -261,23 +259,23 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 18898
-        },
-        {
-          "itemId": 3137,
-          "name": "Cryptbloom",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 50
+          "purchaseSamples": 10729
         },
         {
           "itemId": 3157,
           "name": "Zhonya's Hourglass",
           "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 232
+        },
+        {
+          "itemId": 3137,
+          "name": "Cryptbloom",
+          "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 443
+          "purchaseSamples": 24
         },
         {
           "itemId": 3089,
@@ -285,22 +283,22 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 350
+          "purchaseSamples": 186
         }
       ],
       "seedPair": {
         "itemIds": [
-          3137,
-          4005
+          2503,
+          3089
         ],
         "names": [
-          "Cryptbloom",
-          "Imperial Mandate"
+          "Blackfire Torch",
+          "Rabadon's Deathcap"
         ],
-        "games": 27,
-        "wins": 15,
-        "winrate": 0.5555555555555556,
-        "score": 2693609317.3925076
+        "games": 5,
+        "wins": 4,
+        "winrate": 0.8,
+        "score": 703088973.2296154
       },
       "runes": {
         "primaryStyle": {
@@ -326,42 +324,42 @@
           }
         ],
         "subStyle": {
-          "id": 8000,
-          "name": "Precision"
+          "id": 8300,
+          "name": "Inspiration"
         },
         "secondaryPerks": [
           {
-            "id": 8017,
-            "name": "Cut Down"
+            "id": 8321,
+            "name": "Cash Back"
           },
           {
-            "id": 9111,
-            "name": "Triumph"
+            "id": 8313,
+            "name": "Triple Tonic"
           }
         ],
         "statPerks": [
           {
-            "id": 5008,
-            "name": "Adaptive Force"
+            "id": 5005,
+            "name": "Attack Speed"
           },
           {
             "id": 5008,
             "name": "Adaptive Force"
           },
           {
-            "id": 5013,
-            "name": "Tenacity/Slow Resist"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 27,
-        "games": 19,
-        "confidencePct": 0.7037037037037037
+        "sampleGames": 5,
+        "games": 3,
+        "confidencePct": 0.6
       },
       "position": {
         "role": "BOTTOM",
-        "games": 22,
-        "sampleGames": 27,
-        "confidencePct": 0.8148148148148148
+        "games": 2,
+        "sampleGames": 5,
+        "confidencePct": 0.4
       },
       "skillOrder": {
         "order": [
@@ -369,9 +367,9 @@
           "W",
           "E"
         ],
-        "games": 26,
-        "sampleGames": 27,
-        "confidencePct": 0.9629629629629629
+        "games": 5,
+        "sampleGames": 5,
+        "confidencePct": 1
       },
       "asWholeSet": {
         "games": 1,
@@ -383,10 +381,9 @@
       "id": "Chogath-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 38919,
+      "totalGames": 22533,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -396,8 +393,8 @@
           "name": "Trinity Force",
           "isBoots": false,
           "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 11
+          "medianPurchaseOrder": 1.5,
+          "purchaseSamples": 6
         },
         {
           "itemId": 3009,
@@ -405,7 +402,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 18898
+          "purchaseSamples": 10729
         },
         {
           "itemId": 3748,
@@ -413,15 +410,15 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 309
+          "purchaseSamples": 175
         },
         {
-          "itemId": 3053,
-          "name": "Sterak's Gage",
+          "itemId": 3153,
+          "name": "Blade of The Ruined King",
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 37
+          "purchaseSamples": 8
         },
         {
           "itemId": 2524,
@@ -429,15 +426,15 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 223
+          "purchaseSamples": 126
         },
         {
-          "itemId": 3181,
-          "name": "Hullbreaker",
+          "itemId": 3053,
+          "name": "Sterak's Gage",
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 7
+          "purchaseSamples": 20
         }
       ],
       "seedPair": {
@@ -452,7 +449,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 694555568.3533529
+        "score": 654242701.4576793
       },
       "runes": {
         "primaryStyle": {
@@ -535,21 +532,20 @@
       "id": "Chogath-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 38919,
+      "totalGames": 22533,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 6655,
-          "name": "Luden's Echo",
+          "itemId": 4005,
+          "name": "Imperial Mandate",
           "isBoots": false,
           "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 157
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 175
         },
         {
           "itemId": 3009,
@@ -557,31 +553,31 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 18898
+          "purchaseSamples": 10729
         },
         {
-          "itemId": 4646,
-          "name": "Stormsurge",
+          "itemId": 6653,
+          "name": "Liandry's Torment",
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 146
+          "purchaseSamples": 102
         },
         {
-          "itemId": 3102,
-          "name": "Banshee's Veil",
+          "itemId": 3116,
+          "name": "Rylai's Crystal Scepter",
           "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 54
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 13
         },
         {
-          "itemId": 3135,
-          "name": "Void Staff",
+          "itemId": 3165,
+          "name": "Morellonomicon",
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 35
+          "purchaseSamples": 43
         },
         {
           "itemId": 3089,
@@ -589,22 +585,173 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 350
+          "purchaseSamples": 186
         }
       ],
       "seedPair": {
         "itemIds": [
-          3102,
-          3135
+          3116,
+          3165
         ],
         "names": [
-          "Banshee's Veil",
-          "Void Staff"
+          "Rylai's Crystal Scepter",
+          "Morellonomicon"
         ],
         "games": 3,
-        "wins": 1,
-        "winrate": 0.3333333333333333,
-        "score": 639267188.6551968
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 377201437.4585938
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "keystone": {
+          "id": 9923,
+          "name": "Hail of Blades"
+        },
+        "primaryPerks": [
+          {
+            "id": 8126,
+            "name": "Cheap Shot"
+          },
+          {
+            "id": 8137,
+            "name": "Sixth Sense"
+          },
+          {
+            "id": 8106,
+            "name": "Ultimate Hunter"
+          }
+        ],
+        "subStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 9104,
+            "name": "Legend: Alacrity"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 2,
+        "confidencePct": 0.6666666666666666
+      },
+      "position": {
+        "role": "MIDDLE",
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
+      "skillOrder": {
+        "order": [
+          "E",
+          "W",
+          "Q"
+        ],
+        "games": 2,
+        "sampleGames": 2,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Chogath-5",
+      "buildIndex": 4,
+      "rarityVariant": "normal",
+      "totalGames": 22533,
+      "patchesUsed": [
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 2503,
+          "name": "Blackfire Torch",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 21
+        },
+        {
+          "itemId": 3009,
+          "name": "Boots of Swiftness",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 10729
+        },
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 102
+        },
+        {
+          "itemId": 3135,
+          "name": "Void Staff",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3.5,
+          "purchaseSamples": 20
+        },
+        {
+          "itemId": 3157,
+          "name": "Zhonya's Hourglass",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 232
+        },
+        {
+          "itemId": 3089,
+          "name": "Rabadon's Deathcap",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 186
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3135,
+          3157
+        ],
+        "names": [
+          "Void Staff",
+          "Zhonya's Hourglass"
+        ],
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 305354727.1093228
       },
       "runes": {
         "primaryStyle": {
@@ -682,169 +829,16 @@
         "wins": 0,
         "winrate": null
       }
-    },
-    {
-      "id": "Chogath-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 38919,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3009,
-          "name": "Boots of Swiftness",
-          "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 18898
-        },
-        {
-          "itemId": 6653,
-          "name": "Liandry's Torment",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 201
-        },
-        {
-          "itemId": 3116,
-          "name": "Rylai's Crystal Scepter",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 25
-        },
-        {
-          "itemId": 4628,
-          "name": "Horizon Focus",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 31
-        },
-        {
-          "itemId": 3157,
-          "name": "Zhonya's Hourglass",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 443
-        },
-        {
-          "itemId": 3165,
-          "name": "Morellonomicon",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 100
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3116,
-          3165
-        ],
-        "names": [
-          "Rylai's Crystal Scepter",
-          "Morellonomicon"
-        ],
-        "games": 7,
-        "wins": 4,
-        "winrate": 0.5714285714285714,
-        "score": 634071594.90425
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "keystone": {
-          "id": 9923,
-          "name": "Hail of Blades"
-        },
-        "primaryPerks": [
-          {
-            "id": 8126,
-            "name": "Cheap Shot"
-          },
-          {
-            "id": 8137,
-            "name": "Sixth Sense"
-          },
-          {
-            "id": 8106,
-            "name": "Ultimate Hunter"
-          }
-        ],
-        "subStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 9104,
-            "name": "Legend: Alacrity"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 7,
-        "games": 4,
-        "confidencePct": 0.5714285714285714
-      },
-      "position": {
-        "role": "MIDDLE",
-        "games": 5,
-        "sampleGames": 7,
-        "confidencePct": 0.7142857142857143
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 3,
-        "sampleGames": 7,
-        "confidencePct": 0.42857142857142855
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
     }
   ],
   "metaBuild": {
-    "totalGames": 38919,
+    "totalGames": 22533,
     "patchesUsed": [
-      "16.23",
-      "16.22"
+      "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.49901076594979316,
+    "winrate": 0.501708605156881,
     "items": [
       {
         "itemId": 3084,
@@ -852,7 +846,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 20849
+        "purchaseSamples": 11896
       },
       {
         "itemId": 3152,
@@ -860,7 +854,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 14522
+        "purchaseSamples": 8034
       },
       {
         "itemId": 3009,
@@ -868,7 +862,7 @@
         "isBoots": true,
         "order": 3,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 18898
+        "purchaseSamples": 10729
       },
       {
         "itemId": 3742,
@@ -876,7 +870,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 19022
+        "purchaseSamples": 10774
       },
       {
         "itemId": 4633,
@@ -884,7 +878,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 9845
+        "purchaseSamples": 5548
       },
       {
         "itemId": 4401,
@@ -892,7 +886,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 9221
+        "purchaseSamples": 5326
       }
     ],
     "runes": {
@@ -946,15 +940,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 38919,
-      "games": 17857,
-      "confidencePct": 0.45882473855957245
+      "sampleGames": 22533,
+      "games": 10242,
+      "confidencePct": 0.4545333510850752
     },
     "position": {
       "role": "JUNGLE",
-      "games": 21263,
-      "sampleGames": 38919,
-      "confidencePct": 0.5463398340142347
+      "games": 12178,
+      "sampleGames": 22533,
+      "confidencePct": 0.5404517818310922
     },
     "skillOrder": {
       "order": [
@@ -962,9 +956,9 @@
         "Q",
         "W"
       ],
-      "games": 18582,
-      "sampleGames": 38530,
-      "confidencePct": 0.48227355307552555
+      "games": 10579,
+      "sampleGames": 21775,
+      "confidencePct": 0.48583237657864525
     }
   }
 }
