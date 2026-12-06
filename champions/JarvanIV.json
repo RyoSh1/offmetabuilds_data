@@ -1,8 +1,22 @@
 {
   "championId": "JarvanIV",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-05T00:54:35.979Z",
+  "generatedAt": "2026-12-06T22:14:42.829Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3074,
+        3078
+      ],
+      "names": [
+        "Ravenous Hydra",
+        "Trinity Force"
+      ],
+      "games": 6,
+      "wins": 4,
+      "winrate": 0.6666666666666666,
+      "score": 4624570697.773593
+    },
     {
       "itemIds": [
         3046,
@@ -15,7 +29,7 @@
       "games": 4,
       "wins": 1,
       "winrate": 0.25,
-      "score": 1649039544.429365
+      "score": 1728365979.1240244
     },
     {
       "itemIds": [
@@ -26,10 +40,10 @@
         "Zeke's Convergence",
         "Locket of the Iron Solari"
       ],
-      "games": 179,
-      "wins": 90,
-      "winrate": 0.5027932960893855,
-      "score": 1547805419.7919981
+      "games": 184,
+      "wins": 92,
+      "winrate": 0.5,
+      "score": 1639815066.4307356
     },
     {
       "itemIds": [
@@ -43,7 +57,7 @@
       "games": 36,
       "wins": 19,
       "winrate": 0.5277777777777778,
-      "score": 1245295954.2987957
+      "score": 1295910566.2423174
     },
     {
       "itemIds": [
@@ -57,21 +71,7 @@
       "games": 47,
       "wins": 31,
       "winrate": 0.6595744680851063,
-      "score": 1201824282.1652515
-    },
-    {
-      "itemIds": [
-        3152,
-        3157
-      ],
-      "names": [
-        "Hextech Rocketbelt",
-        "Zhonya's Hourglass"
-      ],
-      "games": 6,
-      "wins": 3,
-      "winrate": 0.5,
-      "score": 1151442300.4025779
+      "score": 1227969880.0675037
     }
   ],
   "builds": [
@@ -79,9 +79,162 @@
       "id": "JarvanIV-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 33016,
+      "totalGames": 34873,
       "patchesUsed": [
-        "16.23"
+        "16.23",
+        "16.22"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3074,
+          "name": "Ravenous Hydra",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 24
+        },
+        {
+          "itemId": 3078,
+          "name": "Trinity Force",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 22
+        },
+        {
+          "itemId": 6692,
+          "name": "Eclipse",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 8088
+        },
+        {
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
+          "order": 4,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 13123
+        },
+        {
+          "itemId": 3156,
+          "name": "Maw of Malmortius",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 3148
+        },
+        {
+          "itemId": 2517,
+          "name": "Endless Hunger",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 2251
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3074,
+          3078
+        ],
+        "names": [
+          "Ravenous Hydra",
+          "Trinity Force"
+        ],
+        "games": 6,
+        "wins": 4,
+        "winrate": 0.6666666666666666,
+        "score": 4624570697.773593
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8010,
+          "name": "Conqueror"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8401,
+            "name": "Shield Bash"
+          },
+          {
+            "id": 8473,
+            "name": "Bone Plating"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 6,
+        "games": 5,
+        "confidencePct": 0.8333333333333334
+      },
+      "position": {
+        "role": "TOP",
+        "games": 5,
+        "sampleGames": 6,
+        "confidencePct": 0.8333333333333334
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "JarvanIV-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 34873,
+      "patchesUsed": [
+        "16.23",
+        "16.22"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -100,7 +253,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 12488
+          "purchaseSamples": 13123
         },
         {
           "itemId": 3046,
@@ -116,7 +269,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 6872
+          "purchaseSamples": 7147
         }
       ],
       "seedPair": {
@@ -131,7 +284,7 @@
         "games": 4,
         "wins": 1,
         "winrate": 0.25,
-        "score": 1649039544.429365
+        "score": 1728365979.1240244
       },
       "runes": {
         "primaryStyle": {
@@ -211,12 +364,13 @@
       }
     },
     {
-      "id": "JarvanIV-2",
-      "buildIndex": 1,
+      "id": "JarvanIV-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 33016,
+      "totalGames": 34873,
       "patchesUsed": [
-        "16.23"
+        "16.23",
+        "16.22"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -227,7 +381,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 488
+          "purchaseSamples": 498
         },
         {
           "itemId": 3047,
@@ -235,7 +389,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 12488
+          "purchaseSamples": 13123
         },
         {
           "itemId": 3190,
@@ -243,7 +397,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 285
+          "purchaseSamples": 290
         },
         {
           "itemId": 2524,
@@ -254,20 +408,20 @@
           "purchaseSamples": 60
         },
         {
-          "itemId": 2525,
-          "name": "Protoplasm Harness",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3.5,
-          "purchaseSamples": 68
-        },
-        {
           "itemId": 3109,
           "name": "Knight's Vow",
           "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 166
+        },
+        {
+          "itemId": 2525,
+          "name": "Protoplasm Harness",
+          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 161
+          "purchaseSamples": 69
         }
       ],
       "seedPair": {
@@ -279,10 +433,10 @@
           "Zeke's Convergence",
           "Locket of the Iron Solari"
         ],
-        "games": 179,
-        "wins": 90,
-        "winrate": 0.5027932960893855,
-        "score": 1547805419.7919981
+        "games": 184,
+        "wins": 92,
+        "winrate": 0.5,
+        "score": 1639815066.4307356
       },
       "runes": {
         "primaryStyle": {
@@ -335,14 +489,14 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 179,
+        "sampleGames": 184,
         "games": 47,
-        "confidencePct": 0.26256983240223464
+        "confidencePct": 0.2554347826086957
       },
       "position": {
         "role": "UTILITY",
-        "games": 179,
-        "sampleGames": 179,
+        "games": 184,
+        "sampleGames": 184,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -351,9 +505,9 @@
           "Q",
           "W"
         ],
-        "games": 100,
-        "sampleGames": 178,
-        "confidencePct": 0.5617977528089888
+        "games": 101,
+        "sampleGames": 181,
+        "confidencePct": 0.5580110497237569
       },
       "asWholeSet": {
         "games": 0,
@@ -362,12 +516,13 @@
       }
     },
     {
-      "id": "JarvanIV-3",
-      "buildIndex": 2,
+      "id": "JarvanIV-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 33016,
+      "totalGames": 34873,
       "patchesUsed": [
-        "16.23"
+        "16.23",
+        "16.22"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -378,7 +533,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 14
+          "purchaseSamples": 15
         },
         {
           "itemId": 3047,
@@ -386,7 +541,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 12488
+          "purchaseSamples": 13123
         },
         {
           "itemId": 3190,
@@ -394,7 +549,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 285
+          "purchaseSamples": 290
         },
         {
           "itemId": 3157,
@@ -410,7 +565,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 25
+          "purchaseSamples": 26
         }
       ],
       "seedPair": {
@@ -425,7 +580,7 @@
         "games": 6,
         "wins": 3,
         "winrate": 0.5,
-        "score": 1151442300.4025779
+        "score": 1190942323.1076577
       },
       "runes": {
         "primaryStyle": {
@@ -505,12 +660,13 @@
       }
     },
     {
-      "id": "JarvanIV-4",
-      "buildIndex": 3,
+      "id": "JarvanIV-5",
+      "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 33016,
+      "totalGames": 34873,
       "patchesUsed": [
-        "16.23"
+        "16.23",
+        "16.22"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -521,7 +677,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 421
+          "purchaseSamples": 437
         },
         {
           "itemId": 3142,
@@ -529,7 +685,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 61
+          "purchaseSamples": 63
         },
         {
           "itemId": 3047,
@@ -537,7 +693,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 12488
+          "purchaseSamples": 13123
         },
         {
           "itemId": 6676,
@@ -545,7 +701,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 84
+          "purchaseSamples": 87
         },
         {
           "itemId": 6695,
@@ -553,7 +709,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 1753
+          "purchaseSamples": 1848
         },
         {
           "itemId": 6694,
@@ -561,7 +717,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 351
+          "purchaseSamples": 364
         }
       ],
       "seedPair": {
@@ -576,7 +732,7 @@
         "games": 11,
         "wins": 7,
         "winrate": 0.6363636363636364,
-        "score": 360774795.92565846
+        "score": 368067499.4692212
       },
       "runes": {
         "primaryStyle": {
@@ -654,167 +810,17 @@
         "wins": 0,
         "winrate": null
       }
-    },
-    {
-      "id": "JarvanIV-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 33016,
-      "patchesUsed": [
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3142,
-          "name": "Youmuu's Ghostblade",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 61
-        },
-        {
-          "itemId": 6696,
-          "name": "Axiom Arc",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 3612
-        },
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 12488
-        },
-        {
-          "itemId": 6695,
-          "name": "Serpent's Fang",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1753
-        },
-        {
-          "itemId": 3814,
-          "name": "Edge of Night",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 1256
-        },
-        {
-          "itemId": 4401,
-          "name": "Force of Nature",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 83
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3142,
-          4401
-        ],
-        "names": [
-          "Youmuu's Ghostblade",
-          "Force of Nature"
-        ],
-        "games": 4,
-        "wins": 2,
-        "winrate": 0.5,
-        "score": 307111688.73201036
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "keystone": {
-          "id": 9923,
-          "name": "Hail of Blades"
-        },
-        "primaryPerks": [
-          {
-            "id": 8143,
-            "name": "Sudden Impact"
-          },
-          {
-            "id": 8137,
-            "name": "Sixth Sense"
-          },
-          {
-            "id": 8106,
-            "name": "Ultimate Hunter"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 4,
-        "games": 4,
-        "confidencePct": 1
-      },
-      "position": {
-        "role": "UTILITY",
-        "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
     }
   ],
   "metaBuild": {
-    "totalGames": 33016,
+    "totalGames": 34873,
     "patchesUsed": [
-      "16.23"
+      "16.23",
+      "16.22"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.4982129876423552,
+    "winrate": 0.499240099790669,
     "items": [
       {
         "itemId": 3071,
@@ -822,7 +828,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 14830
+        "purchaseSamples": 15439
       },
       {
         "itemId": 6698,
@@ -830,7 +836,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 13264
+        "purchaseSamples": 13931
       },
       {
         "itemId": 6692,
@@ -838,7 +844,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 7593
+        "purchaseSamples": 8088
       },
       {
         "itemId": 3047,
@@ -846,7 +852,7 @@
         "isBoots": true,
         "order": 4,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 12488
+        "purchaseSamples": 13123
       },
       {
         "itemId": 6333,
@@ -854,7 +860,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 15682
+        "purchaseSamples": 16517
       },
       {
         "itemId": 3026,
@@ -862,7 +868,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 6872
+        "purchaseSamples": 7147
       }
     ],
     "runes": {
@@ -916,15 +922,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 33016,
-      "games": 17422,
-      "confidencePct": 0.5276835473709717
+      "sampleGames": 34873,
+      "games": 18402,
+      "confidencePct": 0.527686175551286
     },
     "position": {
       "role": "JUNGLE",
-      "games": 31565,
-      "sampleGames": 33016,
-      "confidencePct": 0.9560516113399564
+      "games": 33360,
+      "sampleGames": 34873,
+      "confidencePct": 0.9566139993691395
     },
     "skillOrder": {
       "order": [
@@ -932,9 +938,9 @@
         "E",
         "W"
       ],
-      "games": 30303,
-      "sampleGames": 31921,
-      "confidencePct": 0.949312364900849
+      "games": 31766,
+      "sampleGames": 33434,
+      "confidencePct": 0.9501106657893162
     }
   }
 }

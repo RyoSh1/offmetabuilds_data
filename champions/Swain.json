@@ -1,7 +1,7 @@
 {
   "championId": "Swain",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-05T00:54:35.979Z",
+  "generatedAt": "2026-12-06T22:14:42.829Z",
   "corePairs": [
     {
       "itemIds": [
@@ -12,10 +12,10 @@
         "Diadem of Songs",
         "Echoes of Helia"
       ],
-      "games": 57,
+      "games": 58,
       "wins": 30,
-      "winrate": 0.5263157894736842,
-      "score": 237821151.48495623
+      "winrate": 0.5172413793103449,
+      "score": 246270633.52267691
     },
     {
       "itemIds": [
@@ -29,7 +29,21 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 88761740.65193543
+      "score": 92411822.63063869
+    },
+    {
+      "itemIds": [
+        2522,
+        3084
+      ],
+      "names": [
+        "Actualizer",
+        "Heartsteel"
+      ],
+      "games": 10,
+      "wins": 6,
+      "winrate": 0.6,
+      "score": 78390101.24588034
     },
     {
       "itemIds": [
@@ -43,35 +57,21 @@
       "games": 30,
       "wins": 19,
       "winrate": 0.6333333333333333,
-      "score": 72673088.31934576
+      "score": 73201803.84252176
     },
     {
       "itemIds": [
-        2522,
-        3084
+        4645,
+        6655
       ],
       "names": [
-        "Actualizer",
-        "Heartsteel"
+        "Shadowflame",
+        "Luden's Echo"
       ],
-      "games": 9,
-      "wins": 5,
-      "winrate": 0.5555555555555556,
-      "score": 66147016.8767743
-    },
-    {
-      "itemIds": [
-        2065,
-        3190
-      ],
-      "names": [
-        "Shurelya's Battlesong",
-        "Locket of the Iron Solari"
-      ],
-      "games": 3,
-      "wins": 2,
-      "winrate": 0.6666666666666666,
-      "score": 61127837.96374872
+      "games": 26,
+      "wins": 15,
+      "winrate": 0.5769230769230769,
+      "score": 61617120.641129024
     }
   ],
   "builds": [
@@ -79,9 +79,10 @@
       "id": "Swain-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 15576,
+      "totalGames": 16433,
       "patchesUsed": [
-        "16.23"
+        "16.23",
+        "16.22"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -92,7 +93,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 61
+          "purchaseSamples": 62
         },
         {
           "itemId": 3047,
@@ -100,7 +101,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 5066
+          "purchaseSamples": 5329
         },
         {
           "itemId": 6653,
@@ -108,7 +109,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 3576
+          "purchaseSamples": 3777
         },
         {
           "itemId": 3110,
@@ -116,7 +117,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 1536
+          "purchaseSamples": 1622
         },
         {
           "itemId": 6617,
@@ -144,10 +145,10 @@
           "Diadem of Songs",
           "Echoes of Helia"
         ],
-        "games": 57,
+        "games": 58,
         "wins": 30,
-        "winrate": 0.5263157894736842,
-        "score": 237821151.48495623
+        "winrate": 0.5172413793103449,
+        "score": 246270633.52267691
       },
       "runes": {
         "primaryStyle": {
@@ -200,15 +201,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 57,
+        "sampleGames": 58,
         "games": 10,
-        "confidencePct": 0.17543859649122806
+        "confidencePct": 0.1724137931034483
       },
       "position": {
         "role": "UTILITY",
-        "games": 49,
-        "sampleGames": 57,
-        "confidencePct": 0.8596491228070176
+        "games": 50,
+        "sampleGames": 58,
+        "confidencePct": 0.8620689655172413
       },
       "skillOrder": {
         "order": [
@@ -216,9 +217,9 @@
           "W",
           "E"
         ],
-        "games": 52,
-        "sampleGames": 56,
-        "confidencePct": 0.9285714285714286
+        "games": 53,
+        "sampleGames": 57,
+        "confidencePct": 0.9298245614035088
       },
       "asWholeSet": {
         "games": 0,
@@ -230,9 +231,162 @@
       "id": "Swain-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 15576,
+      "totalGames": 16433,
       "patchesUsed": [
-        "16.23"
+        "16.23",
+        "16.22"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6657,
+          "name": "Rod of Ages",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 458
+        },
+        {
+          "itemId": 3084,
+          "name": "Heartsteel",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 112
+        },
+        {
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 5329
+        },
+        {
+          "itemId": 2502,
+          "name": "Unending Despair",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 234
+        },
+        {
+          "itemId": 2522,
+          "name": "Actualizer",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 3.5,
+          "purchaseSamples": 20
+        },
+        {
+          "itemId": 3121,
+          "name": "Fimbulwinter",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          2522,
+          3084
+        ],
+        "names": [
+          "Actualizer",
+          "Heartsteel"
+        ],
+        "games": 10,
+        "wins": 6,
+        "winrate": 0.6,
+        "score": 78390101.24588034
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8010,
+          "name": "Conqueror"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8429,
+            "name": "Conditioning"
+          },
+          {
+            "id": 8242,
+            "name": "Unflinching"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5007,
+            "name": "Ability Haste"
+          },
+          {
+            "id": 5010,
+            "name": "Move Speed"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 10,
+        "games": 2,
+        "confidencePct": 0.2
+      },
+      "position": {
+        "role": "BOTTOM",
+        "games": 10,
+        "sampleGames": 10,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 10,
+        "sampleGames": 10,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Swain-3",
+      "buildIndex": 2,
+      "rarityVariant": "normal",
+      "totalGames": 16433,
+      "patchesUsed": [
+        "16.23",
+        "16.22"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -251,7 +405,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 5066
+          "purchaseSamples": 5329
         },
         {
           "itemId": 4646,
@@ -259,7 +413,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 50
+          "purchaseSamples": 52
         },
         {
           "itemId": 4645,
@@ -267,7 +421,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 153
+          "purchaseSamples": 160
         },
         {
           "itemId": 3089,
@@ -275,7 +429,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 96
+          "purchaseSamples": 100
         },
         {
           "itemId": 3137,
@@ -283,7 +437,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 25
+          "purchaseSamples": 27
         }
       ],
       "seedPair": {
@@ -298,7 +452,7 @@
         "games": 30,
         "wins": 19,
         "winrate": 0.6333333333333333,
-        "score": 72673088.31934576
+        "score": 73201803.84252176
       },
       "runes": {
         "primaryStyle": {
@@ -367,160 +521,9 @@
           "W",
           "E"
         ],
-        "games": 24,
-        "sampleGames": 28,
-        "confidencePct": 0.8571428571428571
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Swain-3",
-      "buildIndex": 2,
-      "rarityVariant": "normal",
-      "totalGames": 15576,
-      "patchesUsed": [
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6657,
-          "name": "Rod of Ages",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 429
-        },
-        {
-          "itemId": 3084,
-          "name": "Heartsteel",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 110
-        },
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 5066
-        },
-        {
-          "itemId": 2522,
-          "name": "Actualizer",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 19
-        },
-        {
-          "itemId": 2502,
-          "name": "Unending Despair",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 220
-        },
-        {
-          "itemId": 3121,
-          "name": "Fimbulwinter",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          2522,
-          3084
-        ],
-        "names": [
-          "Actualizer",
-          "Heartsteel"
-        ],
-        "games": 9,
-        "wins": 5,
-        "winrate": 0.5555555555555556,
-        "score": 66147016.8767743
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8010,
-          "name": "Conqueror"
-        },
-        "primaryPerks": [
-          {
-            "id": 9111,
-            "name": "Triumph"
-          },
-          {
-            "id": 9105,
-            "name": "Legend: Haste"
-          },
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8429,
-            "name": "Conditioning"
-          },
-          {
-            "id": 8242,
-            "name": "Unflinching"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5007,
-            "name": "Ability Haste"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 9,
-        "games": 2,
-        "confidencePct": 0.2222222222222222
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 9,
-        "sampleGames": 9,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 9,
-        "sampleGames": 9,
-        "confidencePct": 1
+        "games": 26,
+        "sampleGames": 30,
+        "confidencePct": 0.8666666666666667
       },
       "asWholeSet": {
         "games": 0,
@@ -532,9 +535,10 @@
       "id": "Swain-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 15576,
+      "totalGames": 16433,
       "patchesUsed": [
-        "16.23"
+        "16.23",
+        "16.22"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -545,7 +549,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 5066
+          "purchaseSamples": 5329
         },
         {
           "itemId": 2065,
@@ -553,7 +557,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 65
+          "purchaseSamples": 69
         },
         {
           "itemId": 3190,
@@ -561,7 +565,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 63
+          "purchaseSamples": 66
         },
         {
           "itemId": 2524,
@@ -569,7 +573,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 104
+          "purchaseSamples": 106
         },
         {
           "itemId": 3109,
@@ -577,7 +581,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 248
+          "purchaseSamples": 265
         },
         {
           "itemId": 3050,
@@ -585,7 +589,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 173
+          "purchaseSamples": 188
         }
       ],
       "seedPair": {
@@ -600,7 +604,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 61127837.96374872
+        "score": 58549834.50364589
       },
       "runes": {
         "primaryStyle": {
@@ -670,8 +674,8 @@
           "E"
         ],
         "games": 2,
-        "sampleGames": 2,
-        "confidencePct": 1
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
       },
       "asWholeSet": {
         "games": 0,
@@ -683,9 +687,10 @@
       "id": "Swain-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 15576,
+      "totalGames": 16433,
       "patchesUsed": [
-        "16.23"
+        "16.23",
+        "16.22"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -696,7 +701,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 5066
+          "purchaseSamples": 5329
         },
         {
           "itemId": 3102,
@@ -704,7 +709,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 46
+          "purchaseSamples": 47
         },
         {
           "itemId": 4645,
@@ -712,7 +717,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 153
+          "purchaseSamples": 160
         },
         {
           "itemId": 3041,
@@ -720,7 +725,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 519
+          "purchaseSamples": 543
         },
         {
           "itemId": 3135,
@@ -736,7 +741,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 96
+          "purchaseSamples": 100
         }
       ],
       "seedPair": {
@@ -751,7 +756,7 @@
         "games": 3,
         "wins": 3,
         "winrate": 1,
-        "score": 48220934.024398156
+        "score": 50899918.21114963
       },
       "runes": {
         "primaryStyle": {
@@ -832,13 +837,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 15576,
+    "totalGames": 16433,
     "patchesUsed": [
-      "16.23"
+      "16.23",
+      "16.22"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5070621468926554,
+    "winrate": 0.5080630438751293,
     "items": [
       {
         "itemId": 3116,
@@ -846,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 11476
+        "purchaseSamples": 11983
       },
       {
         "itemId": 3118,
@@ -854,7 +860,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 3327
+        "purchaseSamples": 3479
       },
       {
         "itemId": 2503,
@@ -862,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 2893
+        "purchaseSamples": 3042
       },
       {
         "itemId": 3173,
@@ -878,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 3576
+        "purchaseSamples": 3777
       },
       {
         "itemId": 3157,
@@ -886,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 5499
+        "purchaseSamples": 5751
       }
     ],
     "runes": {
@@ -940,15 +946,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 15576,
-      "games": 1851,
-      "confidencePct": 0.11883667180277349
+      "sampleGames": 16433,
+      "games": 1947,
+      "confidencePct": 0.1184811050934096
     },
     "position": {
       "role": "UTILITY",
-      "games": 5894,
-      "sampleGames": 15576,
-      "confidencePct": 0.3784026707755521
+      "games": 6232,
+      "sampleGames": 16433,
+      "confidencePct": 0.3792369013570255
     },
     "skillOrder": {
       "order": [
@@ -956,9 +962,9 @@
         "W",
         "E"
       ],
-      "games": 12711,
-      "sampleGames": 15034,
-      "confidencePct": 0.845483570573367
+      "games": 13298,
+      "sampleGames": 15724,
+      "confidencePct": 0.8457135588908674
     }
   }
 }

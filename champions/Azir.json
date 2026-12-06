@@ -1,7 +1,7 @@
 {
   "championId": "Azir",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-05T00:54:35.979Z",
+  "generatedAt": "2026-12-06T22:14:42.829Z",
   "corePairs": [
     {
       "itemIds": [
@@ -12,10 +12,24 @@
         "Randuin's Omen",
         "Rod of Ages"
       ],
-      "games": 5,
-      "wins": 4,
-      "winrate": 0.8,
-      "score": 489578659.4532645
+      "games": 6,
+      "wins": 5,
+      "winrate": 0.8333333333333334,
+      "score": 479451929.8224004
+    },
+    {
+      "itemIds": [
+        3075,
+        3143
+      ],
+      "names": [
+        "Thornmail",
+        "Randuin's Omen"
+      ],
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 214418125.80610815
     },
     {
       "itemIds": [
@@ -29,7 +43,7 @@
       "games": 7,
       "wins": 3,
       "winrate": 0.42857142857142855,
-      "score": 102028079.4344265
+      "score": 90711640.08443208
     },
     {
       "itemIds": [
@@ -43,7 +57,7 @@
       "games": 4,
       "wins": 1,
       "winrate": 0.25,
-      "score": 81972108.66646212
+      "score": 83327852.16151185
     },
     {
       "itemIds": [
@@ -57,21 +71,7 @@
       "games": 4,
       "wins": 2,
       "winrate": 0.5,
-      "score": 38916063.35659438
-    },
-    {
-      "itemIds": [
-        3100,
-        6655
-      ],
-      "names": [
-        "Lich Bane",
-        "Luden's Echo"
-      ],
-      "games": 4,
-      "wins": 2,
-      "winrate": 0.5,
-      "score": 20810592.01761619
+      "score": 39030290.25250388
     }
   ],
   "builds": [
@@ -79,9 +79,10 @@
       "id": "Azir-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 12071,
+      "totalGames": 12644,
       "patchesUsed": [
-        "16.23"
+        "16.23",
+        "16.22"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -92,7 +93,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 19
+          "purchaseSamples": 26
         },
         {
           "itemId": 3175,
@@ -108,23 +109,23 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 216
-        },
-        {
-          "itemId": 3089,
-          "name": "Rabadon's Deathcap",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 3426
+          "purchaseSamples": 221
         },
         {
           "itemId": 3143,
           "name": "Randuin's Omen",
           "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 21
+        },
+        {
+          "itemId": 3089,
+          "name": "Rabadon's Deathcap",
+          "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 4.5,
-          "purchaseSamples": 16
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 3592
         },
         {
           "itemId": 3135,
@@ -132,7 +133,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 1220
+          "purchaseSamples": 1256
         }
       ],
       "seedPair": {
@@ -144,10 +145,10 @@
           "Randuin's Omen",
           "Rod of Ages"
         ],
-        "games": 5,
-        "wins": 4,
-        "winrate": 0.8,
-        "score": 489578659.4532645
+        "games": 6,
+        "wins": 5,
+        "winrate": 0.8333333333333334,
+        "score": 479451929.8224004
       },
       "runes": {
         "primaryStyle": {
@@ -200,15 +201,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 5,
+        "sampleGames": 6,
         "games": 3,
-        "confidencePct": 0.6
+        "confidencePct": 0.5
       },
       "position": {
         "role": "TOP",
-        "games": 4,
-        "sampleGames": 5,
-        "confidencePct": 0.8
+        "games": 5,
+        "sampleGames": 6,
+        "confidencePct": 0.8333333333333334
       },
       "skillOrder": {
         "order": [
@@ -216,8 +217,8 @@
           "Q",
           "E"
         ],
-        "games": 5,
-        "sampleGames": 5,
+        "games": 6,
+        "sampleGames": 6,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -230,9 +231,154 @@
       "id": "Azir-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 12071,
+      "totalGames": 12644,
       "patchesUsed": [
-        "16.23"
+        "16.23",
+        "16.22"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 58
+        },
+        {
+          "itemId": 3075,
+          "name": "Thornmail",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2.5,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 996
+        },
+        {
+          "itemId": 3143,
+          "name": "Randuin's Omen",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 21
+        },
+        {
+          "itemId": 3089,
+          "name": "Rabadon's Deathcap",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 3592
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3075,
+          3143
+        ],
+        "names": [
+          "Thornmail",
+          "Randuin's Omen"
+        ],
+        "games": 3,
+        "wins": 1,
+        "winrate": 0.3333333333333333,
+        "score": 214418125.80610815
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8005,
+          "name": "Press the Attack"
+        },
+        "primaryPerks": [
+          {
+            "id": 9101,
+            "name": "Absorb Life"
+          },
+          {
+            "id": 9104,
+            "name": "Legend: Alacrity"
+          },
+          {
+            "id": 8014,
+            "name": "Coup de Grace"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8473,
+            "name": "Bone Plating"
+          },
+          {
+            "id": 8451,
+            "name": "Overgrowth"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
+      },
+      "position": {
+        "role": "TOP",
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "W",
+          "Q",
+          "E"
+        ],
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 1,
+        "wins": 0,
+        "winrate": 0
+      }
+    },
+    {
+      "id": "Azir-3",
+      "buildIndex": 2,
+      "rarityVariant": "normal",
+      "totalGames": 12644,
+      "patchesUsed": [
+        "16.23",
+        "16.22"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -243,7 +389,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 6
+          "purchaseSamples": 8
         },
         {
           "itemId": 3175,
@@ -259,7 +405,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 216
+          "purchaseSamples": 221
         },
         {
           "itemId": 6653,
@@ -267,7 +413,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 952
+          "purchaseSamples": 996
         },
         {
           "itemId": 3100,
@@ -275,7 +421,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 695
+          "purchaseSamples": 718
         },
         {
           "itemId": 3089,
@@ -283,7 +429,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 3426
+          "purchaseSamples": 3592
         }
       ],
       "seedPair": {
@@ -298,7 +444,7 @@
         "games": 7,
         "wins": 3,
         "winrate": 0.42857142857142855,
-        "score": 102028079.4344265
+        "score": 90711640.08443208
       },
       "runes": {
         "primaryStyle": {
@@ -378,12 +524,13 @@
       }
     },
     {
-      "id": "Azir-3",
-      "buildIndex": 2,
+      "id": "Azir-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 12071,
+      "totalGames": 12644,
       "patchesUsed": [
-        "16.23"
+        "16.23",
+        "16.22"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -402,7 +549,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 695
+          "purchaseSamples": 719
         },
         {
           "itemId": 6653,
@@ -410,7 +557,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 952
+          "purchaseSamples": 996
         },
         {
           "itemId": 2524,
@@ -426,7 +573,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 503
+          "purchaseSamples": 519
         },
         {
           "itemId": 3089,
@@ -434,7 +581,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 3426
+          "purchaseSamples": 3592
         }
       ],
       "seedPair": {
@@ -449,7 +596,7 @@
         "games": 4,
         "wins": 1,
         "winrate": 0.25,
-        "score": 81972108.66646212
+        "score": 83327852.16151185
       },
       "runes": {
         "primaryStyle": {
@@ -529,12 +676,13 @@
       }
     },
     {
-      "id": "Azir-4",
-      "buildIndex": 3,
+      "id": "Azir-5",
+      "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 12071,
+      "totalGames": 12644,
       "patchesUsed": [
-        "16.23"
+        "16.23",
+        "16.22"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -553,7 +701,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 695
+          "purchaseSamples": 719
         },
         {
           "itemId": 4633,
@@ -561,7 +709,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 216
+          "purchaseSamples": 221
         },
         {
           "itemId": 3137,
@@ -569,7 +717,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 116
+          "purchaseSamples": 121
         },
         {
           "itemId": 3041,
@@ -577,7 +725,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 377
+          "purchaseSamples": 391
         },
         {
           "itemId": 3165,
@@ -585,7 +733,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 49
+          "purchaseSamples": 52
         }
       ],
       "seedPair": {
@@ -600,7 +748,7 @@
         "games": 4,
         "wins": 2,
         "winrate": 0.5,
-        "score": 38916063.35659438
+        "score": 39030290.25250388
       },
       "runes": {
         "primaryStyle": {
@@ -678,167 +826,17 @@
         "wins": 0,
         "winrate": null
       }
-    },
-    {
-      "id": "Azir-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 12071,
-      "patchesUsed": [
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6655,
-          "name": "Luden's Echo",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 35
-        },
-        {
-          "itemId": 4646,
-          "name": "Stormsurge",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 430
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 58
-        },
-        {
-          "itemId": 3100,
-          "name": "Lich Bane",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 695
-        },
-        {
-          "itemId": 4628,
-          "name": "Horizon Focus",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 284
-        },
-        {
-          "itemId": 3102,
-          "name": "Banshee's Veil",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 552
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3100,
-          6655
-        ],
-        "names": [
-          "Lich Bane",
-          "Luden's Echo"
-        ],
-        "games": 4,
-        "wins": 2,
-        "winrate": 0.5,
-        "score": 20810592.01761619
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "keystone": {
-          "id": 9923,
-          "name": "Hail of Blades"
-        },
-        "primaryPerks": [
-          {
-            "id": 8126,
-            "name": "Cheap Shot"
-          },
-          {
-            "id": 8140,
-            "name": "Grisly Mementos"
-          },
-          {
-            "id": 8135,
-            "name": "Treasure Hunter"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8237,
-            "name": "Scorch"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 4,
-        "games": 1,
-        "confidencePct": 0.25
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 2,
-        "sampleGames": 4,
-        "confidencePct": 0.5
-      },
-      "skillOrder": {
-        "order": [
-          "W",
-          "Q",
-          "E"
-        ],
-        "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
     }
   ],
   "metaBuild": {
-    "totalGames": 12071,
+    "totalGames": 12644,
     "patchesUsed": [
-      "16.23"
+      "16.23",
+      "16.22"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.48372131554966447,
+    "winrate": 0.4834704207529263,
     "items": [
       {
         "itemId": 3115,
@@ -846,7 +844,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 10380
+        "purchaseSamples": 10757
       },
       {
         "itemId": 3175,
@@ -862,7 +860,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 5574
+        "purchaseSamples": 5788
       },
       {
         "itemId": 3089,
@@ -870,7 +868,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 3426
+        "purchaseSamples": 3592
       },
       {
         "itemId": 3157,
@@ -878,7 +876,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 3054
+        "purchaseSamples": 3156
       },
       {
         "itemId": 3135,
@@ -886,7 +884,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 5,
-        "purchaseSamples": 1220
+        "purchaseSamples": 1256
       }
     ],
     "runes": {
@@ -940,15 +938,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 12071,
-      "games": 2224,
-      "confidencePct": 0.18424322757020958
+      "sampleGames": 12644,
+      "games": 2295,
+      "confidencePct": 0.18150901613413475
     },
     "position": {
       "role": "MIDDLE",
-      "games": 10532,
-      "sampleGames": 12071,
-      "confidencePct": 0.8725043492668378
+      "games": 10985,
+      "sampleGames": 12644,
+      "confidencePct": 0.8687915216703574
     },
     "skillOrder": {
       "order": [
@@ -956,9 +954,9 @@
         "Q",
         "E"
       ],
-      "games": 11612,
-      "sampleGames": 11724,
-      "confidencePct": 0.9904469464346639
+      "games": 12031,
+      "sampleGames": 12150,
+      "confidencePct": 0.9902057613168724
     }
   }
 }
