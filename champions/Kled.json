@@ -1,8 +1,36 @@
 {
   "championId": "Kled",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-06T22:14:42.829Z",
+  "generatedAt": "2026-12-07T23:53:16.005Z",
   "corePairs": [
+    {
+      "itemIds": [
+        2520,
+        6694
+      ],
+      "names": [
+        "Bastionbreaker",
+        "Serylda's Grudge"
+      ],
+      "games": 4,
+      "wins": 3,
+      "winrate": 0.75,
+      "score": 301080227.1979219
+    },
+    {
+      "itemIds": [
+        2502,
+        2504
+      ],
+      "names": [
+        "Unending Despair",
+        "Kaenic Rookern"
+      ],
+      "games": 3,
+      "wins": 2,
+      "winrate": 0.6666666666666666,
+      "score": 278670537.5511846
+    },
     {
       "itemIds": [
         3179,
@@ -15,7 +43,7 @@
       "games": 6,
       "wins": 3,
       "winrate": 0.5,
-      "score": 127737808.32029477
+      "score": 125621588.16988733
     },
     {
       "itemIds": [
@@ -29,7 +57,7 @@
       "games": 8,
       "wins": 6,
       "winrate": 0.75,
-      "score": 52261323.95625164
+      "score": 54204312.2799017
     },
     {
       "itemIds": [
@@ -43,35 +71,7 @@
       "games": 5,
       "wins": 3,
       "winrate": 0.6,
-      "score": 32429838.494022235
-    },
-    {
-      "itemIds": [
-        3142,
-        6698
-      ],
-      "names": [
-        "Youmuu's Ghostblade",
-        "Profane Hydra"
-      ],
-      "games": 21,
-      "wins": 15,
-      "winrate": 0.7142857142857143,
-      "score": 30995996.73034912
-    },
-    {
-      "itemIds": [
-        6673,
-        6697
-      ],
-      "names": [
-        "Immortal Shieldbow",
-        "Hubris"
-      ],
-      "games": 4,
-      "wins": 1,
-      "winrate": 0.25,
-      "score": 24115847.05006918
+      "score": 35537165.64877594
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Kled-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 8125,
+      "totalGames": 8727,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -88,28 +88,332 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 3179,
-          "name": "Umbral Glaive",
+          "itemId": 6698,
+          "name": "Profane Hydra",
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 23
+          "purchaseSamples": 1018
         },
+        {
+          "itemId": 3142,
+          "name": "Youmuu's Ghostblade",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 34
+        },
+        {
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 4698
+        },
+        {
+          "itemId": 2520,
+          "name": "Bastionbreaker",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 108
+        },
+        {
+          "itemId": 6696,
+          "name": "Axiom Arc",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 47
+        },
+        {
+          "itemId": 6694,
+          "name": "Serylda's Grudge",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 17
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          2520,
+          6694
+        ],
+        "names": [
+          "Bastionbreaker",
+          "Serylda's Grudge"
+        ],
+        "games": 4,
+        "wins": 3,
+        "winrate": 0.75,
+        "score": 301080227.1979219
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8010,
+          "name": "Conqueror"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9104,
+            "name": "Legend: Alacrity"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8143,
+            "name": "Sudden Impact"
+          },
+          {
+            "id": 8106,
+            "name": "Ultimate Hunter"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 2,
+        "confidencePct": 0.5
+      },
+      "position": {
+        "role": "BOTTOM",
+        "games": 2,
+        "sampleGames": 4,
+        "confidencePct": 0.5
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 3,
+        "sampleGames": 4,
+        "confidencePct": 0.75
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Kled-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 8727,
+      "patchesUsed": [
+        "16.23",
+        "16.22"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 4698
+        },
+        {
+          "itemId": 2501,
+          "name": "Overlord's Bloodmail",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 1556
+        },
+        {
+          "itemId": 3075,
+          "name": "Thornmail",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 46
+        },
+        {
+          "itemId": 2502,
+          "name": "Unending Despair",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 13
+        },
+        {
+          "itemId": 2504,
+          "name": "Kaenic Rookern",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 82
+        },
+        {
+          "itemId": 6665,
+          "name": "Jak'Sho, The Protean",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 97
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          2502,
+          2504
+        ],
+        "names": [
+          "Unending Despair",
+          "Kaenic Rookern"
+        ],
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 278670537.5511846
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8008,
+          "name": "Lethal Tempo"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9104,
+            "name": "Legend: Alacrity"
+          },
+          {
+            "id": 8299,
+            "name": "Last Stand"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8446,
+            "name": "Demolish"
+          },
+          {
+            "id": 8444,
+            "name": "Second Wind"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 2,
+        "confidencePct": 0.6666666666666666
+      },
+      "position": {
+        "role": "BOTTOM",
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Kled-3",
+      "buildIndex": 2,
+      "rarityVariant": "normal",
+      "totalGames": 8727,
+      "patchesUsed": [
+        "16.23",
+        "16.22"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
         {
           "itemId": 6697,
           "name": "Hubris",
           "isBoots": false,
-          "order": 2,
+          "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 196
+          "purchaseSamples": 225
         },
         {
           "itemId": 6698,
           "name": "Profane Hydra",
           "isBoots": false,
-          "order": 3,
+          "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 905
+          "purchaseSamples": 1018
+        },
+        {
+          "itemId": 3179,
+          "name": "Umbral Glaive",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 25
         },
         {
           "itemId": 3047,
@@ -117,7 +421,7 @@
           "isBoots": true,
           "order": 4,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 4221
+          "purchaseSamples": 4698
         },
         {
           "itemId": 6695,
@@ -125,7 +429,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 414
+          "purchaseSamples": 481
         },
         {
           "itemId": 6676,
@@ -133,7 +437,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 243
+          "purchaseSamples": 268
         }
       ],
       "seedPair": {
@@ -148,7 +452,7 @@
         "games": 6,
         "wins": 3,
         "winrate": 0.5,
-        "score": 127737808.32029477
+        "score": 125621588.16988733
       },
       "runes": {
         "primaryStyle": {
@@ -228,10 +532,10 @@
       }
     },
     {
-      "id": "Kled-2",
-      "buildIndex": 1,
+      "id": "Kled-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 8125,
+      "totalGames": 8727,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -245,7 +549,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 905
+          "purchaseSamples": 1018
         },
         {
           "itemId": 3142,
@@ -253,7 +557,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 31
+          "purchaseSamples": 34
         },
         {
           "itemId": 3047,
@@ -261,7 +565,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 4221
+          "purchaseSamples": 4698
         },
         {
           "itemId": 6676,
@@ -269,7 +573,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 243
+          "purchaseSamples": 268
         },
         {
           "itemId": 6695,
@@ -277,7 +581,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 414
+          "purchaseSamples": 481
         },
         {
           "itemId": 3036,
@@ -285,7 +589,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 296
+          "purchaseSamples": 348
         }
       ],
       "seedPair": {
@@ -300,7 +604,7 @@
         "games": 8,
         "wins": 6,
         "winrate": 0.75,
-        "score": 52261323.95625164
+        "score": 54204312.2799017
       },
       "runes": {
         "primaryStyle": {
@@ -369,9 +673,9 @@
           "W",
           "E"
         ],
-        "games": 5,
-        "sampleGames": 7,
-        "confidencePct": 0.7142857142857143
+        "games": 6,
+        "sampleGames": 8,
+        "confidencePct": 0.75
       },
       "asWholeSet": {
         "games": 0,
@@ -380,10 +684,10 @@
       }
     },
     {
-      "id": "Kled-3",
-      "buildIndex": 2,
+      "id": "Kled-5",
+      "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 8125,
+      "totalGames": 8727,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -397,7 +701,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 196
+          "purchaseSamples": 225
         },
         {
           "itemId": 3142,
@@ -405,7 +709,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 31
+          "purchaseSamples": 34
         },
         {
           "itemId": 3047,
@@ -413,7 +717,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 4221
+          "purchaseSamples": 4698
         },
         {
           "itemId": 6676,
@@ -421,7 +725,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 243
+          "purchaseSamples": 268
         },
         {
           "itemId": 6673,
@@ -429,7 +733,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 57
+          "purchaseSamples": 64
         },
         {
           "itemId": 3031,
@@ -437,7 +741,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 54
+          "purchaseSamples": 63
         }
       ],
       "seedPair": {
@@ -452,7 +756,7 @@
         "games": 4,
         "wins": 1,
         "winrate": 0.25,
-        "score": 24115847.05006918
+        "score": 22875374.619503323
       },
       "runes": {
         "primaryStyle": {
@@ -530,321 +834,17 @@
         "wins": 0,
         "winrate": null
       }
-    },
-    {
-      "id": "Kled-4",
-      "buildIndex": 3,
-      "rarityVariant": "normal",
-      "totalGames": 8125,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 4221
-        },
-        {
-          "itemId": 3302,
-          "name": "Terminus",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 126
-        },
-        {
-          "itemId": 2525,
-          "name": "Protoplasm Harness",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 95
-        },
-        {
-          "itemId": 6333,
-          "name": "Death's Dance",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 407
-        },
-        {
-          "itemId": 6665,
-          "name": "Jak'Sho, The Protean",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 85
-        },
-        {
-          "itemId": 3075,
-          "name": "Thornmail",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 45
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          2525,
-          3302
-        ],
-        "names": [
-          "Protoplasm Harness",
-          "Terminus"
-        ],
-        "games": 83,
-        "wins": 45,
-        "winrate": 0.5421686746987951,
-        "score": 16161399.36830605
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8010,
-          "name": "Conqueror"
-        },
-        "primaryPerks": [
-          {
-            "id": 9111,
-            "name": "Triumph"
-          },
-          {
-            "id": 9104,
-            "name": "Legend: Alacrity"
-          },
-          {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8473,
-            "name": "Bone Plating"
-          },
-          {
-            "id": 8446,
-            "name": "Demolish"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 83,
-        "games": 29,
-        "confidencePct": 0.3493975903614458
-      },
-      "position": {
-        "role": "TOP",
-        "games": 71,
-        "sampleGames": 83,
-        "confidencePct": 0.8554216867469879
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 82,
-        "sampleGames": 82,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Kled-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 8125,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 4221
-        },
-        {
-          "itemId": 2501,
-          "name": "Overlord's Bloodmail",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 1398
-        },
-        {
-          "itemId": 6665,
-          "name": "Jak'Sho, The Protean",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 85
-        },
-        {
-          "itemId": 3075,
-          "name": "Thornmail",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 45
-        },
-        {
-          "itemId": 2502,
-          "name": "Unending Despair",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 11
-        },
-        {
-          "itemId": 2504,
-          "name": "Kaenic Rookern",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 70
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          2501,
-          2502
-        ],
-        "names": [
-          "Overlord's Bloodmail",
-          "Unending Despair"
-        ],
-        "games": 5,
-        "wins": 3,
-        "winrate": 0.6,
-        "score": 13908760.469799465
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8008,
-          "name": "Lethal Tempo"
-        },
-        "primaryPerks": [
-          {
-            "id": 9111,
-            "name": "Triumph"
-          },
-          {
-            "id": 9104,
-            "name": "Legend: Alacrity"
-          },
-          {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8446,
-            "name": "Demolish"
-          },
-          {
-            "id": 8444,
-            "name": "Second Wind"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 5,
-        "games": 3,
-        "confidencePct": 0.6
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 3,
-        "sampleGames": 5,
-        "confidencePct": 0.6
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 5,
-        "sampleGames": 5,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
     }
   ],
   "metaBuild": {
-    "totalGames": 8125,
+    "totalGames": 8727,
     "patchesUsed": [
       "16.23",
       "16.22"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5088,
+    "winrate": 0.5094534204193881,
     "items": [
       {
         "itemId": 3748,
@@ -852,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 5996
+        "purchaseSamples": 6664
       },
       {
         "itemId": 3047,
@@ -860,7 +860,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 4221
+        "purchaseSamples": 4698
       },
       {
         "itemId": 3071,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 3412
+        "purchaseSamples": 3793
       },
       {
         "itemId": 3181,
@@ -876,7 +876,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 1765
+        "purchaseSamples": 1992
       },
       {
         "itemId": 2501,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 1398
+        "purchaseSamples": 1556
       },
       {
         "itemId": 3053,
@@ -892,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 1183
+        "purchaseSamples": 1328
       }
     ],
     "runes": {
@@ -946,15 +946,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 8125,
-      "games": 1854,
-      "confidencePct": 0.22818461538461537
+      "sampleGames": 8727,
+      "games": 2009,
+      "confidencePct": 0.2302051105763722
     },
     "position": {
       "role": "TOP",
-      "games": 7494,
-      "sampleGames": 8125,
-      "confidencePct": 0.9223384615384616
+      "games": 8048,
+      "sampleGames": 8727,
+      "confidencePct": 0.9221954852755815
     },
     "skillOrder": {
       "order": [
@@ -962,9 +962,9 @@
         "W",
         "E"
       ],
-      "games": 7675,
-      "sampleGames": 7773,
-      "confidencePct": 0.9873922552425061
+      "games": 8590,
+      "sampleGames": 8708,
+      "confidencePct": 0.9864492420762517
     }
   }
 }
