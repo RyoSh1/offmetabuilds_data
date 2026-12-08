@@ -1,8 +1,22 @@
 {
   "championId": "Malzahar",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-07T23:53:16.005Z",
+  "generatedAt": "2026-12-08T22:50:04.694Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3742,
+        4005
+      ],
+      "names": [
+        "Dead Man's Plate",
+        "Imperial Mandate"
+      ],
+      "games": 3,
+      "wins": 2,
+      "winrate": 0.6666666666666666,
+      "score": 1142317592.1165557
+    },
     {
       "itemIds": [
         3118,
@@ -12,10 +26,10 @@
         "Malignance",
         "Imperial Mandate"
       ],
-      "games": 16,
+      "games": 17,
       "wins": 4,
-      "winrate": 0.25,
-      "score": 22810993.651950773
+      "winrate": 0.23529411764705882,
+      "score": 20215018.444548436
     },
     {
       "itemIds": [
@@ -29,7 +43,7 @@
       "games": 3,
       "wins": 1,
       "winrate": 0.3333333333333333,
-      "score": 13760889.663643524
+      "score": 13487244.10772859
     },
     {
       "itemIds": [
@@ -43,7 +57,7 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 12908591.05333169
+      "score": 11774565.287133856
     },
     {
       "itemIds": [
@@ -57,21 +71,7 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 10604785.353414455
-    },
-    {
-      "itemIds": [
-        3089,
-        6657
-      ],
-      "names": [
-        "Rabadon's Deathcap",
-        "Rod of Ages"
-      ],
-      "games": 3,
-      "wins": 1,
-      "winrate": 0.3333333333333333,
-      "score": 3344050.127650463
+      "score": 9976602.78980137
     }
   ],
   "builds": [
@@ -79,7 +79,151 @@
       "id": "Malzahar-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 11931,
+      "totalGames": 13130,
+      "patchesUsed": [
+        "16.23",
+        "16.22"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3742,
+          "name": "Dead Man's Plate",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 5
+        },
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 42
+        },
+        {
+          "itemId": 4005,
+          "name": "Imperial Mandate",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 37
+        },
+        {
+          "itemId": 3152,
+          "name": "Hextech Rocketbelt",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 200
+        },
+        {
+          "itemId": 2065,
+          "name": "Shurelya's Battlesong",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 51
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3742,
+          4005
+        ],
+        "names": [
+          "Dead Man's Plate",
+          "Imperial Mandate"
+        ],
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 1142317592.1165557
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8992,
+          "name": "Deathfire Touch"
+        },
+        "primaryPerks": [
+          {
+            "id": 8224,
+            "name": "Axiom Arcanist"
+          },
+          {
+            "id": 8234,
+            "name": "Celerity"
+          },
+          {
+            "id": 8232,
+            "name": "Waterwalking"
+          }
+        ],
+        "subStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8139,
+            "name": "Taste of Blood"
+          },
+          {
+            "id": 8106,
+            "name": "Ultimate Hunter"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5007,
+            "name": "Ability Haste"
+          },
+          {
+            "id": 5010,
+            "name": "Move Speed"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 3,
+        "confidencePct": 1
+      },
+      "position": {
+        "role": "UTILITY",
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "E",
+          "W",
+          "Q"
+        ],
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Malzahar-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 13130,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -93,7 +237,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 1546
+          "purchaseSamples": 1666
         },
         {
           "itemId": 3175,
@@ -101,7 +245,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 38
+          "purchaseSamples": 42
         },
         {
           "itemId": 4005,
@@ -109,7 +253,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 31
+          "purchaseSamples": 37
         },
         {
           "itemId": 3152,
@@ -117,7 +261,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 196
+          "purchaseSamples": 200
         },
         {
           "itemId": 3089,
@@ -125,7 +269,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 854
+          "purchaseSamples": 913
         },
         {
           "itemId": 3157,
@@ -133,7 +277,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 1611
+          "purchaseSamples": 1692
         }
       ],
       "seedPair": {
@@ -145,10 +289,10 @@
           "Malignance",
           "Imperial Mandate"
         ],
-        "games": 16,
+        "games": 17,
         "wins": 4,
-        "winrate": 0.25,
-        "score": 22810993.651950773
+        "winrate": 0.23529411764705882,
+        "score": 20215018.444548436
       },
       "runes": {
         "primaryStyle": {
@@ -201,25 +345,25 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 16,
+        "sampleGames": 17,
         "games": 2,
-        "confidencePct": 0.125
+        "confidencePct": 0.11764705882352941
       },
       "position": {
         "role": "UTILITY",
-        "games": 13,
-        "sampleGames": 16,
-        "confidencePct": 0.8125
+        "games": 14,
+        "sampleGames": 17,
+        "confidencePct": 0.8235294117647058
       },
       "skillOrder": {
         "order": [
-          "E",
           "Q",
+          "E",
           "W"
         ],
-        "games": 7,
-        "sampleGames": 16,
-        "confidencePct": 0.4375
+        "games": 8,
+        "sampleGames": 17,
+        "confidencePct": 0.47058823529411764
       },
       "asWholeSet": {
         "games": 0,
@@ -228,10 +372,10 @@
       }
     },
     {
-      "id": "Malzahar-2",
-      "buildIndex": 1,
+      "id": "Malzahar-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 11931,
+      "totalGames": 13130,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -245,7 +389,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 38
+          "purchaseSamples": 42
         },
         {
           "itemId": 4646,
@@ -253,7 +397,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 425
+          "purchaseSamples": 451
         },
         {
           "itemId": 4633,
@@ -261,7 +405,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 7
+          "purchaseSamples": 8
         },
         {
           "itemId": 8010,
@@ -269,7 +413,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 565
+          "purchaseSamples": 607
         },
         {
           "itemId": 3165,
@@ -277,7 +421,15 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 337
+          "purchaseSamples": 360
+        },
+        {
+          "itemId": 3157,
+          "name": "Zhonya's Hourglass",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 1692
         }
       ],
       "seedPair": {
@@ -292,7 +444,7 @@
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 13760889.663643524
+        "score": 13487244.10772859
       },
       "runes": {
         "primaryStyle": {
@@ -372,10 +524,10 @@
       }
     },
     {
-      "id": "Malzahar-3",
-      "buildIndex": 2,
+      "id": "Malzahar-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 11931,
+      "totalGames": 13130,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -397,7 +549,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 38
+          "purchaseSamples": 42
         },
         {
           "itemId": 4645,
@@ -405,7 +557,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 1378
+          "purchaseSamples": 1480
         },
         {
           "itemId": 3089,
@@ -413,7 +565,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 854
+          "purchaseSamples": 913
         },
         {
           "itemId": 3135,
@@ -421,7 +573,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 581
+          "purchaseSamples": 612
         },
         {
           "itemId": 3165,
@@ -429,7 +581,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 337
+          "purchaseSamples": 360
         }
       ],
       "seedPair": {
@@ -444,7 +596,7 @@
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 3344050.127650463
+        "score": 3591801.300792365
       },
       "runes": {
         "primaryStyle": {
@@ -524,10 +676,10 @@
       }
     },
     {
-      "id": "Malzahar-4",
-      "buildIndex": 3,
+      "id": "Malzahar-5",
+      "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 11931,
+      "totalGames": 13130,
       "patchesUsed": [
         "16.23",
         "16.22"
@@ -541,7 +693,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 103
+          "purchaseSamples": 108
         },
         {
           "itemId": 3175,
@@ -549,7 +701,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 38
+          "purchaseSamples": 42
         },
         {
           "itemId": 3137,
@@ -557,7 +709,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 216
+          "purchaseSamples": 234
         },
         {
           "itemId": 3165,
@@ -565,7 +717,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 337
+          "purchaseSamples": 360
         },
         {
           "itemId": 3157,
@@ -573,7 +725,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 1611
+          "purchaseSamples": 1692
         },
         {
           "itemId": 3089,
@@ -581,7 +733,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 854
+          "purchaseSamples": 913
         }
       ],
       "seedPair": {
@@ -596,7 +748,7 @@
         "games": 11,
         "wins": 6,
         "winrate": 0.5454545454545454,
-        "score": 2797838.5811475916
+        "score": 2824045.7512125676
       },
       "runes": {
         "primaryStyle": {
@@ -674,169 +826,17 @@
         "wins": 0,
         "winrate": null
       }
-    },
-    {
-      "id": "Malzahar-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 11931,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3118,
-          "name": "Malignance",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 1546
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 38
-        },
-        {
-          "itemId": 4646,
-          "name": "Stormsurge",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 425
-        },
-        {
-          "itemId": 3152,
-          "name": "Hextech Rocketbelt",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 196
-        },
-        {
-          "itemId": 4005,
-          "name": "Imperial Mandate",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 31
-        },
-        {
-          "itemId": 2065,
-          "name": "Shurelya's Battlesong",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 48
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          2065,
-          4646
-        ],
-        "names": [
-          "Shurelya's Battlesong",
-          "Stormsurge"
-        ],
-        "games": 7,
-        "wins": 6,
-        "winrate": 0.8571428571428571,
-        "score": 2430537.154267846
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8992,
-          "name": "Deathfire Touch"
-        },
-        "primaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          },
-          {
-            "id": 8237,
-            "name": "Scorch"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8473,
-            "name": "Bone Plating"
-          },
-          {
-            "id": 8242,
-            "name": "Unflinching"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 7,
-        "games": 2,
-        "confidencePct": 0.2857142857142857
-      },
-      "position": {
-        "role": "MIDDLE",
-        "games": 6,
-        "sampleGames": 7,
-        "confidencePct": 0.8571428571428571
-      },
-      "skillOrder": {
-        "order": [
-          "E",
-          "Q",
-          "W"
-        ],
-        "games": 7,
-        "sampleGames": 7,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
     }
   ],
   "metaBuild": {
-    "totalGames": 11931,
+    "totalGames": 13130,
     "patchesUsed": [
       "16.23",
       "16.22"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.4815187327131003,
+    "winrate": 0.48118811881188117,
     "items": [
       {
         "itemId": 2503,
@@ -844,7 +844,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 10071
+        "purchaseSamples": 10745
       },
       {
         "itemId": 3175,
@@ -852,23 +852,23 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 38
-      },
-      {
-        "itemId": 3116,
-        "name": "Rylai's Crystal Scepter",
-        "isBoots": false,
-        "order": 3,
-        "medianPurchaseOrder": 3,
-        "purchaseSamples": 7743
+        "purchaseSamples": 42
       },
       {
         "itemId": 6653,
         "name": "Liandry's Torment",
         "isBoots": false,
+        "order": 3,
+        "medianPurchaseOrder": 3,
+        "purchaseSamples": 8310
+      },
+      {
+        "itemId": 3116,
+        "name": "Rylai's Crystal Scepter",
+        "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 7742
+        "purchaseSamples": 8260
       },
       {
         "itemId": 4645,
@@ -876,7 +876,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 1378
+        "purchaseSamples": 1480
       },
       {
         "itemId": 3157,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 5,
-        "purchaseSamples": 1611
+        "purchaseSamples": 1692
       }
     ],
     "runes": {
@@ -938,15 +938,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 11931,
-      "games": 3638,
-      "confidencePct": 0.304919956416059
+      "sampleGames": 13130,
+      "games": 3986,
+      "confidencePct": 0.3035795887281036
     },
     "position": {
       "role": "MIDDLE",
-      "games": 9873,
-      "sampleGames": 11931,
-      "confidencePct": 0.8275081719889363
+      "games": 10892,
+      "sampleGames": 13130,
+      "confidencePct": 0.8295506473724296
     },
     "skillOrder": {
       "order": [
@@ -954,9 +954,9 @@
         "Q",
         "W"
       ],
-      "games": 11364,
-      "sampleGames": 11908,
-      "confidencePct": 0.9543164259321465
+      "games": 12119,
+      "sampleGames": 12709,
+      "confidencePct": 0.9535762058383822
     }
   }
 }
