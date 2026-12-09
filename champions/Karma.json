@@ -1,8 +1,22 @@
 {
   "championId": "Karma",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-08T22:50:04.694Z",
+  "generatedAt": "2026-12-09T16:48:32.527Z",
   "corePairs": [
+    {
+      "itemIds": [
+        2503,
+        3137
+      ],
+      "names": [
+        "Blackfire Torch",
+        "Cryptbloom"
+      ],
+      "games": 12,
+      "wins": 7,
+      "winrate": 0.5833333333333334,
+      "score": 3340106257.296431
+    },
     {
       "itemIds": [
         3089,
@@ -12,10 +26,24 @@
         "Rabadon's Deathcap",
         "Cryptbloom"
       ],
-      "games": 16,
+      "games": 17,
       "wins": 5,
-      "winrate": 0.3125,
-      "score": 1733470892.2786849
+      "winrate": 0.29411764705882354,
+      "score": 1667246640.8580582
+    },
+    {
+      "itemIds": [
+        3089,
+        4645
+      ],
+      "names": [
+        "Rabadon's Deathcap",
+        "Shadowflame"
+      ],
+      "games": 39,
+      "wins": 22,
+      "winrate": 0.5641025641025641,
+      "score": 1597973673.8365247
     },
     {
       "itemIds": [
@@ -26,10 +54,10 @@
         "Shadowflame",
         "Stormsurge"
       ],
-      "games": 28,
+      "games": 30,
       "wins": 18,
-      "winrate": 0.6428571428571429,
-      "score": 1364163495.7113545
+      "winrate": 0.6,
+      "score": 1358713654.4804091
     },
     {
       "itemIds": [
@@ -43,35 +71,7 @@
       "games": 9,
       "wins": 5,
       "winrate": 0.5555555555555556,
-      "score": 1354189955.6004179
-    },
-    {
-      "itemIds": [
-        4645,
-        6655
-      ],
-      "names": [
-        "Shadowflame",
-        "Luden's Echo"
-      ],
-      "games": 41,
-      "wins": 22,
-      "winrate": 0.5365853658536586,
-      "score": 1320442689.375448
-    },
-    {
-      "itemIds": [
-        2503,
-        3137
-      ],
-      "names": [
-        "Blackfire Torch",
-        "Cryptbloom"
-      ],
-      "games": 10,
-      "wins": 6,
-      "winrate": 0.6,
-      "score": 1223839205.395604
+      "score": 1353473675.440207
     }
   ],
   "builds": [
@@ -79,10 +79,10 @@
       "id": "Karma-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 38019,
+      "totalGames": 39878,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.24",
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -93,7 +93,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 217
+          "purchaseSamples": 227
         },
         {
           "itemId": 2503,
@@ -101,7 +101,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 88
+          "purchaseSamples": 93
         },
         {
           "itemId": 3158,
@@ -109,7 +109,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 32924
+          "purchaseSamples": 34103
         },
         {
           "itemId": 4645,
@@ -117,74 +117,74 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 236
-        },
-        {
-          "itemId": 3089,
-          "name": "Rabadon's Deathcap",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 160
+          "purchaseSamples": 246
         },
         {
           "itemId": 3137,
           "name": "Cryptbloom",
           "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 88
+        },
+        {
+          "itemId": 3089,
+          "name": "Rabadon's Deathcap",
+          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 85
+          "purchaseSamples": 169
         }
       ],
       "seedPair": {
         "itemIds": [
-          3089,
+          2503,
           3137
         ],
         "names": [
-          "Rabadon's Deathcap",
+          "Blackfire Torch",
           "Cryptbloom"
         ],
-        "games": 16,
-        "wins": 5,
-        "winrate": 0.3125,
-        "score": 1733470892.2786849
+        "games": 12,
+        "wins": 7,
+        "winrate": 0.5833333333333334,
+        "score": 3340106257.296431
       },
       "runes": {
         "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8229,
-          "name": "Arcane Comet"
-        },
-        "primaryPerks": [
-          {
-            "id": 8224,
-            "name": "Axiom Arcanist"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          },
-          {
-            "id": 8237,
-            "name": "Scorch"
-          }
-        ],
-        "subStyle": {
           "id": 8300,
           "name": "Inspiration"
         },
-        "secondaryPerks": [
+        "keystone": {
+          "id": 8369,
+          "name": "First Strike"
+        },
+        "primaryPerks": [
           {
             "id": 8321,
             "name": "Cash Back"
           },
           {
+            "id": 8313,
+            "name": "Triple Tonic"
+          },
+          {
             "id": 8347,
             "name": "Cosmic Insight"
+          }
+        ],
+        "subStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8237,
+            "name": "Scorch"
+          },
+          {
+            "id": 8224,
+            "name": "Axiom Arcanist"
           }
         ],
         "statPerks": [
@@ -201,15 +201,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 16,
-        "games": 3,
-        "confidencePct": 0.1875
+        "sampleGames": 12,
+        "games": 2,
+        "confidencePct": 0.16666666666666666
       },
       "position": {
         "role": "BOTTOM",
-        "games": 8,
-        "sampleGames": 16,
-        "confidencePct": 0.5
+        "games": 5,
+        "sampleGames": 12,
+        "confidencePct": 0.4166666666666667
       },
       "skillOrder": {
         "order": [
@@ -217,9 +217,9 @@
           "E",
           "W"
         ],
-        "games": 14,
-        "sampleGames": 15,
-        "confidencePct": 0.9333333333333333
+        "games": 8,
+        "sampleGames": 10,
+        "confidencePct": 0.8
       },
       "asWholeSet": {
         "games": 0,
@@ -231,10 +231,10 @@
       "id": "Karma-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 38019,
+      "totalGames": 39878,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.24",
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -245,7 +245,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 217
+          "purchaseSamples": 227
         },
         {
           "itemId": 3158,
@@ -253,7 +253,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 32924
+          "purchaseSamples": 34103
         },
         {
           "itemId": 4645,
@@ -261,7 +261,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 236
+          "purchaseSamples": 246
         },
         {
           "itemId": 4646,
@@ -269,7 +269,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 153
+          "purchaseSamples": 158
         },
         {
           "itemId": 4628,
@@ -277,7 +277,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 511
+          "purchaseSamples": 536
         },
         {
           "itemId": 3089,
@@ -285,22 +285,22 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 160
+          "purchaseSamples": 169
         }
       ],
       "seedPair": {
         "itemIds": [
-          4645,
-          4646
+          3089,
+          4645
         ],
         "names": [
-          "Shadowflame",
-          "Stormsurge"
+          "Rabadon's Deathcap",
+          "Shadowflame"
         ],
-        "games": 28,
-        "wins": 18,
-        "winrate": 0.6428571428571429,
-        "score": 1364163495.7113545
+        "games": 39,
+        "wins": 22,
+        "winrate": 0.5641025641025641,
+        "score": 1597973673.8365247
       },
       "runes": {
         "primaryStyle": {
@@ -353,15 +353,15 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 28,
-        "games": 5,
-        "confidencePct": 0.17857142857142858
+        "sampleGames": 39,
+        "games": 4,
+        "confidencePct": 0.10256410256410256
       },
       "position": {
         "role": "MIDDLE",
-        "games": 15,
-        "sampleGames": 28,
-        "confidencePct": 0.5357142857142857
+        "games": 16,
+        "sampleGames": 39,
+        "confidencePct": 0.41025641025641024
       },
       "skillOrder": {
         "order": [
@@ -369,9 +369,9 @@
           "E",
           "W"
         ],
-        "games": 21,
-        "sampleGames": 28,
-        "confidencePct": 0.75
+        "games": 29,
+        "sampleGames": 37,
+        "confidencePct": 0.7837837837837838
       },
       "asWholeSet": {
         "games": 0,
@@ -383,10 +383,10 @@
       "id": "Karma-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 38019,
+      "totalGames": 39878,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.24",
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -397,7 +397,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 125
+          "purchaseSamples": 133
         },
         {
           "itemId": 3158,
@@ -405,7 +405,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 32924
+          "purchaseSamples": 34103
         },
         {
           "itemId": 3110,
@@ -413,7 +413,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 117
+          "purchaseSamples": 120
         },
         {
           "itemId": 6653,
@@ -421,7 +421,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 111
+          "purchaseSamples": 115
         },
         {
           "itemId": 4629,
@@ -429,7 +429,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 343
+          "purchaseSamples": 361
         },
         {
           "itemId": 3121,
@@ -449,10 +449,10 @@
           "Frozen Heart",
           "Fimbulwinter"
         ],
-        "games": 6,
+        "games": 7,
         "wins": 5,
-        "winrate": 0.8333333333333334,
-        "score": 978631288.6112752
+        "winrate": 0.7142857142857143,
+        "score": 924445135.303902
       },
       "runes": {
         "primaryStyle": {
@@ -505,14 +505,14 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 6,
+        "sampleGames": 7,
         "games": 2,
-        "confidencePct": 0.3333333333333333
+        "confidencePct": 0.2857142857142857
       },
       "position": {
         "role": "TOP",
-        "games": 6,
-        "sampleGames": 6,
+        "games": 7,
+        "sampleGames": 7,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -535,10 +535,10 @@
       "id": "Karma-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 38019,
+      "totalGames": 39878,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.24",
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -549,7 +549,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 125
+          "purchaseSamples": 133
         },
         {
           "itemId": 3118,
@@ -557,7 +557,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 3486
+          "purchaseSamples": 3652
         },
         {
           "itemId": 3158,
@@ -565,7 +565,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 32924
+          "purchaseSamples": 34103
         },
         {
           "itemId": 3003,
@@ -573,7 +573,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 176
+          "purchaseSamples": 187
         },
         {
           "itemId": 3121,
@@ -604,7 +604,7 @@
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 788693576.7913264
+        "score": 764170363.053625
       },
       "runes": {
         "primaryStyle": {
@@ -685,14 +685,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 38019,
+    "totalGames": 39878,
     "patchesUsed": [
-      "16.23",
-      "16.22"
+      "16.24",
+      "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.48415266051184935,
+    "winrate": 0.48367520938863534,
     "items": [
       {
         "itemId": 6620,
@@ -700,7 +700,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 22839
+        "purchaseSamples": 23604
       },
       {
         "itemId": 3158,
@@ -708,7 +708,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 32924
+        "purchaseSamples": 34103
       },
       {
         "itemId": 6617,
@@ -716,7 +716,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 20631
+        "purchaseSamples": 21352
       },
       {
         "itemId": 3222,
@@ -724,7 +724,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 8713
+        "purchaseSamples": 8982
       },
       {
         "itemId": 3107,
@@ -732,7 +732,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 6701
+        "purchaseSamples": 6941
       },
       {
         "itemId": 2065,
@@ -740,7 +740,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 5373
+        "purchaseSamples": 5563
       }
     ],
     "runes": {
@@ -794,15 +794,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 38019,
-      "games": 9497,
-      "confidencePct": 0.2497961545543018
+      "sampleGames": 39878,
+      "games": 9896,
+      "confidencePct": 0.24815687847936205
     },
     "position": {
       "role": "UTILITY",
-      "games": 35992,
-      "sampleGames": 38019,
-      "confidencePct": 0.9466845524606118
+      "games": 37739,
+      "sampleGames": 39878,
+      "confidencePct": 0.9463614022769447
     },
     "skillOrder": {
       "order": [
@@ -810,9 +810,9 @@
         "E",
         "W"
       ],
-      "games": 18323,
-      "sampleGames": 37388,
-      "confidencePct": 0.49007703006312187
+      "games": 18996,
+      "sampleGames": 38682,
+      "confidencePct": 0.4910811230029471
     }
   }
 }

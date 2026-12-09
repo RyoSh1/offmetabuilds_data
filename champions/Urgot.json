@@ -1,7 +1,7 @@
 {
   "championId": "Urgot",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-08T22:50:04.694Z",
+  "generatedAt": "2026-12-09T16:48:32.527Z",
   "corePairs": [
     {
       "itemIds": [
@@ -15,7 +15,7 @@
       "games": 8,
       "wins": 5,
       "winrate": 0.625,
-      "score": 212808845.71815154
+      "score": 224276731.4591743
     },
     {
       "itemIds": [
@@ -29,7 +29,7 @@
       "games": 50,
       "wins": 22,
       "winrate": 0.44,
-      "score": 205512518.1335869
+      "score": 220381311.45011306
     },
     {
       "itemIds": [
@@ -43,7 +43,7 @@
       "games": 4,
       "wins": 4,
       "winrate": 1,
-      "score": 70220969.25045621
+      "score": 71166094.5028094
     },
     {
       "itemIds": [
@@ -57,21 +57,21 @@
       "games": 3,
       "wins": 3,
       "winrate": 1,
-      "score": 55083535.38786487
+      "score": 58209427.50667611
     },
     {
       "itemIds": [
-        3073,
-        6694
+        3075,
+        8020
       ],
       "names": [
-        "Experimental Hexplate",
-        "Serylda's Grudge"
+        "Thornmail",
+        "Abyssal Mask"
       ],
       "games": 4,
       "wins": 3,
       "winrate": 0.75,
-      "score": 30586743.20415874
+      "score": 55128447.50451598
     }
   ],
   "builds": [
@@ -79,10 +79,10 @@
       "id": "Urgot-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 10225,
+      "totalGames": 10788,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.24",
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -93,7 +93,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 446
+          "purchaseSamples": 461
         },
         {
           "itemId": 3047,
@@ -101,7 +101,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 4622
+          "purchaseSamples": 4873
         },
         {
           "itemId": 6695,
@@ -109,7 +109,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 316
+          "purchaseSamples": 328
         },
         {
           "itemId": 2517,
@@ -125,7 +125,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 80
+          "purchaseSamples": 88
         },
         {
           "itemId": 3026,
@@ -133,7 +133,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 230
+          "purchaseSamples": 245
         }
       ],
       "seedPair": {
@@ -148,7 +148,7 @@
         "games": 8,
         "wins": 5,
         "winrate": 0.625,
-        "score": 212808845.71815154
+        "score": 224276731.4591743
       },
       "runes": {
         "primaryStyle": {
@@ -231,37 +231,189 @@
       "id": "Urgot-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 10225,
+      "totalGames": 10788,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.24",
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 3142,
-          "name": "Youmuu's Ghostblade",
-          "isBoots": false,
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 843
+          "purchaseSamples": 4873
         },
+        {
+          "itemId": 3075,
+          "name": "Thornmail",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 466
+        },
+        {
+          "itemId": 8020,
+          "name": "Abyssal Mask",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 16
+        },
+        {
+          "itemId": 3110,
+          "name": "Frozen Heart",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 59
+        },
+        {
+          "itemId": 2504,
+          "name": "Kaenic Rookern",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 1032
+        },
+        {
+          "itemId": 3026,
+          "name": "Guardian Angel",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 245
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3075,
+          8020
+        ],
+        "names": [
+          "Thornmail",
+          "Abyssal Mask"
+        ],
+        "games": 4,
+        "wins": 3,
+        "winrate": 0.75,
+        "score": 55128447.50451598
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8005,
+          "name": "Press the Attack"
+        },
+        "primaryPerks": [
+          {
+            "id": 9101,
+            "name": "Absorb Life"
+          },
+          {
+            "id": 9103,
+            "name": "Legend: Bloodline"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8347,
+            "name": "Cosmic Insight"
+          },
+          {
+            "id": 8313,
+            "name": "Triple Tonic"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 2,
+        "confidencePct": 0.5
+      },
+      "position": {
+        "role": "MIDDLE",
+        "games": 2,
+        "sampleGames": 4,
+        "confidencePct": 0.5
+      },
+      "skillOrder": {
+        "order": [
+          "W",
+          "Q",
+          "E"
+        ],
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Urgot-3",
+      "buildIndex": 2,
+      "rarityVariant": "normal",
+      "totalGames": 10788,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
         {
           "itemId": 3047,
           "name": "Plated Steelcaps",
           "isBoots": true,
-          "order": 2,
+          "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 4622
+          "purchaseSamples": 4873
         },
         {
           "itemId": 6695,
           "name": "Serpent's Fang",
           "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 328
+        },
+        {
+          "itemId": 3142,
+          "name": "Youmuu's Ghostblade",
+          "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 316
+          "purchaseSamples": 868
         },
         {
           "itemId": 3181,
@@ -269,15 +421,15 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 803
+          "purchaseSamples": 850
         },
         {
           "itemId": 3073,
           "name": "Experimental Hexplate",
           "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 9
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 11
         },
         {
           "itemId": 6694,
@@ -300,7 +452,7 @@
         "games": 4,
         "wins": 3,
         "winrate": 0.75,
-        "score": 30586743.20415874
+        "score": 32287046.731439844
       },
       "runes": {
         "primaryStyle": {
@@ -380,13 +532,13 @@
       }
     },
     {
-      "id": "Urgot-3",
-      "buildIndex": 2,
+      "id": "Urgot-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 10225,
+      "totalGames": 10788,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.24",
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -397,15 +549,15 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 68
+          "purchaseSamples": 76
         },
         {
-          "itemId": 3142,
-          "name": "Youmuu's Ghostblade",
+          "itemId": 3179,
+          "name": "Umbral Glaive",
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 843
+          "purchaseSamples": 16
         },
         {
           "itemId": 3047,
@@ -413,31 +565,31 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 4622
+          "purchaseSamples": 4873
+        },
+        {
+          "itemId": 3142,
+          "name": "Youmuu's Ghostblade",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 868
         },
         {
           "itemId": 3814,
           "name": "Edge of Night",
           "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 187
-        },
-        {
-          "itemId": 6699,
-          "name": "Voltaic Cyclosword",
-          "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 13
+          "purchaseSamples": 192
         },
         {
-          "itemId": 2517,
-          "name": "Endless Hunger",
+          "itemId": 3026,
+          "name": "Guardian Angel",
           "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 79
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 245
         }
       ],
       "seedPair": {
@@ -452,7 +604,7 @@
         "games": 4,
         "wins": 3,
         "winrate": 0.75,
-        "score": 10856833.613958267
+        "score": 10920945.94008179
       },
       "runes": {
         "primaryStyle": {
@@ -532,13 +684,13 @@
       }
     },
     {
-      "id": "Urgot-4",
-      "buildIndex": 3,
+      "id": "Urgot-5",
+      "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 10225,
+      "totalGames": 10788,
       "patchesUsed": [
-        "16.23",
-        "16.22"
+        "16.24",
+        "16.23"
       ],
       "patchWindowExtended": false,
       "targetCoreSize": 5,
@@ -549,47 +701,47 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 12
-        },
-        {
-          "itemId": 3142,
-          "name": "Youmuu's Ghostblade",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 843
+          "purchaseSamples": 16
         },
         {
           "itemId": 3047,
           "name": "Plated Steelcaps",
           "isBoots": true,
-          "order": 3,
+          "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 4622
+          "purchaseSamples": 4873
         },
         {
           "itemId": 3814,
           "name": "Edge of Night",
           "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 192
+        },
+        {
+          "itemId": 3142,
+          "name": "Youmuu's Ghostblade",
+          "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 187
+          "purchaseSamples": 868
+        },
+        {
+          "itemId": 6695,
+          "name": "Serpent's Fang",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 328
         },
         {
           "itemId": 3036,
           "name": "Lord Dominik's Regards",
           "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3.5,
-          "purchaseSamples": 38
-        },
-        {
-          "itemId": 3742,
-          "name": "Dead Man's Plate",
-          "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 1169
+          "medianPurchaseOrder": 3.5,
+          "purchaseSamples": 40
         }
       ],
       "seedPair": {
@@ -601,10 +753,10 @@
           "Lord Dominik's Regards",
           "Edge of Night"
         ],
-        "games": 28,
+        "games": 30,
         "wins": 11,
-        "winrate": 0.39285714285714285,
-        "score": 7724294.169661459
+        "winrate": 0.36666666666666664,
+        "score": 7747131.367751014
       },
       "runes": {
         "primaryStyle": {
@@ -657,15 +809,15 @@
             "name": "Tenacity/Slow Resist"
           }
         ],
-        "sampleGames": 28,
-        "games": 18,
-        "confidencePct": 0.6428571428571429
+        "sampleGames": 30,
+        "games": 19,
+        "confidencePct": 0.6333333333333333
       },
       "position": {
         "role": "TOP",
-        "games": 22,
-        "sampleGames": 28,
-        "confidencePct": 0.7857142857142857
+        "games": 23,
+        "sampleGames": 30,
+        "confidencePct": 0.7666666666666667
       },
       "skillOrder": {
         "order": [
@@ -673,161 +825,9 @@
           "Q",
           "E"
         ],
-        "games": 28,
-        "sampleGames": 28,
+        "games": 30,
+        "sampleGames": 30,
         "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Urgot-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 10225,
-      "patchesUsed": [
-        "16.23",
-        "16.22"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3142,
-          "name": "Youmuu's Ghostblade",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 843
-        },
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 4622
-        },
-        {
-          "itemId": 3814,
-          "name": "Edge of Night",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 187
-        },
-        {
-          "itemId": 3181,
-          "name": "Hullbreaker",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 803
-        },
-        {
-          "itemId": 6696,
-          "name": "Axiom Arc",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 7
-        },
-        {
-          "itemId": 3026,
-          "name": "Guardian Angel",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 230
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3814,
-          6696
-        ],
-        "names": [
-          "Edge of Night",
-          "Axiom Arc"
-        ],
-        "games": 5,
-        "wins": 2,
-        "winrate": 0.4,
-        "score": 3540369.5978675005
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8230,
-          "name": "Stormraider's Surge"
-        },
-        "primaryPerks": [
-          {
-            "id": 8275,
-            "name": "Nimbus Cloak"
-          },
-          {
-            "id": 8234,
-            "name": "Celerity"
-          },
-          {
-            "id": 8237,
-            "name": "Scorch"
-          }
-        ],
-        "subStyle": {
-          "id": 8300,
-          "name": "Inspiration"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8410,
-            "name": "Approach Velocity"
-          },
-          {
-            "id": 8313,
-            "name": "Triple Tonic"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 5,
-        "games": 4,
-        "confidencePct": 0.8
-      },
-      "position": {
-        "role": "TOP",
-        "games": 5,
-        "sampleGames": 5,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "W",
-          "Q",
-          "E"
-        ],
-        "games": 4,
-        "sampleGames": 5,
-        "confidencePct": 0.8
       },
       "asWholeSet": {
         "games": 0,
@@ -837,14 +837,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 10225,
+    "totalGames": 10788,
     "patchesUsed": [
-      "16.23",
-      "16.22"
+      "16.24",
+      "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5054278728606357,
+    "winrate": 0.5047274749721913,
     "items": [
       {
         "itemId": 3071,
@@ -852,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 9153
+        "purchaseSamples": 9610
       },
       {
         "itemId": 3047,
@@ -860,7 +860,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 4622
+        "purchaseSamples": 4873
       },
       {
         "itemId": 3053,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 6855
+        "purchaseSamples": 7193
       },
       {
         "itemId": 6665,
@@ -876,7 +876,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 1466
+        "purchaseSamples": 1551
       },
       {
         "itemId": 2501,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 1329
+        "purchaseSamples": 1418
       },
       {
         "itemId": 3742,
@@ -892,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 1169
+        "purchaseSamples": 1227
       }
     ],
     "runes": {
@@ -946,15 +946,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 10225,
-      "games": 984,
-      "confidencePct": 0.09623471882640587
+      "sampleGames": 10788,
+      "games": 1016,
+      "confidencePct": 0.09417871709306637
     },
     "position": {
       "role": "TOP",
-      "games": 9505,
-      "sampleGames": 10225,
-      "confidencePct": 0.9295843520782396
+      "games": 10024,
+      "sampleGames": 10788,
+      "confidencePct": 0.9291805710048202
     },
     "skillOrder": {
       "order": [
@@ -962,9 +962,9 @@
         "Q",
         "E"
       ],
-      "games": 6519,
-      "sampleGames": 9921,
-      "confidencePct": 0.6570910190504989
+      "games": 6836,
+      "sampleGames": 10408,
+      "confidencePct": 0.6568024596464258
     }
   }
 }
