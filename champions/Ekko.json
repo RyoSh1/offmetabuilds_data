@@ -1,8 +1,22 @@
 {
   "championId": "Ekko",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-09T16:48:32.527Z",
+  "generatedAt": "2026-12-10T19:34:00.411Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3050,
+        3190
+      ],
+      "names": [
+        "Zeke's Convergence",
+        "Locket of the Iron Solari"
+      ],
+      "games": 4,
+      "wins": 2,
+      "winrate": 0.5,
+      "score": 7608942472.693919
+    },
     {
       "itemIds": [
         2065,
@@ -15,21 +29,7 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 4513074514.627924
-    },
-    {
-      "itemIds": [
-        3050,
-        3190
-      ],
-      "names": [
-        "Zeke's Convergence",
-        "Locket of the Iron Solari"
-      ],
-      "games": 3,
-      "wins": 1,
-      "winrate": 0.3333333333333333,
-      "score": 4262043511.007914
+      "score": 4709164614.2867985
     },
     {
       "itemIds": [
@@ -43,7 +43,7 @@
       "games": 3,
       "wins": 1,
       "winrate": 0.3333333333333333,
-      "score": 2933282672.7798758
+      "score": 2914288200.9224315
     },
     {
       "itemIds": [
@@ -57,7 +57,7 @@
       "games": 17,
       "wins": 10,
       "winrate": 0.5882352941176471,
-      "score": 1646411197.1210496
+      "score": 1665230879.7787585
     },
     {
       "itemIds": [
@@ -68,10 +68,10 @@
         "Randuin's Omen",
         "Riftmaker"
       ],
-      "games": 22,
+      "games": 23,
       "wins": 13,
-      "winrate": 0.5909090909090909,
-      "score": 1632891238.9658303
+      "winrate": 0.5652173913043478,
+      "score": 1614717908.8443046
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Ekko-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 48330,
+      "totalGames": 50958,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -88,20 +88,156 @@
       "targetCoreSize": 5,
       "items": [
         {
+          "itemId": 3190,
+          "name": "Locket of the Iron Solari",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 9
+        },
+        {
           "itemId": 3175,
           "name": "Spellslinger's Shoes",
           "isBoots": true,
-          "order": 1,
+          "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 56
+          "purchaseSamples": 62
         },
+        {
+          "itemId": 3050,
+          "name": "Zeke's Convergence",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 5
+        },
+        {
+          "itemId": 3109,
+          "name": "Knight's Vow",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 8
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3050,
+          3190
+        ],
+        "names": [
+          "Zeke's Convergence",
+          "Locket of the Iron Solari"
+        ],
+        "games": 4,
+        "wins": 2,
+        "winrate": 0.5,
+        "score": 7608942472.693919
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "keystone": {
+          "id": 9923,
+          "name": "Hail of Blades"
+        },
+        "primaryPerks": [
+          {
+            "id": 8143,
+            "name": "Sudden Impact"
+          },
+          {
+            "id": 8141,
+            "name": "Deep Ward"
+          },
+          {
+            "id": 8105,
+            "name": "Relentless Hunter"
+          }
+        ],
+        "subStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8234,
+            "name": "Celerity"
+          },
+          {
+            "id": 8275,
+            "name": "Nimbus Cloak"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 3,
+        "confidencePct": 0.75
+      },
+      "position": {
+        "role": "UTILITY",
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 2,
+        "wins": 1,
+        "winrate": 0.5
+      }
+    },
+    {
+      "id": "Ekko-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 50958,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
         {
           "itemId": 2065,
           "name": "Shurelya's Battlesong",
           "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 16
+        },
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
           "order": 2,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 13
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 62
         },
         {
           "itemId": 3109,
@@ -109,7 +245,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 7
+          "purchaseSamples": 8
         }
       ],
       "seedPair": {
@@ -124,7 +260,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 4513074514.627924
+        "score": 4709164614.2867985
       },
       "runes": {
         "primaryStyle": {
@@ -193,8 +329,8 @@
           "E",
           "W"
         ],
-        "games": 2,
-        "sampleGames": 2,
+        "games": 3,
+        "sampleGames": 3,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -204,146 +340,10 @@
       }
     },
     {
-      "id": "Ekko-2",
-      "buildIndex": 1,
-      "rarityVariant": "normal",
-      "totalGames": 48330,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3190,
-          "name": "Locket of the Iron Solari",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 7
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 56
-        },
-        {
-          "itemId": 3050,
-          "name": "Zeke's Convergence",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 4
-        },
-        {
-          "itemId": 3109,
-          "name": "Knight's Vow",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 7
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3050,
-          3190
-        ],
-        "names": [
-          "Zeke's Convergence",
-          "Locket of the Iron Solari"
-        ],
-        "games": 3,
-        "wins": 1,
-        "winrate": 0.3333333333333333,
-        "score": 4262043511.007914
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "keystone": {
-          "id": 9923,
-          "name": "Hail of Blades"
-        },
-        "primaryPerks": [
-          {
-            "id": 8143,
-            "name": "Sudden Impact"
-          },
-          {
-            "id": 8141,
-            "name": "Deep Ward"
-          },
-          {
-            "id": 8105,
-            "name": "Relentless Hunter"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8234,
-            "name": "Celerity"
-          },
-          {
-            "id": 8275,
-            "name": "Nimbus Cloak"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 3,
-        "games": 3,
-        "confidencePct": 1
-      },
-      "position": {
-        "role": "UTILITY",
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 2,
-        "wins": 1,
-        "winrate": 0.5
-      }
-    },
-    {
       "id": "Ekko-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 48330,
+      "totalGames": 50958,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -357,7 +357,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 56
+          "purchaseSamples": 62
         },
         {
           "itemId": 4633,
@@ -365,7 +365,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 275
+          "purchaseSamples": 304
         },
         {
           "itemId": 6665,
@@ -373,7 +373,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 21
+          "purchaseSamples": 22
         },
         {
           "itemId": 3143,
@@ -381,7 +381,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 39
+          "purchaseSamples": 41
         },
         {
           "itemId": 3157,
@@ -389,7 +389,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 6332
+          "purchaseSamples": 6815
         },
         {
           "itemId": 3135,
@@ -397,7 +397,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 5993
+          "purchaseSamples": 6383
         }
       ],
       "seedPair": {
@@ -412,7 +412,7 @@
         "games": 17,
         "wins": 10,
         "winrate": 0.5882352941176471,
-        "score": 1646411197.1210496
+        "score": 1665230879.7787585
       },
       "runes": {
         "primaryStyle": {
@@ -481,8 +481,8 @@
           "E",
           "W"
         ],
-        "games": 16,
-        "sampleGames": 16,
+        "games": 17,
+        "sampleGames": 17,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -495,7 +495,7 @@
       "id": "Ekko-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 48330,
+      "totalGames": 50958,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -509,7 +509,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 1835
+          "purchaseSamples": 2003
         },
         {
           "itemId": 4646,
@@ -517,7 +517,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 15311
+          "purchaseSamples": 16302
         },
         {
           "itemId": 3100,
@@ -525,7 +525,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 2229
+          "purchaseSamples": 2375
         },
         {
           "itemId": 3175,
@@ -533,7 +533,7 @@
           "isBoots": true,
           "order": 4,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 56
+          "purchaseSamples": 62
         },
         {
           "itemId": 4005,
@@ -541,7 +541,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 33
+          "purchaseSamples": 34
         },
         {
           "itemId": 3137,
@@ -549,7 +549,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 274
+          "purchaseSamples": 293
         }
       ],
       "seedPair": {
@@ -564,7 +564,7 @@
         "games": 8,
         "wins": 6,
         "winrate": 0.75,
-        "score": 1542823474.4574502
+        "score": 1590925504.0026193
       },
       "runes": {
         "primaryStyle": {
@@ -647,7 +647,7 @@
       "id": "Ekko-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 48330,
+      "totalGames": 50958,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -656,128 +656,120 @@
       "targetCoreSize": 5,
       "items": [
         {
+          "itemId": 6664,
+          "name": "Hollow Radiance",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 7
+        },
+        {
           "itemId": 3175,
           "name": "Spellslinger's Shoes",
           "isBoots": true,
-          "order": 1,
+          "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 56
+          "purchaseSamples": 62
         },
         {
           "itemId": 4633,
           "name": "Riftmaker",
           "isBoots": false,
-          "order": 2,
+          "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 275
+          "purchaseSamples": 304
+        },
+        {
+          "itemId": 2502,
+          "name": "Unending Despair",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 11
         },
         {
           "itemId": 6665,
           "name": "Jak'Sho, The Protean",
           "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 21
-        },
-        {
-          "itemId": 2504,
-          "name": "Kaenic Rookern",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 21
-        },
-        {
-          "itemId": 3157,
-          "name": "Zhonya's Hourglass",
-          "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 6332
-        },
-        {
-          "itemId": 3102,
-          "name": "Banshee's Veil",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 737
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 22
         }
       ],
       "seedPair": {
         "itemIds": [
-          2504,
+          2502,
           4633
         ],
         "names": [
-          "Kaenic Rookern",
+          "Unending Despair",
           "Riftmaker"
         ],
-        "games": 8,
-        "wins": 5,
-        "winrate": 0.625,
-        "score": 806680973.2334107
+        "games": 9,
+        "wins": 4,
+        "winrate": 0.4444444444444444,
+        "score": 899043193.7379609
       },
       "runes": {
         "primaryStyle": {
-          "id": 8400,
-          "name": "Resolve"
+          "id": 8000,
+          "name": "Precision"
         },
         "keystone": {
-          "id": 8437,
-          "name": "Grasp of the Undying"
+          "id": 8005,
+          "name": "Press the Attack"
         },
         "primaryPerks": [
           {
-            "id": 8401,
-            "name": "Shield Bash"
+            "id": 9111,
+            "name": "Triumph"
           },
           {
-            "id": 8473,
-            "name": "Bone Plating"
+            "id": 9104,
+            "name": "Legend: Alacrity"
           },
           {
-            "id": 8451,
-            "name": "Overgrowth"
+            "id": 8014,
+            "name": "Coup de Grace"
           }
         ],
         "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
+          "id": 8300,
+          "name": "Inspiration"
         },
         "secondaryPerks": [
           {
-            "id": 8226,
-            "name": "Manaflow Band"
+            "id": 8304,
+            "name": "Magical Footwear"
           },
           {
-            "id": 8237,
-            "name": "Scorch"
+            "id": 8347,
+            "name": "Cosmic Insight"
           }
         ],
         "statPerks": [
           {
-            "id": 5008,
-            "name": "Adaptive Force"
+            "id": 5005,
+            "name": "Attack Speed"
           },
           {
             "id": 5008,
             "name": "Adaptive Force"
           },
           {
-            "id": 5011,
-            "name": "Health"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 8,
-        "games": 5,
-        "confidencePct": 0.625
+        "sampleGames": 9,
+        "games": 2,
+        "confidencePct": 0.2222222222222222
       },
       "position": {
         "role": "TOP",
-        "games": 8,
-        "sampleGames": 8,
-        "confidencePct": 1
+        "games": 5,
+        "sampleGames": 9,
+        "confidencePct": 0.5555555555555556
       },
       "skillOrder": {
         "order": [
@@ -785,8 +777,8 @@
           "E",
           "W"
         ],
-        "games": 6,
-        "sampleGames": 6,
+        "games": 9,
+        "sampleGames": 9,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -797,14 +789,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 48330,
+    "totalGames": 50958,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5165321746327333,
+    "winrate": 0.5158954433062523,
     "items": [
       {
         "itemId": 4646,
@@ -812,7 +804,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 15311
+        "purchaseSamples": 16302
       },
       {
         "itemId": 2510,
@@ -820,7 +812,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 40656
+        "purchaseSamples": 43720
       },
       {
         "itemId": 3175,
@@ -828,7 +820,7 @@
         "isBoots": true,
         "order": 3,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 56
+        "purchaseSamples": 62
       },
       {
         "itemId": 4645,
@@ -836,7 +828,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 22810
+        "purchaseSamples": 24594
       },
       {
         "itemId": 3089,
@@ -844,7 +836,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 20654
+        "purchaseSamples": 22037
       },
       {
         "itemId": 3135,
@@ -852,7 +844,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 5,
-        "purchaseSamples": 5993
+        "purchaseSamples": 6383
       }
     ],
     "runes": {
@@ -906,15 +898,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 48330,
-      "games": 13050,
-      "confidencePct": 0.27001862197392923
+      "sampleGames": 50958,
+      "games": 13659,
+      "confidencePct": 0.26804427175320855
     },
     "position": {
       "role": "MIDDLE",
-      "games": 25692,
-      "sampleGames": 48330,
-      "confidencePct": 0.5315952824332713
+      "games": 26969,
+      "sampleGames": 50958,
+      "confidencePct": 0.5292397660818714
     },
     "skillOrder": {
       "order": [
@@ -922,9 +914,9 @@
         "E",
         "W"
       ],
-      "games": 45659,
-      "sampleGames": 46756,
-      "confidencePct": 0.9765377705535119
+      "games": 49103,
+      "sampleGames": 50252,
+      "confidencePct": 0.9771352383984717
     }
   }
 }

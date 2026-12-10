@@ -1,7 +1,7 @@
 {
   "championId": "Graves",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-09T16:48:32.527Z",
+  "generatedAt": "2026-12-10T19:34:00.411Z",
   "corePairs": [
     {
       "itemIds": [
@@ -12,10 +12,24 @@
         "Rylai's Crystal Scepter",
         "Luden's Echo"
       ],
-      "games": 26,
-      "wins": 14,
-      "winrate": 0.5384615384615384,
-      "score": 14245082176.984402
+      "games": 27,
+      "wins": 15,
+      "winrate": 0.5555555555555556,
+      "score": 15850009891.796745
+    },
+    {
+      "itemIds": [
+        2524,
+        3116
+      ],
+      "names": [
+        "Bandlepipes",
+        "Rylai's Crystal Scepter"
+      ],
+      "games": 6,
+      "wins": 3,
+      "winrate": 0.5,
+      "score": 10562198499.064734
     },
     {
       "itemIds": [
@@ -29,21 +43,7 @@
       "games": 40,
       "wins": 21,
       "winrate": 0.525,
-      "score": 9422161053.17892
-    },
-    {
-      "itemIds": [
-        2524,
-        3116
-      ],
-      "names": [
-        "Bandlepipes",
-        "Rylai's Crystal Scepter"
-      ],
-      "games": 5,
-      "wins": 2,
-      "winrate": 0.4,
-      "score": 7232359607.640897
+      "score": 10032425942.280825
     },
     {
       "itemIds": [
@@ -54,10 +54,10 @@
         "Bandlepipes",
         "Luden's Echo"
       ],
-      "games": 6,
-      "wins": 3,
-      "winrate": 0.5,
-      "score": 5832037909.694741
+      "games": 7,
+      "wins": 4,
+      "winrate": 0.5714285714285714,
+      "score": 7694652551.406359
     },
     {
       "itemIds": [
@@ -71,7 +71,7 @@
       "games": 6,
       "wins": 4,
       "winrate": 0.6666666666666666,
-      "score": 5668795792.469444
+      "score": 6026988228.773777
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Graves-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 35415,
+      "totalGames": 37286,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +93,151 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 81
+          "purchaseSamples": 84
+        },
+        {
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 11562
+        },
+        {
+          "itemId": 3116,
+          "name": "Rylai's Crystal Scepter",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 26
+        },
+        {
+          "itemId": 2524,
+          "name": "Bandlepipes",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 7
+        },
+        {
+          "itemId": 3042,
+          "name": "Muramana",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3116,
+          6655
+        ],
+        "names": [
+          "Rylai's Crystal Scepter",
+          "Luden's Echo"
+        ],
+        "games": 27,
+        "wins": 15,
+        "winrate": 0.5555555555555556,
+        "score": 15850009891.796745
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8229,
+          "name": "Arcane Comet"
+        },
+        "primaryPerks": [
+          {
+            "id": 8226,
+            "name": "Manaflow Band"
+          },
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          },
+          {
+            "id": 8237,
+            "name": "Scorch"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8463,
+            "name": "Font of Life"
+          },
+          {
+            "id": 8453,
+            "name": "Revitalize"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5007,
+            "name": "Ability Haste"
+          },
+          {
+            "id": 5010,
+            "name": "Move Speed"
+          },
+          {
+            "id": 5013,
+            "name": "Tenacity/Slow Resist"
+          }
+        ],
+        "sampleGames": 27,
+        "games": 7,
+        "confidencePct": 0.25925925925925924
+      },
+      "position": {
+        "role": "UTILITY",
+        "games": 15,
+        "sampleGames": 27,
+        "confidencePct": 0.5555555555555556
+      },
+      "skillOrder": {
+        "order": [
+          "W",
+          "Q",
+          "E"
+        ],
+        "games": 26,
+        "sampleGames": 26,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Graves-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 37286,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6655,
+          "name": "Luden's Echo",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 84
         },
         {
           "itemId": 6695,
@@ -101,7 +245,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 1109
+          "purchaseSamples": 1200
         },
         {
           "itemId": 3047,
@@ -109,7 +253,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 10777
+          "purchaseSamples": 11562
         },
         {
           "itemId": 3116,
@@ -117,7 +261,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 25
+          "purchaseSamples": 26
         },
         {
           "itemId": 2065,
@@ -138,17 +282,17 @@
       ],
       "seedPair": {
         "itemIds": [
-          3116,
-          6655
+          2065,
+          3042
         ],
         "names": [
-          "Rylai's Crystal Scepter",
-          "Luden's Echo"
+          "Shurelya's Battlesong",
+          "Muramana"
         ],
-        "games": 26,
-        "wins": 14,
-        "winrate": 0.5384615384615384,
-        "score": 14245082176.984402
+        "games": 6,
+        "wins": 4,
+        "winrate": 0.6666666666666666,
+        "score": 6026988228.773777
       },
       "runes": {
         "primaryStyle": {
@@ -174,17 +318,17 @@
           }
         ],
         "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
+          "id": 8100,
+          "name": "Domination"
         },
         "secondaryPerks": [
           {
-            "id": 8463,
-            "name": "Font of Life"
+            "id": 8135,
+            "name": "Treasure Hunter"
           },
           {
-            "id": 8453,
-            "name": "Revitalize"
+            "id": 8143,
+            "name": "Sudden Impact"
           }
         ],
         "statPerks": [
@@ -201,158 +345,14 @@
             "name": "Tenacity/Slow Resist"
           }
         ],
-        "sampleGames": 26,
-        "games": 7,
-        "confidencePct": 0.2692307692307692
-      },
-      "position": {
-        "role": "UTILITY",
-        "games": 14,
-        "sampleGames": 26,
-        "confidencePct": 0.5384615384615384
-      },
-      "skillOrder": {
-        "order": [
-          "W",
-          "Q",
-          "E"
-        ],
-        "games": 25,
-        "sampleGames": 25,
+        "sampleGames": 6,
+        "games": 6,
         "confidencePct": 1
       },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Graves-2",
-      "buildIndex": 1,
-      "rarityVariant": "normal",
-      "totalGames": 35415,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6655,
-          "name": "Luden's Echo",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 81
-        },
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 10777
-        },
-        {
-          "itemId": 2524,
-          "name": "Bandlepipes",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 7
-        },
-        {
-          "itemId": 3116,
-          "name": "Rylai's Crystal Scepter",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 25
-        },
-        {
-          "itemId": 3042,
-          "name": "Muramana",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          2524,
-          3116
-        ],
-        "names": [
-          "Bandlepipes",
-          "Rylai's Crystal Scepter"
-        ],
-        "games": 5,
-        "wins": 2,
-        "winrate": 0.4,
-        "score": 7232359607.640897
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8229,
-          "name": "Arcane Comet"
-        },
-        "primaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          },
-          {
-            "id": 8237,
-            "name": "Scorch"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8463,
-            "name": "Font of Life"
-          },
-          {
-            "id": 8453,
-            "name": "Revitalize"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5007,
-            "name": "Ability Haste"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5013,
-            "name": "Tenacity/Slow Resist"
-          }
-        ],
-        "sampleGames": 5,
-        "games": 2,
-        "confidencePct": 0.4
-      },
       "position": {
-        "role": "UTILITY",
-        "games": 5,
-        "sampleGames": 5,
+        "role": "MIDDLE",
+        "games": 6,
+        "sampleGames": 6,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -361,8 +361,8 @@
           "Q",
           "E"
         ],
-        "games": 5,
-        "sampleGames": 5,
+        "games": 6,
+        "sampleGames": 6,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -375,7 +375,7 @@
       "id": "Graves-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 35415,
+      "totalGames": 37286,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -389,7 +389,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 199
+          "purchaseSamples": 212
         },
         {
           "itemId": 3074,
@@ -397,7 +397,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 28
+          "purchaseSamples": 30
         },
         {
           "itemId": 3047,
@@ -405,7 +405,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 10777
+          "purchaseSamples": 11562
         },
         {
           "itemId": 6673,
@@ -413,7 +413,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 11196
+          "purchaseSamples": 12018
         },
         {
           "itemId": 3031,
@@ -421,7 +421,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 7801
+          "purchaseSamples": 8335
         },
         {
           "itemId": 3172,
@@ -444,7 +444,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 1121957719.2486947
+        "score": 1171828733.194906
       },
       "runes": {
         "primaryStyle": {
@@ -527,7 +527,7 @@
       "id": "Graves-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 35415,
+      "totalGames": 37286,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -541,7 +541,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 28
+          "purchaseSamples": 30
         },
         {
           "itemId": 3508,
@@ -549,7 +549,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 199
+          "purchaseSamples": 212
         },
         {
           "itemId": 3047,
@@ -557,7 +557,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 10777
+          "purchaseSamples": 11562
         },
         {
           "itemId": 6333,
@@ -565,7 +565,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 254
+          "purchaseSamples": 269
         },
         {
           "itemId": 2517,
@@ -573,7 +573,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 115
+          "purchaseSamples": 125
         },
         {
           "itemId": 3072,
@@ -581,7 +581,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 951
+          "purchaseSamples": 1007
         }
       ],
       "seedPair": {
@@ -593,10 +593,10 @@
           "Ravenous Hydra",
           "Death's Dance"
         ],
-        "games": 4,
+        "games": 5,
         "wins": 2,
-        "winrate": 0.5,
-        "score": 559074787.0362644
+        "winrate": 0.4,
+        "score": 454943011.1554078
       },
       "runes": {
         "primaryStyle": {
@@ -649,15 +649,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 4,
+        "sampleGames": 5,
         "games": 2,
-        "confidencePct": 0.5
+        "confidencePct": 0.4
       },
       "position": {
-        "role": "MIDDLE",
-        "games": 2,
-        "sampleGames": 4,
-        "confidencePct": 0.5
+        "role": "TOP",
+        "games": 3,
+        "sampleGames": 5,
+        "confidencePct": 0.6
       },
       "skillOrder": {
         "order": [
@@ -665,8 +665,8 @@
           "E",
           "W"
         ],
-        "games": 4,
-        "sampleGames": 4,
+        "games": 5,
+        "sampleGames": 5,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -679,7 +679,7 @@
       "id": "Graves-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 35415,
+      "totalGames": 37286,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -693,7 +693,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 208
+          "purchaseSamples": 227
         },
         {
           "itemId": 6610,
@@ -701,39 +701,39 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 2211
-        },
-        {
-          "itemId": 6695,
-          "name": "Serpent's Fang",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1109
+          "purchaseSamples": 2391
         },
         {
           "itemId": 3047,
           "name": "Plated Steelcaps",
           "isBoots": true,
-          "order": 4,
+          "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 10777
+          "purchaseSamples": 11562
         },
         {
           "itemId": 6694,
           "name": "Serylda's Grudge",
           "isBoots": false,
-          "order": 5,
+          "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 18
+          "purchaseSamples": 19
         },
         {
           "itemId": 2517,
           "name": "Endless Hunger",
           "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 125
+        },
+        {
+          "itemId": 3156,
+          "name": "Maw of Malmortius",
+          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 115
+          "purchaseSamples": 1201
         }
       ],
       "seedPair": {
@@ -748,7 +748,7 @@
         "games": 4,
         "wins": 1,
         "winrate": 0.25,
-        "score": 421634214.3797481
+        "score": 414531041.6802559
       },
       "runes": {
         "primaryStyle": {
@@ -829,14 +829,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 35415,
+    "totalGames": 37286,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.49778342510235773,
+    "winrate": 0.49804216059647055,
     "items": [
       {
         "itemId": 3142,
@@ -844,7 +844,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 12110
+        "purchaseSamples": 13217
       },
       {
         "itemId": 6676,
@@ -852,7 +852,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 27792
+        "purchaseSamples": 29826
       },
       {
         "itemId": 3036,
@@ -860,7 +860,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 17562
+        "purchaseSamples": 18785
       },
       {
         "itemId": 3047,
@@ -868,7 +868,7 @@
         "isBoots": true,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 10777
+        "purchaseSamples": 11562
       },
       {
         "itemId": 6673,
@@ -876,7 +876,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 11196
+        "purchaseSamples": 12018
       },
       {
         "itemId": 3031,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 5,
-        "purchaseSamples": 7801
+        "purchaseSamples": 8335
       }
     ],
     "runes": {
@@ -938,15 +938,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 35415,
-      "games": 10231,
-      "confidencePct": 0.28888888888888886
+      "sampleGames": 37286,
+      "games": 10737,
+      "confidencePct": 0.2879633106259722
     },
     "position": {
       "role": "JUNGLE",
-      "games": 34703,
-      "sampleGames": 35415,
-      "confidencePct": 0.9798955244952704
+      "games": 36543,
+      "sampleGames": 37286,
+      "confidencePct": 0.9800729496325699
     },
     "skillOrder": {
       "order": [
@@ -954,9 +954,9 @@
         "E",
         "W"
       ],
-      "games": 33182,
-      "sampleGames": 34238,
-      "confidencePct": 0.9691570769320638
+      "games": 35650,
+      "sampleGames": 36770,
+      "confidencePct": 0.9695403861843894
     }
   }
 }

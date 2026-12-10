@@ -1,8 +1,22 @@
 {
   "championId": "Anivia",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-09T16:48:32.527Z",
+  "generatedAt": "2026-12-10T19:34:00.411Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3109,
+        3190
+      ],
+      "names": [
+        "Knight's Vow",
+        "Locket of the Iron Solari"
+      ],
+      "games": 32,
+      "wins": 15,
+      "winrate": 0.46875,
+      "score": 202637909.17901582
+    },
     {
       "itemIds": [
         3109,
@@ -15,35 +29,7 @@
       "games": 5,
       "wins": 5,
       "winrate": 1,
-      "score": 197856491.61988035
-    },
-    {
-      "itemIds": [
-        3109,
-        3190
-      ],
-      "names": [
-        "Knight's Vow",
-        "Locket of the Iron Solari"
-      ],
-      "games": 29,
-      "wins": 13,
-      "winrate": 0.4482758620689655,
-      "score": 178021748.6041967
-    },
-    {
-      "itemIds": [
-        3109,
-        3121
-      ],
-      "names": [
-        "Knight's Vow",
-        "Fimbulwinter"
-      ],
-      "games": 40,
-      "wins": 25,
-      "winrate": 0.625,
-      "score": 142683864.21931127
+      "score": 197602216.95496443
     },
     {
       "itemIds": [
@@ -54,24 +40,38 @@
         "Locket of the Iron Solari",
         "Dead Man's Plate"
       ],
-      "games": 20,
-      "wins": 12,
-      "winrate": 0.6,
-      "score": 141170848.21237293
+      "games": 22,
+      "wins": 14,
+      "winrate": 0.6363636363636364,
+      "score": 163233083.33421588
     },
     {
       "itemIds": [
-        3742,
-        4401
+        3109,
+        3121
       ],
       "names": [
-        "Dead Man's Plate",
-        "Force of Nature"
+        "Knight's Vow",
+        "Fimbulwinter"
       ],
-      "games": 11,
-      "wins": 6,
-      "winrate": 0.5454545454545454,
-      "score": 135933968.36807835
+      "games": 41,
+      "wins": 26,
+      "winrate": 0.6341463414634146,
+      "score": 146615561.41859838
+    },
+    {
+      "itemIds": [
+        3190,
+        3222
+      ],
+      "names": [
+        "Locket of the Iron Solari",
+        "Mikael's Blessing"
+      ],
+      "games": 4,
+      "wins": 4,
+      "winrate": 1,
+      "score": 135821966.55919683
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Anivia-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 18499,
+      "totalGames": 19544,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +93,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 140
+          "purchaseSamples": 165
         },
         {
           "itemId": 3009,
@@ -101,7 +101,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 7850
+          "purchaseSamples": 8558
         },
         {
           "itemId": 3109,
@@ -109,7 +109,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 109
+          "purchaseSamples": 129
         },
         {
           "itemId": 3222,
@@ -117,7 +117,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 27
+          "purchaseSamples": 30
         },
         {
           "itemId": 3742,
@@ -125,7 +125,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 146
+          "purchaseSamples": 159
         },
         {
           "itemId": 3121,
@@ -139,16 +139,16 @@
       "seedPair": {
         "itemIds": [
           3109,
-          3222
+          3190
         ],
         "names": [
           "Knight's Vow",
-          "Mikael's Blessing"
+          "Locket of the Iron Solari"
         ],
-        "games": 5,
-        "wins": 5,
-        "winrate": 1,
-        "score": 197856491.61988035
+        "games": 32,
+        "wins": 15,
+        "winrate": 0.46875,
+        "score": 202637909.17901582
       },
       "runes": {
         "primaryStyle": {
@@ -161,12 +161,12 @@
         },
         "primaryPerks": [
           {
-            "id": 8126,
-            "name": "Cheap Shot"
+            "id": 8139,
+            "name": "Taste of Blood"
           },
           {
-            "id": 8141,
-            "name": "Deep Ward"
+            "id": 8140,
+            "name": "Grisly Mementos"
           },
           {
             "id": 8105,
@@ -201,25 +201,25 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 5,
-        "games": 2,
-        "confidencePct": 0.4
+        "sampleGames": 32,
+        "games": 7,
+        "confidencePct": 0.21875
       },
       "position": {
         "role": "UTILITY",
-        "games": 5,
-        "sampleGames": 5,
+        "games": 32,
+        "sampleGames": 32,
         "confidencePct": 1
       },
       "skillOrder": {
         "order": [
-          "W",
           "Q",
+          "W",
           "E"
         ],
-        "games": 3,
-        "sampleGames": 4,
-        "confidencePct": 0.75
+        "games": 11,
+        "sampleGames": 31,
+        "confidencePct": 0.3548387096774194
       },
       "asWholeSet": {
         "games": 0,
@@ -231,7 +231,7 @@
       "id": "Anivia-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 18499,
+      "totalGames": 19544,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -245,7 +245,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 7850
+          "purchaseSamples": 8558
         },
         {
           "itemId": 4629,
@@ -253,7 +253,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 167
+          "purchaseSamples": 178
         },
         {
           "itemId": 4646,
@@ -261,7 +261,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 88
+          "purchaseSamples": 91
         },
         {
           "itemId": 2065,
@@ -269,7 +269,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 332
+          "purchaseSamples": 375
         },
         {
           "itemId": 3742,
@@ -277,7 +277,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 146
+          "purchaseSamples": 159
         },
         {
           "itemId": 4005,
@@ -285,7 +285,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 230
+          "purchaseSamples": 248
         }
       ],
       "seedPair": {
@@ -300,7 +300,7 @@
         "games": 8,
         "wins": 7,
         "winrate": 0.875,
-        "score": 109760748.85901533
+        "score": 114587790.52469186
       },
       "runes": {
         "primaryStyle": {
@@ -383,7 +383,7 @@
       "id": "Anivia-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 18499,
+      "totalGames": 19544,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -397,7 +397,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 9
+          "purchaseSamples": 10
         },
         {
           "itemId": 3009,
@@ -405,7 +405,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 7850
+          "purchaseSamples": 8558
         },
         {
           "itemId": 4646,
@@ -413,7 +413,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 88
+          "purchaseSamples": 91
         },
         {
           "itemId": 3041,
@@ -421,7 +421,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 910
+          "purchaseSamples": 995
         },
         {
           "itemId": 4645,
@@ -429,7 +429,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 93
+          "purchaseSamples": 106
         },
         {
           "itemId": 3089,
@@ -437,7 +437,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 970
+          "purchaseSamples": 1027
         }
       ],
       "seedPair": {
@@ -452,7 +452,7 @@
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 90808621.04841761
+        "score": 86475947.64144838
       },
       "runes": {
         "primaryStyle": {
@@ -535,7 +535,7 @@
       "id": "Anivia-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 18499,
+      "totalGames": 19544,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -549,7 +549,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 140
+          "purchaseSamples": 165
         },
         {
           "itemId": 3009,
@@ -557,7 +557,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 7850
+          "purchaseSamples": 8558
         },
         {
           "itemId": 2065,
@@ -565,7 +565,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 332
+          "purchaseSamples": 375
         },
         {
           "itemId": 3107,
@@ -573,7 +573,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 19
+          "purchaseSamples": 20
         },
         {
           "itemId": 3109,
@@ -581,7 +581,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 109
+          "purchaseSamples": 129
         },
         {
           "itemId": 3222,
@@ -589,7 +589,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 27
+          "purchaseSamples": 30
         }
       ],
       "seedPair": {
@@ -604,7 +604,7 @@
         "games": 8,
         "wins": 4,
         "winrate": 0.5,
-        "score": 82823802.28282309
+        "score": 85078169.0863173
       },
       "runes": {
         "primaryStyle": {
@@ -685,14 +685,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 18499,
+    "totalGames": 19544,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5031082761230337,
+    "winrate": 0.502200163733115,
     "items": [
       {
         "itemId": 6657,
@@ -700,7 +700,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 14951
+        "purchaseSamples": 16159
       },
       {
         "itemId": 3175,
@@ -716,7 +716,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 9058
+        "purchaseSamples": 9731
       },
       {
         "itemId": 3157,
@@ -724,7 +724,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 4858
+        "purchaseSamples": 5271
       },
       {
         "itemId": 6653,
@@ -732,7 +732,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 4387
+        "purchaseSamples": 4714
       },
       {
         "itemId": 3040,
@@ -794,15 +794,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 18499,
-      "games": 2859,
-      "confidencePct": 0.15454889453483972
+      "sampleGames": 19544,
+      "games": 3053,
+      "confidencePct": 0.1562116250511666
     },
     "position": {
       "role": "MIDDLE",
-      "games": 10928,
-      "sampleGames": 18499,
-      "confidencePct": 0.590734634304557
+      "games": 11537,
+      "sampleGames": 19544,
+      "confidencePct": 0.590309046254605
     },
     "skillOrder": {
       "order": [
@@ -810,9 +810,9 @@
         "Q",
         "W"
       ],
-      "games": 13071,
-      "sampleGames": 17804,
-      "confidencePct": 0.7341608627274769
+      "games": 14083,
+      "sampleGames": 19285,
+      "confidencePct": 0.7302566761731916
     }
   }
 }
