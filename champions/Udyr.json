@@ -1,8 +1,22 @@
 {
   "championId": "Udyr",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-10T19:34:00.411Z",
+  "generatedAt": "2026-12-12T15:28:26.695Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3087,
+        3095
+      ],
+      "names": [
+        "Statikk Shiv",
+        "Stormrazor"
+      ],
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 1531877708.1134365
+    },
     {
       "itemIds": [
         2524,
@@ -15,7 +29,7 @@
       "games": 5,
       "wins": 2,
       "winrate": 0.4,
-      "score": 351683256.95575607
+      "score": 348562444.81486577
     },
     {
       "itemIds": [
@@ -29,7 +43,7 @@
       "games": 7,
       "wins": 5,
       "winrate": 0.7142857142857143,
-      "score": 237206345.04383507
+      "score": 237295268.0984563
     },
     {
       "itemIds": [
@@ -43,7 +57,7 @@
       "games": 3,
       "wins": 1,
       "winrate": 0.3333333333333333,
-      "score": 202761611.90203455
+      "score": 207470059.02987272
     },
     {
       "itemIds": [
@@ -57,21 +71,7 @@
       "games": 16,
       "wins": 10,
       "winrate": 0.625,
-      "score": 198321661.9381131
-    },
-    {
-      "itemIds": [
-        6696,
-        6699
-      ],
-      "names": [
-        "Axiom Arc",
-        "Voltaic Cyclosword"
-      ],
-      "games": 5,
-      "wins": 4,
-      "winrate": 0.8,
-      "score": 180107033.42390117
+      "score": 199982994.6947018
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Udyr-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 11734,
+      "totalGames": 12463,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +93,135 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 4042
+          "purchaseSamples": 4301
+        },
+        {
+          "itemId": 3095,
+          "name": "Stormrazor",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 3087,
+          "name": "Statikk Shiv",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3.5,
+          "purchaseSamples": 6
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3087,
+          3095
+        ],
+        "names": [
+          "Statikk Shiv",
+          "Stormrazor"
+        ],
+        "games": 3,
+        "wins": 1,
+        "winrate": 0.3333333333333333,
+        "score": 1531877708.1134365
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8021,
+          "name": "Fleet Footwork"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
+          },
+          {
+            "id": 8014,
+            "name": "Coup de Grace"
+          }
+        ],
+        "subStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8275,
+            "name": "Nimbus Cloak"
+          },
+          {
+            "id": 8234,
+            "name": "Celerity"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5013,
+            "name": "Tenacity/Slow Resist"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
+      },
+      "position": {
+        "role": "BOTTOM",
+        "games": 1,
+        "sampleGames": 3,
+        "confidencePct": 0.3333333333333333
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 3,
+        "wins": 1,
+        "winrate": 0.3333333333333333
+      }
+    },
+    {
+      "id": "Udyr-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 12463,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3009,
+          "name": "Boots of Swiftness",
+          "isBoots": true,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 4301
         },
         {
           "itemId": 4633,
@@ -101,7 +229,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 1114
+          "purchaseSamples": 1196
         },
         {
           "itemId": 3110,
@@ -109,7 +237,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 630
+          "purchaseSamples": 677
         },
         {
           "itemId": 2524,
@@ -117,15 +245,15 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 70
+          "purchaseSamples": 76
         },
         {
           "itemId": 3109,
           "name": "Knight's Vow",
           "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 55
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 59
         },
         {
           "itemId": 3121,
@@ -148,7 +276,7 @@
         "games": 5,
         "wins": 2,
         "winrate": 0.4,
-        "score": 351683256.95575607
+        "score": 348562444.81486577
       },
       "runes": {
         "primaryStyle": {
@@ -228,10 +356,10 @@
       }
     },
     {
-      "id": "Udyr-2",
-      "buildIndex": 1,
+      "id": "Udyr-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 11734,
+      "totalGames": 12463,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -245,7 +373,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 34
+          "purchaseSamples": 36
         },
         {
           "itemId": 3009,
@@ -253,7 +381,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 4042
+          "purchaseSamples": 4301
         },
         {
           "itemId": 6698,
@@ -261,7 +389,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 28
+          "purchaseSamples": 29
         },
         {
           "itemId": 6696,
@@ -280,12 +408,12 @@
           "purchaseSamples": 36
         },
         {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
+          "itemId": 6694,
+          "name": "Serylda's Grudge",
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 290
+          "purchaseSamples": 50
         }
       ],
       "seedPair": {
@@ -300,7 +428,7 @@
         "games": 7,
         "wins": 5,
         "winrate": 0.7142857142857143,
-        "score": 237206345.04383507
+        "score": 237295268.0984563
       },
       "runes": {
         "primaryStyle": {
@@ -380,10 +508,10 @@
       }
     },
     {
-      "id": "Udyr-3",
-      "buildIndex": 2,
+      "id": "Udyr-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 11734,
+      "totalGames": 12463,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -405,7 +533,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 4042
+          "purchaseSamples": 4301
         },
         {
           "itemId": 2530,
@@ -428,7 +556,7 @@
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 202761611.90203455
+        "score": 207470059.02987272
       },
       "runes": {
         "primaryStyle": {
@@ -508,10 +636,10 @@
       }
     },
     {
-      "id": "Udyr-4",
-      "buildIndex": 3,
+      "id": "Udyr-5",
+      "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 11734,
+      "totalGames": 12463,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -525,7 +653,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 346
+          "purchaseSamples": 380
         },
         {
           "itemId": 3009,
@@ -533,7 +661,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 4042
+          "purchaseSamples": 4301
         },
         {
           "itemId": 4645,
@@ -541,7 +669,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 240
+          "purchaseSamples": 257
         },
         {
           "itemId": 2522,
@@ -557,7 +685,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 177
+          "purchaseSamples": 193
         },
         {
           "itemId": 3040,
@@ -580,7 +708,7 @@
         "games": 5,
         "wins": 2,
         "winrate": 0.4,
-        "score": 119953423.80627085
+        "score": 123949727.8950686
       },
       "runes": {
         "primaryStyle": {
@@ -658,169 +786,17 @@
         "wins": 0,
         "winrate": 0
       }
-    },
-    {
-      "id": "Udyr-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 11734,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 2520,
-          "name": "Bastionbreaker",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 34
-        },
-        {
-          "itemId": 3153,
-          "name": "Blade of The Ruined King",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 68
-        },
-        {
-          "itemId": 3142,
-          "name": "Youmuu's Ghostblade",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 84
-        },
-        {
-          "itemId": 3009,
-          "name": "Boots of Swiftness",
-          "isBoots": true,
-          "order": 4,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 4042
-        },
-        {
-          "itemId": 6699,
-          "name": "Voltaic Cyclosword",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 36
-        },
-        {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 290
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3153,
-          6699
-        ],
-        "names": [
-          "Blade of The Ruined King",
-          "Voltaic Cyclosword"
-        ],
-        "games": 9,
-        "wins": 7,
-        "winrate": 0.7777777777777778,
-        "score": 88547451.59651853
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8005,
-          "name": "Press the Attack"
-        },
-        "primaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 9104,
-            "name": "Legend: Alacrity"
-          },
-          {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "subStyle": {
-          "id": 8300,
-          "name": "Inspiration"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8313,
-            "name": "Triple Tonic"
-          },
-          {
-            "id": 8304,
-            "name": "Magical Footwear"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 9,
-        "games": 2,
-        "confidencePct": 0.2222222222222222
-      },
-      "position": {
-        "role": "TOP",
-        "games": 8,
-        "sampleGames": 9,
-        "confidencePct": 0.8888888888888888
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 8,
-        "sampleGames": 9,
-        "confidencePct": 0.8888888888888888
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
     }
   ],
   "metaBuild": {
-    "totalGames": 11734,
+    "totalGames": 12463,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5080109084711096,
+    "winrate": 0.507261494022306,
     "items": [
       {
         "itemId": 3161,
@@ -828,7 +804,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 4434
+        "purchaseSamples": 4716
       },
       {
         "itemId": 3009,
@@ -836,7 +812,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 4042
+        "purchaseSamples": 4301
       },
       {
         "itemId": 6333,
@@ -844,7 +820,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 3173
+        "purchaseSamples": 3355
       },
       {
         "itemId": 3073,
@@ -852,7 +828,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 1956
+        "purchaseSamples": 2096
       },
       {
         "itemId": 3071,
@@ -860,7 +836,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 974
+        "purchaseSamples": 1048
       },
       {
         "itemId": 3053,
@@ -868,7 +844,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 797
+        "purchaseSamples": 826
       }
     ],
     "runes": {
@@ -922,15 +898,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 11734,
-      "games": 1212,
-      "confidencePct": 0.10328958581898756
+      "sampleGames": 12463,
+      "games": 1257,
+      "confidencePct": 0.1008585412821953
     },
     "position": {
       "role": "JUNGLE",
-      "games": 8392,
-      "sampleGames": 11734,
-      "confidencePct": 0.7151866371228908
+      "games": 8835,
+      "sampleGames": 12463,
+      "confidencePct": 0.7088983390836877
     },
     "skillOrder": {
       "order": [
@@ -938,9 +914,9 @@
         "E",
         "W"
       ],
-      "games": 5435,
-      "sampleGames": 11594,
-      "confidencePct": 0.4687769535966879
+      "games": 5784,
+      "sampleGames": 12441,
+      "confidencePct": 0.46491439594887873
     }
   }
 }

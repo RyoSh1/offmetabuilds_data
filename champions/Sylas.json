@@ -1,8 +1,22 @@
 {
   "championId": "Sylas",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-10T19:34:00.411Z",
+  "generatedAt": "2026-12-12T15:28:26.695Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3042,
+        3068
+      ],
+      "names": [
+        "Muramana",
+        "Sunfire Aegis"
+      ],
+      "games": 12,
+      "wins": 8,
+      "winrate": 0.6666666666666666,
+      "score": 2273085160.5495863
+    },
     {
       "itemIds": [
         2524,
@@ -15,21 +29,7 @@
       "games": 7,
       "wins": 4,
       "winrate": 0.5714285714285714,
-      "score": 2095036240.8721642
-    },
-    {
-      "itemIds": [
-        3042,
-        3068
-      ],
-      "names": [
-        "Muramana",
-        "Sunfire Aegis"
-      ],
-      "games": 9,
-      "wins": 7,
-      "winrate": 0.7777777777777778,
-      "score": 1980036558.593622
+      "score": 2161890397.5799794
     },
     {
       "itemIds": [
@@ -43,7 +43,21 @@
       "games": 4,
       "wins": 3,
       "winrate": 0.75,
-      "score": 1431977533.5818303
+      "score": 1507068221.4678533
+    },
+    {
+      "itemIds": [
+        3042,
+        3748
+      ],
+      "names": [
+        "Muramana",
+        "Titanic Hydra"
+      ],
+      "games": 3,
+      "wins": 2,
+      "winrate": 0.6666666666666666,
+      "score": 1214057641.620236
     },
     {
       "itemIds": [
@@ -54,24 +68,10 @@
         "Essence Reaver",
         "Immortal Shieldbow"
       ],
-      "games": 26,
+      "games": 27,
       "wins": 12,
-      "winrate": 0.46153846153846156,
-      "score": 922164636.2504853
-    },
-    {
-      "itemIds": [
-        3109,
-        3190
-      ],
-      "names": [
-        "Knight's Vow",
-        "Locket of the Iron Solari"
-      ],
-      "games": 7,
-      "wins": 2,
-      "winrate": 0.2857142857142857,
-      "score": 743715756.0751328
+      "winrate": 0.4444444444444444,
+      "score": 977881607.4113669
     }
   ],
   "builds": [
@@ -79,7 +79,143 @@
       "id": "Sylas-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 70648,
+      "totalGames": 77523,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3068,
+          "name": "Sunfire Aegis",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 39
+        },
+        {
+          "itemId": 3748,
+          "name": "Titanic Hydra",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 3020,
+          "name": "Sorcerer's Shoes",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 28436
+        },
+        {
+          "itemId": 3042,
+          "name": "Muramana",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3042,
+          3068
+        ],
+        "names": [
+          "Muramana",
+          "Sunfire Aegis"
+        ],
+        "games": 12,
+        "wins": 8,
+        "winrate": 0.6666666666666666,
+        "score": 2273085160.5495863
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "keystone": {
+          "id": 8437,
+          "name": "Grasp of the Undying"
+        },
+        "primaryPerks": [
+          {
+            "id": 8446,
+            "name": "Demolish"
+          },
+          {
+            "id": 8444,
+            "name": "Second Wind"
+          },
+          {
+            "id": 8453,
+            "name": "Revitalize"
+          }
+        ],
+        "subStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8226,
+            "name": "Manaflow Band"
+          },
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5007,
+            "name": "Ability Haste"
+          },
+          {
+            "id": 5010,
+            "name": "Move Speed"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 12,
+        "games": 6,
+        "confidencePct": 0.5
+      },
+      "position": {
+        "role": "TOP",
+        "games": 12,
+        "sampleGames": 12,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "W",
+          "E",
+          "Q"
+        ],
+        "games": 12,
+        "sampleGames": 12,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Sylas-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 77523,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +229,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 25527
+          "purchaseSamples": 28436
         },
         {
           "itemId": 2524,
@@ -109,7 +245,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 46
+          "purchaseSamples": 50
         },
         {
           "itemId": 3109,
@@ -117,7 +253,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 34
+          "purchaseSamples": 37
         },
         {
           "itemId": 3050,
@@ -125,7 +261,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 39
+          "purchaseSamples": 44
         },
         {
           "itemId": 3157,
@@ -133,7 +269,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 28523
+          "purchaseSamples": 31693
         }
       ],
       "seedPair": {
@@ -148,7 +284,7 @@
         "games": 7,
         "wins": 4,
         "winrate": 0.5714285714285714,
-        "score": 2095036240.8721642
+        "score": 2161890397.5799794
       },
       "runes": {
         "primaryStyle": {
@@ -228,162 +364,10 @@
       }
     },
     {
-      "id": "Sylas-2",
-      "buildIndex": 1,
-      "rarityVariant": "normal",
-      "totalGames": 70648,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3068,
-          "name": "Sunfire Aegis",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 36
-        },
-        {
-          "itemId": 6657,
-          "name": "Rod of Ages",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 1179
-        },
-        {
-          "itemId": 3020,
-          "name": "Sorcerer's Shoes",
-          "isBoots": true,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 25527
-        },
-        {
-          "itemId": 8020,
-          "name": "Abyssal Mask",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 262
-        },
-        {
-          "itemId": 8010,
-          "name": "Bloodletter's Curse",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 5255
-        },
-        {
-          "itemId": 3042,
-          "name": "Muramana",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3042,
-          3068
-        ],
-        "names": [
-          "Muramana",
-          "Sunfire Aegis"
-        ],
-        "games": 9,
-        "wins": 7,
-        "winrate": 0.7777777777777778,
-        "score": 1980036558.593622
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "keystone": {
-          "id": 8437,
-          "name": "Grasp of the Undying"
-        },
-        "primaryPerks": [
-          {
-            "id": 8446,
-            "name": "Demolish"
-          },
-          {
-            "id": 8444,
-            "name": "Second Wind"
-          },
-          {
-            "id": 8453,
-            "name": "Revitalize"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5007,
-            "name": "Ability Haste"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 9,
-        "games": 5,
-        "confidencePct": 0.5555555555555556
-      },
-      "position": {
-        "role": "TOP",
-        "games": 9,
-        "sampleGames": 9,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "W",
-          "E",
-          "Q"
-        ],
-        "games": 9,
-        "sampleGames": 9,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
       "id": "Sylas-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 70648,
+      "totalGames": 77523,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -397,7 +381,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 496
+          "purchaseSamples": 539
         },
         {
           "itemId": 3087,
@@ -413,7 +397,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 1244
+          "purchaseSamples": 1384
         },
         {
           "itemId": 3020,
@@ -421,7 +405,7 @@
           "isBoots": true,
           "order": 4,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 25527
+          "purchaseSamples": 28436
         },
         {
           "itemId": 8010,
@@ -429,7 +413,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 5255
+          "purchaseSamples": 5752
         },
         {
           "itemId": 3143,
@@ -437,7 +421,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 231
+          "purchaseSamples": 255
         }
       ],
       "seedPair": {
@@ -452,7 +436,7 @@
         "games": 4,
         "wins": 3,
         "winrate": 0.75,
-        "score": 1431977533.5818303
+        "score": 1507068221.4678533
       },
       "runes": {
         "primaryStyle": {
@@ -535,7 +519,7 @@
       "id": "Sylas-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 70648,
+      "totalGames": 77523,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -549,7 +533,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 30
+          "purchaseSamples": 34
         },
         {
           "itemId": 3020,
@@ -557,7 +541,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 25527
+          "purchaseSamples": 28436
         },
         {
           "itemId": 6673,
@@ -565,7 +549,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 27
+          "purchaseSamples": 30
         },
         {
           "itemId": 4645,
@@ -573,7 +557,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 14843
+          "purchaseSamples": 16449
         },
         {
           "itemId": 3031,
@@ -581,7 +565,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 16
+          "purchaseSamples": 18
         },
         {
           "itemId": 3135,
@@ -589,7 +573,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 1074
+          "purchaseSamples": 1202
         }
       ],
       "seedPair": {
@@ -601,10 +585,10 @@
           "Essence Reaver",
           "Immortal Shieldbow"
         ],
-        "games": 26,
+        "games": 27,
         "wins": 12,
-        "winrate": 0.46153846153846156,
-        "score": 922164636.2504853
+        "winrate": 0.4444444444444444,
+        "score": 977881607.4113669
       },
       "runes": {
         "primaryStyle": {
@@ -657,15 +641,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 26,
+        "sampleGames": 27,
         "games": 3,
-        "confidencePct": 0.11538461538461539
+        "confidencePct": 0.1111111111111111
       },
       "position": {
         "role": "JUNGLE",
         "games": 9,
-        "sampleGames": 26,
-        "confidencePct": 0.34615384615384615
+        "sampleGames": 27,
+        "confidencePct": 0.3333333333333333
       },
       "skillOrder": {
         "order": [
@@ -673,9 +657,9 @@
           "E",
           "Q"
         ],
-        "games": 23,
-        "sampleGames": 24,
-        "confidencePct": 0.9583333333333334
+        "games": 26,
+        "sampleGames": 27,
+        "confidencePct": 0.9629629629629629
       },
       "asWholeSet": {
         "games": 1,
@@ -687,7 +671,7 @@
       "id": "Sylas-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 70648,
+      "totalGames": 77523,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -701,7 +685,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 25527
+          "purchaseSamples": 28436
         },
         {
           "itemId": 6653,
@@ -709,7 +693,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 346
+          "purchaseSamples": 392
         },
         {
           "itemId": 3075,
@@ -717,7 +701,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 28
+          "purchaseSamples": 33
         },
         {
           "itemId": 3110,
@@ -725,15 +709,15 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 131
+          "purchaseSamples": 141
         },
         {
-          "itemId": 8010,
-          "name": "Bloodletter's Curse",
+          "itemId": 3065,
+          "name": "Spirit Visage",
           "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 5255
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 401
         },
         {
           "itemId": 3042,
@@ -753,52 +737,52 @@
           "Thornmail",
           "Frozen Heart"
         ],
-        "games": 4,
+        "games": 5,
         "wins": 3,
-        "winrate": 0.75,
-        "score": 703648959.7796285
+        "winrate": 0.6,
+        "score": 682900630.6816025
       },
       "runes": {
         "primaryStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "keystone": {
-          "id": 8112,
-          "name": "Electrocute"
-        },
-        "primaryPerks": [
-          {
-            "id": 8143,
-            "name": "Sudden Impact"
-          },
-          {
-            "id": 8140,
-            "name": "Grisly Mementos"
-          },
-          {
-            "id": 8105,
-            "name": "Relentless Hunter"
-          }
-        ],
-        "subStyle": {
           "id": 8000,
           "name": "Precision"
         },
-        "secondaryPerks": [
+        "keystone": {
+          "id": 8010,
+          "name": "Conqueror"
+        },
+        "primaryPerks": [
           {
-            "id": 8299,
-            "name": "Last Stand"
+            "id": 9111,
+            "name": "Triumph"
           },
           {
             "id": 9105,
             "name": "Legend: Haste"
+          },
+          {
+            "id": 8299,
+            "name": "Last Stand"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8304,
+            "name": "Magical Footwear"
+          },
+          {
+            "id": 8347,
+            "name": "Cosmic Insight"
           }
         ],
         "statPerks": [
           {
-            "id": 5007,
-            "name": "Ability Haste"
+            "id": 5008,
+            "name": "Adaptive Force"
           },
           {
             "id": 5008,
@@ -809,25 +793,25 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 4,
-        "games": 1,
-        "confidencePct": 0.25
+        "sampleGames": 5,
+        "games": 2,
+        "confidencePct": 0.4
       },
       "position": {
         "role": "UTILITY",
         "games": 2,
-        "sampleGames": 4,
-        "confidencePct": 0.5
+        "sampleGames": 5,
+        "confidencePct": 0.4
       },
       "skillOrder": {
         "order": [
-          "Q",
           "W",
-          "E"
+          "E",
+          "Q"
         ],
-        "games": 2,
-        "sampleGames": 4,
-        "confidencePct": 0.5
+        "games": 3,
+        "sampleGames": 5,
+        "confidencePct": 0.6
       },
       "asWholeSet": {
         "games": 0,
@@ -837,14 +821,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 70648,
+    "totalGames": 77523,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.4911108594723134,
+    "winrate": 0.4895708370419101,
     "items": [
       {
         "itemId": 3152,
@@ -852,7 +836,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 57619
+        "purchaseSamples": 64128
       },
       {
         "itemId": 3020,
@@ -860,7 +844,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 25527
+        "purchaseSamples": 28436
       },
       {
         "itemId": 4633,
@@ -868,7 +852,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 35756
+        "purchaseSamples": 39759
       },
       {
         "itemId": 4645,
@@ -876,7 +860,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 14843
+        "purchaseSamples": 16449
       },
       {
         "itemId": 3157,
@@ -884,7 +868,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 28523
+        "purchaseSamples": 31693
       },
       {
         "itemId": 3089,
@@ -892,7 +876,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 5,
-        "purchaseSamples": 6468
+        "purchaseSamples": 7110
       }
     ],
     "runes": {
@@ -946,15 +930,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 70648,
-      "games": 18311,
-      "confidencePct": 0.25918638885743406
+      "sampleGames": 77523,
+      "games": 20079,
+      "confidencePct": 0.2590070043728958
     },
     "position": {
       "role": "MIDDLE",
-      "games": 30622,
-      "sampleGames": 70648,
-      "confidencePct": 0.4334446835013022
+      "games": 33617,
+      "sampleGames": 77523,
+      "confidencePct": 0.43363904905640904
     },
     "skillOrder": {
       "order": [
@@ -962,9 +946,9 @@
         "E",
         "Q"
       ],
-      "games": 49110,
-      "sampleGames": 69674,
-      "confidencePct": 0.7048540345035451
+      "games": 54657,
+      "sampleGames": 77380,
+      "confidencePct": 0.7063453088653399
     }
   }
 }

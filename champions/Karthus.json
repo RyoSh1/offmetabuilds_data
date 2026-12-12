@@ -1,21 +1,21 @@
 {
   "championId": "Karthus",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-10T19:34:00.411Z",
+  "generatedAt": "2026-12-12T15:28:26.695Z",
   "corePairs": [
     {
       "itemIds": [
-        3040,
+        2065,
         3116
       ],
       "names": [
-        "Seraph's Embrace",
+        "Shurelya's Battlesong",
         "Rylai's Crystal Scepter"
       ],
-      "games": 3,
-      "wins": 1,
-      "winrate": 0.3333333333333333,
-      "score": 81131915.12504478
+      "games": 4,
+      "wins": 2,
+      "winrate": 0.5,
+      "score": 509080824.3484158
     },
     {
       "itemIds": [
@@ -29,7 +29,21 @@
       "games": 5,
       "wins": 3,
       "winrate": 0.6,
-      "score": 76149013.19002698
+      "score": 80393868.22869717
+    },
+    {
+      "itemIds": [
+        3040,
+        3116
+      ],
+      "names": [
+        "Seraph's Embrace",
+        "Rylai's Crystal Scepter"
+      ],
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 79909698.9176477
     },
     {
       "itemIds": [
@@ -40,10 +54,10 @@
         "Seraph's Embrace",
         "Malignance"
       ],
-      "games": 4,
-      "wins": 2,
-      "winrate": 0.5,
-      "score": 23250989.95025855
+      "games": 5,
+      "wins": 3,
+      "winrate": 0.6,
+      "score": 35114711.33555998
     },
     {
       "itemIds": [
@@ -57,21 +71,7 @@
       "games": 6,
       "wins": 6,
       "winrate": 1,
-      "score": 22933839.59549775
-    },
-    {
-      "itemIds": [
-        3116,
-        3118
-      ],
-      "names": [
-        "Rylai's Crystal Scepter",
-        "Malignance"
-      ],
-      "games": 3,
-      "wins": 1,
-      "winrate": 0.3333333333333333,
-      "score": 9785553.105418874
+      "score": 23154332.527362745
     }
   ],
   "builds": [
@@ -79,7 +79,159 @@
       "id": "Karthus-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 16787,
+      "totalGames": 18031,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3020,
+          "name": "Sorcerer's Shoes",
+          "isBoots": true,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 15957
+        },
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 5608
+        },
+        {
+          "itemId": 2065,
+          "name": "Shurelya's Battlesong",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 14
+        },
+        {
+          "itemId": 3116,
+          "name": "Rylai's Crystal Scepter",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 145
+        },
+        {
+          "itemId": 3157,
+          "name": "Zhonya's Hourglass",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 4949
+        },
+        {
+          "itemId": 3135,
+          "name": "Void Staff",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 4033
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          2065,
+          3116
+        ],
+        "names": [
+          "Shurelya's Battlesong",
+          "Rylai's Crystal Scepter"
+        ],
+        "games": 4,
+        "wins": 2,
+        "winrate": 0.5,
+        "score": 509080824.3484158
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "keystone": {
+          "id": 8128,
+          "name": "Dark Harvest"
+        },
+        "primaryPerks": [
+          {
+            "id": 8126,
+            "name": "Cheap Shot"
+          },
+          {
+            "id": 8137,
+            "name": "Sixth Sense"
+          },
+          {
+            "id": 8135,
+            "name": "Treasure Hunter"
+          }
+        ],
+        "subStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 8299,
+            "name": "Last Stand"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 3,
+        "confidencePct": 0.75
+      },
+      "position": {
+        "role": "UTILITY",
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Karthus-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 18031,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +245,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 1022
+          "purchaseSamples": 1109
         },
         {
           "itemId": 3020,
@@ -101,7 +253,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 14680
+          "purchaseSamples": 15957
         },
         {
           "itemId": 3116,
@@ -109,7 +261,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 129
+          "purchaseSamples": 145
         },
         {
           "itemId": 3089,
@@ -117,7 +269,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 5504
+          "purchaseSamples": 6007
         },
         {
           "itemId": 2522,
@@ -125,7 +277,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5.5,
-          "purchaseSamples": 34
+          "purchaseSamples": 36
         },
         {
           "itemId": 3040,
@@ -138,17 +290,17 @@
       ],
       "seedPair": {
         "itemIds": [
-          3040,
-          3116
+          2522,
+          3040
         ],
         "names": [
-          "Seraph's Embrace",
-          "Rylai's Crystal Scepter"
+          "Actualizer",
+          "Seraph's Embrace"
         ],
-        "games": 3,
-        "wins": 1,
-        "winrate": 0.3333333333333333,
-        "score": 81131915.12504478
+        "games": 5,
+        "wins": 3,
+        "winrate": 0.6,
+        "score": 80393868.22869717
       },
       "runes": {
         "primaryStyle": {
@@ -201,15 +353,15 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 3,
-        "games": 1,
-        "confidencePct": 0.3333333333333333
+        "sampleGames": 5,
+        "games": 3,
+        "confidencePct": 0.6
       },
       "position": {
-        "role": "TOP",
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
+        "role": "BOTTOM",
+        "games": 3,
+        "sampleGames": 5,
+        "confidencePct": 0.6
       },
       "skillOrder": {
         "order": [
@@ -217,8 +369,8 @@
           "E",
           "W"
         ],
-        "games": 3,
-        "sampleGames": 3,
+        "games": 5,
+        "sampleGames": 5,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -228,10 +380,10 @@
       }
     },
     {
-      "id": "Karthus-2",
-      "buildIndex": 1,
+      "id": "Karthus-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 16787,
+      "totalGames": 18031,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -245,7 +397,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 1022
+          "purchaseSamples": 1109
         },
         {
           "itemId": 3020,
@@ -253,31 +405,31 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 14680
-        },
-        {
-          "itemId": 3041,
-          "name": "Mejai's Soulstealer",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 1084
+          "purchaseSamples": 15957
         },
         {
           "itemId": 8010,
           "name": "Bloodletter's Curse",
           "isBoots": false,
-          "order": 4,
+          "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 172
+          "purchaseSamples": 192
         },
         {
           "itemId": 3116,
           "name": "Rylai's Crystal Scepter",
           "isBoots": false,
-          "order": 5,
+          "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 129
+          "purchaseSamples": 145
+        },
+        {
+          "itemId": 3041,
+          "name": "Mejai's Soulstealer",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 1154
         },
         {
           "itemId": 3165,
@@ -285,7 +437,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 350
+          "purchaseSamples": 382
         }
       ],
       "seedPair": {
@@ -300,7 +452,7 @@
         "games": 6,
         "wins": 6,
         "winrate": 1,
-        "score": 22933839.59549775
+        "score": 23154332.527362745
       },
       "runes": {
         "primaryStyle": {
@@ -380,10 +532,10 @@
       }
     },
     {
-      "id": "Karthus-3",
-      "buildIndex": 2,
+      "id": "Karthus-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 16787,
+      "totalGames": 18031,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -397,7 +549,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 60
+          "purchaseSamples": 63
         },
         {
           "itemId": 3118,
@@ -405,7 +557,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 1022
+          "purchaseSamples": 1109
         },
         {
           "itemId": 3020,
@@ -413,7 +565,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 14680
+          "purchaseSamples": 15957
         },
         {
           "itemId": 6653,
@@ -421,7 +573,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 5211
+          "purchaseSamples": 5608
         },
         {
           "itemId": 3157,
@@ -429,7 +581,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 4525
+          "purchaseSamples": 4949
         },
         {
           "itemId": 3135,
@@ -437,7 +589,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 3715
+          "purchaseSamples": 4033
         }
       ],
       "seedPair": {
@@ -449,10 +601,10 @@
           "Zhonya's Hourglass",
           "Rod of Ages"
         ],
-        "games": 26,
-        "wins": 12,
-        "winrate": 0.46153846153846156,
-        "score": 5597539.350535456
+        "games": 28,
+        "wins": 13,
+        "winrate": 0.4642857142857143,
+        "score": 5993700.152901777
       },
       "runes": {
         "primaryStyle": {
@@ -505,15 +657,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 26,
+        "sampleGames": 28,
         "games": 19,
-        "confidencePct": 0.7307692307692307
+        "confidencePct": 0.6785714285714286
       },
       "position": {
         "role": "TOP",
         "games": 25,
-        "sampleGames": 26,
-        "confidencePct": 0.9615384615384616
+        "sampleGames": 28,
+        "confidencePct": 0.8928571428571429
       },
       "skillOrder": {
         "order": [
@@ -521,9 +673,9 @@
           "E",
           "W"
         ],
-        "games": 25,
-        "sampleGames": 26,
-        "confidencePct": 0.9615384615384616
+        "games": 27,
+        "sampleGames": 28,
+        "confidencePct": 0.9642857142857143
       },
       "asWholeSet": {
         "games": 0,
@@ -532,10 +684,10 @@
       }
     },
     {
-      "id": "Karthus-4",
-      "buildIndex": 3,
+      "id": "Karthus-5",
+      "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 16787,
+      "totalGames": 18031,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -549,7 +701,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 1022
+          "purchaseSamples": 1109
         },
         {
           "itemId": 3020,
@@ -557,7 +709,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 14680
+          "purchaseSamples": 15957
         },
         {
           "itemId": 4628,
@@ -565,46 +717,46 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 143
+          "purchaseSamples": 158
+        },
+        {
+          "itemId": 3102,
+          "name": "Banshee's Veil",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 110
         },
         {
           "itemId": 3041,
           "name": "Mejai's Soulstealer",
           "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 1084
-        },
-        {
-          "itemId": 3116,
-          "name": "Rylai's Crystal Scepter",
-          "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 129
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 1154
         },
         {
-          "itemId": 3137,
-          "name": "Cryptbloom",
+          "itemId": 3165,
+          "name": "Morellonomicon",
           "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 388
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 382
         }
       ],
       "seedPair": {
         "itemIds": [
-          3137,
+          3165,
           4628
         ],
         "names": [
-          "Cryptbloom",
+          "Morellonomicon",
           "Horizon Focus"
         ],
-        "games": 8,
-        "wins": 3,
-        "winrate": 0.375,
-        "score": 4567472.318576003
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 3415378.075567515
       },
       "runes": {
         "primaryStyle": {
@@ -621,12 +773,12 @@
             "name": "Axiom Arcanist"
           },
           {
-            "id": 8234,
-            "name": "Celerity"
+            "id": 8210,
+            "name": "Transcendence"
           },
           {
-            "id": 8237,
-            "name": "Scorch"
+            "id": 8236,
+            "name": "Gathering Storm"
           }
         ],
         "subStyle": {
@@ -635,12 +787,12 @@
         },
         "secondaryPerks": [
           {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
             "id": 8299,
             "name": "Last Stand"
+          },
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
           }
         ],
         "statPerks": [
@@ -657,15 +809,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 8,
+        "sampleGames": 3,
         "games": 2,
-        "confidencePct": 0.25
+        "confidencePct": 0.6666666666666666
       },
       "position": {
         "role": "BOTTOM",
-        "games": 4,
-        "sampleGames": 8,
-        "confidencePct": 0.5
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
       },
       "skillOrder": {
         "order": [
@@ -673,8 +825,8 @@
           "E",
           "W"
         ],
-        "games": 8,
-        "sampleGames": 8,
+        "games": 3,
+        "sampleGames": 3,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -685,14 +837,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 16787,
+    "totalGames": 18031,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5148031214630369,
+    "winrate": 0.5132826798291831,
     "items": [
       {
         "itemId": 2503,
@@ -700,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 15523
+        "purchaseSamples": 16869
       },
       {
         "itemId": 3020,
@@ -708,7 +860,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 14680
+        "purchaseSamples": 15957
       },
       {
         "itemId": 4645,
@@ -716,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 11660
+        "purchaseSamples": 12665
       },
       {
         "itemId": 6653,
@@ -724,7 +876,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 5211
+        "purchaseSamples": 5608
       },
       {
         "itemId": 3089,
@@ -732,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 5504
+        "purchaseSamples": 6007
       },
       {
         "itemId": 3157,
@@ -740,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 4525
+        "purchaseSamples": 4949
       }
     ],
     "runes": {
@@ -794,15 +946,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 16787,
-      "games": 3471,
-      "confidencePct": 0.20676714124024542
+      "sampleGames": 18031,
+      "games": 3704,
+      "confidencePct": 0.20542399201375408
     },
     "position": {
       "role": "JUNGLE",
-      "games": 9137,
-      "sampleGames": 16787,
-      "confidencePct": 0.5442902245785429
+      "games": 9856,
+      "sampleGames": 18031,
+      "confidencePct": 0.5466141644944817
     },
     "skillOrder": {
       "order": [
@@ -810,9 +962,9 @@
         "E",
         "W"
       ],
-      "games": 16075,
-      "sampleGames": 16564,
-      "confidencePct": 0.9704781453755131
+      "games": 17471,
+      "sampleGames": 18005,
+      "confidencePct": 0.9703415717856151
     }
   }
 }
