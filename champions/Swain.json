@@ -1,7 +1,7 @@
 {
   "championId": "Swain",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-12T15:28:26.695Z",
+  "generatedAt": "2026-12-14T21:14:40.023Z",
   "corePairs": [
     {
       "itemIds": [
@@ -12,10 +12,10 @@
         "Diadem of Songs",
         "Echoes of Helia"
       ],
-      "games": 70,
-      "wins": 38,
-      "winrate": 0.5428571428571428,
-      "score": 365831281.92752904
+      "games": 75,
+      "wins": 42,
+      "winrate": 0.56,
+      "score": 400630680.81656724
     },
     {
       "itemIds": [
@@ -26,10 +26,10 @@
         "Diadem of Songs",
         "Moonstone Renewer"
       ],
-      "games": 3,
-      "wins": 2,
-      "winrate": 0.6666666666666666,
-      "score": 114909275.12321842
+      "games": 4,
+      "wins": 3,
+      "winrate": 0.75,
+      "score": 127007522.17575982
     },
     {
       "itemIds": [
@@ -43,7 +43,21 @@
       "games": 12,
       "wins": 7,
       "winrate": 0.5833333333333334,
-      "score": 110917493.68055436
+      "score": 114304397.97080116
+    },
+    {
+      "itemIds": [
+        6617,
+        6620
+      ],
+      "names": [
+        "Moonstone Renewer",
+        "Echoes of Helia"
+      ],
+      "games": 3,
+      "wins": 2,
+      "winrate": 0.6666666666666666,
+      "score": 111676908.82834138
     },
     {
       "itemIds": [
@@ -57,21 +71,7 @@
       "games": 22,
       "wins": 14,
       "winrate": 0.6363636363636364,
-      "score": 109951757.41045637
-    },
-    {
-      "itemIds": [
-        3089,
-        4645
-      ],
-      "names": [
-        "Rabadon's Deathcap",
-        "Shadowflame"
-      ],
-      "games": 51,
-      "wins": 31,
-      "winrate": 0.6078431372549019,
-      "score": 98033298.87032405
+      "score": 109753048.29211427
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Swain-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 23320,
+      "totalGames": 25135,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +93,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 78
+          "purchaseSamples": 80
         },
         {
           "itemId": 3047,
@@ -101,31 +101,31 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 7916
-        },
-        {
-          "itemId": 3109,
-          "name": "Knight's Vow",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 406
+          "purchaseSamples": 8241
         },
         {
           "itemId": 6653,
           "name": "Liandry's Torment",
           "isBoots": false,
-          "order": 4,
+          "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 5706
+          "purchaseSamples": 5959
         },
         {
-          "itemId": 6621,
-          "name": "Dawncore",
+          "itemId": 3110,
+          "name": "Frozen Heart",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 2426
+        },
+        {
+          "itemId": 6617,
+          "name": "Moonstone Renewer",
           "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 6
+          "medianPurchaseOrder": 3.5,
+          "purchaseSamples": 4
         },
         {
           "itemId": 2530,
@@ -145,10 +145,10 @@
           "Diadem of Songs",
           "Echoes of Helia"
         ],
-        "games": 70,
-        "wins": 38,
-        "winrate": 0.5428571428571428,
-        "score": 365831281.92752904
+        "games": 75,
+        "wins": 42,
+        "winrate": 0.56,
+        "score": 400630680.81656724
       },
       "runes": {
         "primaryStyle": {
@@ -201,15 +201,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 70,
+        "sampleGames": 75,
         "games": 11,
-        "confidencePct": 0.15714285714285714
+        "confidencePct": 0.14666666666666667
       },
       "position": {
         "role": "UTILITY",
-        "games": 61,
-        "sampleGames": 70,
-        "confidencePct": 0.8714285714285714
+        "games": 66,
+        "sampleGames": 75,
+        "confidencePct": 0.88
       },
       "skillOrder": {
         "order": [
@@ -217,9 +217,9 @@
           "W",
           "E"
         ],
-        "games": 65,
-        "sampleGames": 70,
-        "confidencePct": 0.9285714285714286
+        "games": 67,
+        "sampleGames": 72,
+        "confidencePct": 0.9305555555555556
       },
       "asWholeSet": {
         "games": 0,
@@ -231,159 +231,7 @@
       "id": "Swain-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 23320,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6620,
-          "name": "Echoes of Helia",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 78
-        },
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 7916
-        },
-        {
-          "itemId": 6653,
-          "name": "Liandry's Torment",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 5706
-        },
-        {
-          "itemId": 3110,
-          "name": "Frozen Heart",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 2324
-        },
-        {
-          "itemId": 6617,
-          "name": "Moonstone Renewer",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3.5,
-          "purchaseSamples": 4
-        },
-        {
-          "itemId": 2530,
-          "name": "Diadem of Songs",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          2530,
-          6617
-        ],
-        "names": [
-          "Diadem of Songs",
-          "Moonstone Renewer"
-        ],
-        "games": 3,
-        "wins": 2,
-        "winrate": 0.6666666666666666,
-        "score": 114909275.12321842
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8214,
-          "name": "Summon Aery"
-        },
-        "primaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          },
-          {
-            "id": 8237,
-            "name": "Scorch"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8463,
-            "name": "Font of Life"
-          },
-          {
-            "id": 8453,
-            "name": "Revitalize"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5007,
-            "name": "Ability Haste"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 3,
-        "games": 2,
-        "confidencePct": 0.6666666666666666
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Swain-3",
-      "buildIndex": 2,
-      "rarityVariant": "normal",
-      "totalGames": 23320,
+      "totalGames": 25135,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -397,7 +245,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 683
+          "purchaseSamples": 726
         },
         {
           "itemId": 3084,
@@ -405,7 +253,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 151
+          "purchaseSamples": 157
         },
         {
           "itemId": 3047,
@@ -413,7 +261,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 7916
+          "purchaseSamples": 8241
         },
         {
           "itemId": 2502,
@@ -421,7 +269,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 398
+          "purchaseSamples": 420
         },
         {
           "itemId": 2522,
@@ -432,12 +280,12 @@
           "purchaseSamples": 24
         },
         {
-          "itemId": 3121,
-          "name": "Fimbulwinter",
+          "itemId": 3065,
+          "name": "Spirit Visage",
           "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 1612
         }
       ],
       "seedPair": {
@@ -452,7 +300,7 @@
         "games": 12,
         "wins": 7,
         "winrate": 0.5833333333333334,
-        "score": 110917493.68055436
+        "score": 114304397.97080116
       },
       "runes": {
         "primaryStyle": {
@@ -532,10 +380,10 @@
       }
     },
     {
-      "id": "Swain-4",
-      "buildIndex": 3,
+      "id": "Swain-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 23320,
+      "totalGames": 25135,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -549,7 +397,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 151
+          "purchaseSamples": 154
         },
         {
           "itemId": 3047,
@@ -557,7 +405,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 7916
+          "purchaseSamples": 8241
         },
         {
           "itemId": 4646,
@@ -565,7 +413,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 86
+          "purchaseSamples": 95
         },
         {
           "itemId": 4645,
@@ -573,7 +421,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 275
+          "purchaseSamples": 285
         },
         {
           "itemId": 3102,
@@ -581,7 +429,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 68
+          "purchaseSamples": 71
         },
         {
           "itemId": 3089,
@@ -589,7 +437,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 166
+          "purchaseSamples": 173
         }
       ],
       "seedPair": {
@@ -604,7 +452,7 @@
         "games": 22,
         "wins": 14,
         "winrate": 0.6363636363636364,
-        "score": 109951757.41045637
+        "score": 109753048.29211427
       },
       "runes": {
         "primaryStyle": {
@@ -684,10 +532,10 @@
       }
     },
     {
-      "id": "Swain-5",
-      "buildIndex": 4,
+      "id": "Swain-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 23320,
+      "totalGames": 25135,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -709,7 +557,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 7916
+          "purchaseSamples": 8241
         },
         {
           "itemId": 4645,
@@ -717,7 +565,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 275
+          "purchaseSamples": 285
         },
         {
           "itemId": 4646,
@@ -725,7 +573,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 86
+          "purchaseSamples": 95
         },
         {
           "itemId": 3041,
@@ -733,7 +581,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 810
+          "purchaseSamples": 844
         },
         {
           "itemId": 3089,
@@ -741,7 +589,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 166
+          "purchaseSamples": 173
         }
       ],
       "seedPair": {
@@ -756,7 +604,7 @@
         "games": 5,
         "wins": 2,
         "winrate": 0.4,
-        "score": 93271398.10461386
+        "score": 96211884.89677854
       },
       "runes": {
         "primaryStyle": {
@@ -834,41 +682,193 @@
         "wins": 0,
         "winrate": null
       }
+    },
+    {
+      "id": "Swain-5",
+      "buildIndex": 4,
+      "rarityVariant": "normal",
+      "totalGames": 25135,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6620,
+          "name": "Echoes of Helia",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 80
+        },
+        {
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 8241
+        },
+        {
+          "itemId": 3109,
+          "name": "Knight's Vow",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 425
+        },
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 5959
+        },
+        {
+          "itemId": 6621,
+          "name": "Dawncore",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 2530,
+          "name": "Diadem of Songs",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          6620,
+          6621
+        ],
+        "names": [
+          "Echoes of Helia",
+          "Dawncore"
+        ],
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 89623059.21406816
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "keystone": {
+          "id": 8351,
+          "name": "Glacial Augment"
+        },
+        "primaryPerks": [
+          {
+            "id": 8304,
+            "name": "Magical Footwear"
+          },
+          {
+            "id": 8345,
+            "name": "Biscuit Delivery"
+          },
+          {
+            "id": 8316,
+            "name": "Jack Of All Trades"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8453,
+            "name": "Revitalize"
+          },
+          {
+            "id": 8429,
+            "name": "Conditioning"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5007,
+            "name": "Ability Haste"
+          },
+          {
+            "id": 5010,
+            "name": "Move Speed"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
+      },
+      "position": {
+        "role": "UTILITY",
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
     }
   ],
   "metaBuild": {
-    "totalGames": 23320,
+    "totalGames": 25135,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5095197255574614,
+    "winrate": 0.5085339168490153,
     "items": [
-      {
-        "itemId": 3116,
-        "name": "Rylai's Crystal Scepter",
-        "isBoots": false,
-        "order": 1,
-        "medianPurchaseOrder": 1,
-        "purchaseSamples": 17533
-      },
       {
         "itemId": 3118,
         "name": "Malignance",
         "isBoots": false,
-        "order": 2,
+        "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 5193
+        "purchaseSamples": 5402
       },
       {
         "itemId": 2503,
         "name": "Blackfire Torch",
         "isBoots": false,
-        "order": 3,
+        "order": 2,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 4513
+        "purchaseSamples": 4702
+      },
+      {
+        "itemId": 3116,
+        "name": "Rylai's Crystal Scepter",
+        "isBoots": false,
+        "order": 3,
+        "medianPurchaseOrder": 2,
+        "purchaseSamples": 18190
       },
       {
         "itemId": 3173,
@@ -876,7 +876,7 @@
         "isBoots": true,
         "order": 4,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 6
+        "purchaseSamples": 7
       },
       {
         "itemId": 6653,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 5706
+        "purchaseSamples": 5959
       },
       {
         "itemId": 3157,
@@ -892,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 8445
+        "purchaseSamples": 8807
       }
     ],
     "runes": {
@@ -946,15 +946,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 23320,
-      "games": 2773,
-      "confidencePct": 0.11891080617495711
+      "sampleGames": 25135,
+      "games": 3019,
+      "confidencePct": 0.12011139844837876
     },
     "position": {
       "role": "UTILITY",
-      "games": 8897,
-      "sampleGames": 23320,
-      "confidencePct": 0.3815180102915952
+      "games": 9577,
+      "sampleGames": 25135,
+      "confidencePct": 0.38102247861547645
     },
     "skillOrder": {
       "order": [
@@ -962,9 +962,9 @@
         "W",
         "E"
       ],
-      "games": 19668,
-      "sampleGames": 23282,
-      "confidencePct": 0.8447727858431406
+      "games": 20487,
+      "sampleGames": 24218,
+      "confidencePct": 0.8459410355933603
     }
   }
 }
