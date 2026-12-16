@@ -1,8 +1,22 @@
 {
   "championId": "Ahri",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-15T22:42:15.957Z",
+  "generatedAt": "2026-12-16T22:18:45.232Z",
   "corePairs": [
+    {
+      "itemIds": [
+        2510,
+        3042
+      ],
+      "names": [
+        "Dusk and Dawn",
+        "Muramana"
+      ],
+      "games": 3,
+      "wins": 3,
+      "winrate": 1,
+      "score": 8285413715.535505
+    },
     {
       "itemIds": [
         2510,
@@ -12,10 +26,24 @@
         "Dusk and Dawn",
         "Statikk Shiv"
       ],
+      "games": 5,
+      "wins": 4,
+      "winrate": 0.8,
+      "score": 7605799916.646886
+    },
+    {
+      "itemIds": [
+        3042,
+        3087
+      ],
+      "names": [
+        "Muramana",
+        "Statikk Shiv"
+      ],
       "games": 4,
       "wins": 3,
       "winrate": 0.75,
-      "score": 6378558954.560092
+      "score": 6107065990.836468
     },
     {
       "itemIds": [
@@ -29,7 +57,7 @@
       "games": 3,
       "wins": 1,
       "winrate": 0.3333333333333333,
-      "score": 2307900494.112217
+      "score": 2209034714.072563
     },
     {
       "itemIds": [
@@ -43,35 +71,7 @@
       "games": 3,
       "wins": 1,
       "winrate": 0.3333333333333333,
-      "score": 1612610153.9604595
-    },
-    {
-      "itemIds": [
-        2065,
-        4005
-      ],
-      "names": [
-        "Shurelya's Battlesong",
-        "Imperial Mandate"
-      ],
-      "games": 12,
-      "wins": 5,
-      "winrate": 0.4166666666666667,
-      "score": 1346035861.1570628
-    },
-    {
-      "itemIds": [
-        4005,
-        4628
-      ],
-      "names": [
-        "Imperial Mandate",
-        "Horizon Focus"
-      ],
-      "games": 15,
-      "wins": 11,
-      "winrate": 0.7333333333333333,
-      "score": 1131964246.4910488
+      "score": 1660245799.9230373
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Ahri-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 61191,
+      "totalGames": 63271,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,38 +93,46 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 11
-        },
-        {
-          "itemId": 2510,
-          "name": "Dusk and Dawn",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 5
+          "purchaseSamples": 13
         },
         {
           "itemId": 3175,
           "name": "Spellslinger's Shoes",
           "isBoots": true,
-          "order": 3,
+          "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 93
+          "purchaseSamples": 97
+        },
+        {
+          "itemId": 2510,
+          "name": "Dusk and Dawn",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 2.5,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 3042,
+          "name": "Muramana",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
         }
       ],
       "seedPair": {
         "itemIds": [
           2510,
-          3087
+          3042
         ],
         "names": [
           "Dusk and Dawn",
-          "Statikk Shiv"
+          "Muramana"
         ],
-        "games": 4,
+        "games": 3,
         "wins": 3,
-        "winrate": 0.75,
-        "score": 6378558954.560092
+        "winrate": 1,
+        "score": 8285413715.535505
       },
       "runes": {
         "primaryStyle": {
@@ -177,37 +185,37 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 4,
-        "games": 4,
+        "sampleGames": 3,
+        "games": 3,
         "confidencePct": 1
       },
       "position": {
         "role": "TOP",
-        "games": 4,
-        "sampleGames": 4,
+        "games": 3,
+        "sampleGames": 3,
         "confidencePct": 1
       },
       "skillOrder": {
         "order": [
-          "W",
+          "E",
           "Q",
-          "E"
+          "W"
         ],
         "games": 1,
-        "sampleGames": 4,
-        "confidencePct": 0.25
+        "sampleGames": 3,
+        "confidencePct": 0.3333333333333333
       },
       "asWholeSet": {
-        "games": 4,
+        "games": 3,
         "wins": 3,
-        "winrate": 0.75
+        "winrate": 1
       }
     },
     {
       "id": "Ahri-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 61191,
+      "totalGames": 63271,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -221,7 +229,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 11
+          "purchaseSamples": 13
         },
         {
           "itemId": 6672,
@@ -237,7 +245,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 93
+          "purchaseSamples": 97
         }
       ],
       "seedPair": {
@@ -252,7 +260,7 @@
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 2307900494.112217
+        "score": 2209034714.072563
       },
       "runes": {
         "primaryStyle": {
@@ -335,7 +343,7 @@
       "id": "Ahri-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 61191,
+      "totalGames": 63271,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -349,7 +357,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 93
+          "purchaseSamples": 97
         },
         {
           "itemId": 2065,
@@ -357,7 +365,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 74
+          "purchaseSamples": 77
         },
         {
           "itemId": 3050,
@@ -365,7 +373,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 6
+          "purchaseSamples": 7
         },
         {
           "itemId": 4645,
@@ -373,7 +381,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 17998
+          "purchaseSamples": 18716
         },
         {
           "itemId": 3116,
@@ -381,15 +389,15 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 694
+          "purchaseSamples": 720
         },
         {
           "itemId": 3143,
           "name": "Randuin's Omen",
           "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 4.5,
-          "purchaseSamples": 14
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 16
         }
       ],
       "seedPair": {
@@ -404,7 +412,7 @@
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 1612610153.9604595
+        "score": 1660245799.9230373
       },
       "runes": {
         "primaryStyle": {
@@ -487,7 +495,7 @@
       "id": "Ahri-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 61191,
+      "totalGames": 63271,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -501,7 +509,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 93
+          "purchaseSamples": 97
         },
         {
           "itemId": 2065,
@@ -509,7 +517,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 74
+          "purchaseSamples": 77
         },
         {
           "itemId": 4005,
@@ -517,7 +525,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 270
+          "purchaseSamples": 281
         },
         {
           "itemId": 4628,
@@ -525,7 +533,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 363
+          "purchaseSamples": 382
         },
         {
           "itemId": 3152,
@@ -533,7 +541,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 1651
+          "purchaseSamples": 1704
         },
         {
           "itemId": 3116,
@@ -541,7 +549,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 694
+          "purchaseSamples": 720
         }
       ],
       "seedPair": {
@@ -556,7 +564,7 @@
         "games": 12,
         "wins": 5,
         "winrate": 0.4166666666666667,
-        "score": 1346035861.1570628
+        "score": 1368105375.858937
       },
       "runes": {
         "primaryStyle": {
@@ -639,7 +647,7 @@
       "id": "Ahri-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 61191,
+      "totalGames": 63271,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -653,7 +661,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 2184
+          "purchaseSamples": 2272
         },
         {
           "itemId": 3175,
@@ -661,7 +669,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 93
+          "purchaseSamples": 97
         },
         {
           "itemId": 2065,
@@ -669,7 +677,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 74
+          "purchaseSamples": 77
         },
         {
           "itemId": 3146,
@@ -677,7 +685,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 133
+          "purchaseSamples": 138
         },
         {
           "itemId": 3152,
@@ -685,7 +693,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 1651
+          "purchaseSamples": 1704
         },
         {
           "itemId": 4628,
@@ -693,7 +701,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 363
+          "purchaseSamples": 382
         }
       ],
       "seedPair": {
@@ -708,7 +716,7 @@
         "games": 3,
         "wins": 3,
         "winrate": 1,
-        "score": 597091921.6007518
+        "score": 613280910.5678768
       },
       "runes": {
         "primaryStyle": {
@@ -789,14 +797,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 61191,
+    "totalGames": 63271,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5113497082904349,
+    "winrate": 0.5113875235099808,
     "items": [
       {
         "itemId": 3118,
@@ -804,7 +812,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 35291
+        "purchaseSamples": 36706
       },
       {
         "itemId": 3175,
@@ -812,7 +820,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 93
+        "purchaseSamples": 97
       },
       {
         "itemId": 3100,
@@ -820,7 +828,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 26189
+        "purchaseSamples": 27233
       },
       {
         "itemId": 4645,
@@ -828,7 +836,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 17998
+        "purchaseSamples": 18716
       },
       {
         "itemId": 3157,
@@ -836,7 +844,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 15474
+        "purchaseSamples": 16121
       },
       {
         "itemId": 3089,
@@ -844,7 +852,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 13209
+        "purchaseSamples": 13756
       }
     ],
     "runes": {
@@ -898,15 +906,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 61191,
-      "games": 24917,
-      "confidencePct": 0.4072004052883594
+      "sampleGames": 63271,
+      "games": 25781,
+      "confidencePct": 0.40746945678114777
     },
     "position": {
       "role": "MIDDLE",
-      "games": 57564,
-      "sampleGames": 61191,
-      "confidencePct": 0.9407265774378585
+      "games": 59518,
+      "sampleGames": 63271,
+      "confidencePct": 0.9406837255614736
     },
     "skillOrder": {
       "order": [
@@ -914,9 +922,9 @@
         "W",
         "E"
       ],
-      "games": 54913,
-      "sampleGames": 59567,
-      "confidencePct": 0.9218694914969698
+      "games": 57112,
+      "sampleGames": 61967,
+      "confidencePct": 0.9216518469507964
     }
   }
 }
