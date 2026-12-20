@@ -1,22 +1,8 @@
 {
   "championId": "Darius",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-17T23:06:47.668Z",
+  "generatedAt": "2026-12-20T00:36:52.956Z",
   "corePairs": [
-    {
-      "itemIds": [
-        3036,
-        6699
-      ],
-      "names": [
-        "Lord Dominik's Regards",
-        "Voltaic Cyclosword"
-      ],
-      "games": 43,
-      "wins": 23,
-      "winrate": 0.5348837209302325,
-      "score": 616149265.5056957
-    },
     {
       "itemIds": [
         3031,
@@ -29,7 +15,7 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 304234775.6002843
+      "score": 321492331.5944629
     },
     {
       "itemIds": [
@@ -40,10 +26,10 @@
         "Phantom Dancer",
         "Immortal Shieldbow"
       ],
-      "games": 7,
+      "games": 8,
       "wins": 3,
-      "winrate": 0.42857142857142855,
-      "score": 208865178.18237376
+      "winrate": 0.375,
+      "score": 210931303.494355
     },
     {
       "itemIds": [
@@ -54,10 +40,10 @@
         "The Collector",
         "Voltaic Cyclosword"
       ],
-      "games": 12,
-      "wins": 7,
-      "winrate": 0.5833333333333334,
-      "score": 158821054.95685518
+      "games": 13,
+      "wins": 8,
+      "winrate": 0.6153846153846154,
+      "score": 180768882.06518298
     },
     {
       "itemIds": [
@@ -71,7 +57,21 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 150600670.78796422
+      "score": 159068442.9105977
+    },
+    {
+      "itemIds": [
+        2520,
+        3814
+      ],
+      "names": [
+        "Bastionbreaker",
+        "Edge of Night"
+      ],
+      "games": 4,
+      "wins": 1,
+      "winrate": 0.25,
+      "score": 146828577.33175087
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Darius-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 40290,
+      "totalGames": 43290,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +93,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 21661
+          "purchaseSamples": 23362
         },
         {
           "itemId": 6699,
@@ -101,7 +101,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 121
+          "purchaseSamples": 137
         },
         {
           "itemId": 6676,
@@ -109,7 +109,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 250
+          "purchaseSamples": 268
         },
         {
           "itemId": 3508,
@@ -120,35 +120,35 @@
           "purchaseSamples": 12
         },
         {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 196
-        },
-        {
           "itemId": 3031,
           "name": "Infinity Edge",
           "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 83
+        },
+        {
+          "itemId": 3036,
+          "name": "Lord Dominik's Regards",
+          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 77
+          "purchaseSamples": 207
         }
       ],
       "seedPair": {
         "itemIds": [
-          3036,
-          6699
+          3031,
+          3508
         ],
         "names": [
-          "Lord Dominik's Regards",
-          "Voltaic Cyclosword"
+          "Infinity Edge",
+          "Essence Reaver"
         ],
-        "games": 43,
-        "wins": 23,
-        "winrate": 0.5348837209302325,
-        "score": 616149265.5056957
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 321492331.5944629
       },
       "runes": {
         "primaryStyle": {
@@ -161,16 +161,16 @@
         },
         "primaryPerks": [
           {
-            "id": 8224,
-            "name": "Axiom Arcanist"
+            "id": 8275,
+            "name": "Nimbus Cloak"
           },
           {
             "id": 8234,
             "name": "Celerity"
           },
           {
-            "id": 8236,
-            "name": "Gathering Storm"
+            "id": 8232,
+            "name": "Waterwalking"
           }
         ],
         "subStyle": {
@@ -179,12 +179,12 @@
         },
         "secondaryPerks": [
           {
-            "id": 9104,
-            "name": "Legend: Alacrity"
-          },
-          {
             "id": 9111,
             "name": "Triumph"
+          },
+          {
+            "id": 9104,
+            "name": "Legend: Alacrity"
           }
         ],
         "statPerks": [
@@ -197,19 +197,19 @@
             "name": "Adaptive Force"
           },
           {
-            "id": 5001,
-            "name": "Health Scaling"
+            "id": 5011,
+            "name": "Health"
           }
         ],
-        "sampleGames": 43,
-        "games": 19,
-        "confidencePct": 0.4418604651162791
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
       },
       "position": {
         "role": "JUNGLE",
-        "games": 22,
-        "sampleGames": 43,
-        "confidencePct": 0.5116279069767442
+        "games": 1,
+        "sampleGames": 3,
+        "confidencePct": 0.3333333333333333
       },
       "skillOrder": {
         "order": [
@@ -217,8 +217,8 @@
           "E",
           "W"
         ],
-        "games": 43,
-        "sampleGames": 43,
+        "games": 3,
+        "sampleGames": 3,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -231,7 +231,7 @@
       "id": "Darius-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 40290,
+      "totalGames": 43290,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -245,7 +245,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 21661
+          "purchaseSamples": 23362
         },
         {
           "itemId": 6676,
@@ -253,7 +253,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 250
+          "purchaseSamples": 268
         },
         {
           "itemId": 6699,
@@ -261,7 +261,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 121
+          "purchaseSamples": 137
         },
         {
           "itemId": 3046,
@@ -269,7 +269,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 45
+          "purchaseSamples": 49
         },
         {
           "itemId": 6673,
@@ -277,15 +277,15 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 103
+          "purchaseSamples": 111
         },
         {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
+          "itemId": 3031,
+          "name": "Infinity Edge",
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 196
+          "purchaseSamples": 83
         }
       ],
       "seedPair": {
@@ -297,10 +297,10 @@
           "Phantom Dancer",
           "Immortal Shieldbow"
         ],
-        "games": 7,
+        "games": 8,
         "wins": 3,
-        "winrate": 0.42857142857142855,
-        "score": 208865178.18237376
+        "winrate": 0.375,
+        "score": 210931303.494355
       },
       "runes": {
         "primaryStyle": {
@@ -353,15 +353,15 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 7,
+        "sampleGames": 8,
         "games": 5,
-        "confidencePct": 0.7142857142857143
+        "confidencePct": 0.625
       },
       "position": {
         "role": "JUNGLE",
         "games": 4,
-        "sampleGames": 7,
-        "confidencePct": 0.5714285714285714
+        "sampleGames": 8,
+        "confidencePct": 0.5
       },
       "skillOrder": {
         "order": [
@@ -369,8 +369,8 @@
           "E",
           "W"
         ],
-        "games": 7,
-        "sampleGames": 7,
+        "games": 8,
+        "sampleGames": 8,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -383,7 +383,7 @@
       "id": "Darius-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 40290,
+      "totalGames": 43290,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -397,31 +397,31 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 21661
-        },
-        {
-          "itemId": 3814,
-          "name": "Edge of Night",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 94
+          "purchaseSamples": 23362
         },
         {
           "itemId": 6676,
           "name": "The Collector",
           "isBoots": false,
-          "order": 3,
+          "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 250
+          "purchaseSamples": 268
         },
         {
           "itemId": 6699,
           "name": "Voltaic Cyclosword",
           "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 137
+        },
+        {
+          "itemId": 3814,
+          "name": "Edge of Night",
+          "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 121
+          "purchaseSamples": 100
         },
         {
           "itemId": 2520,
@@ -432,27 +432,27 @@
           "purchaseSamples": 11
         },
         {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
+          "itemId": 3031,
+          "name": "Infinity Edge",
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 196
+          "purchaseSamples": 83
         }
       ],
       "seedPair": {
         "itemIds": [
-          2520,
-          3814
+          6676,
+          6699
         ],
         "names": [
-          "Bastionbreaker",
-          "Edge of Night"
+          "The Collector",
+          "Voltaic Cyclosword"
         ],
-        "games": 4,
-        "wins": 1,
-        "winrate": 0.25,
-        "score": 138744586.82316822
+        "games": 13,
+        "wins": 8,
+        "winrate": 0.6153846153846154,
+        "score": 180768882.06518298
       },
       "runes": {
         "primaryStyle": {
@@ -483,12 +483,12 @@
         },
         "secondaryPerks": [
           {
-            "id": 9111,
-            "name": "Triumph"
-          },
-          {
             "id": 9104,
             "name": "Legend: Alacrity"
+          },
+          {
+            "id": 9111,
+            "name": "Triumph"
           }
         ],
         "statPerks": [
@@ -501,19 +501,19 @@
             "name": "Adaptive Force"
           },
           {
-            "id": 5013,
-            "name": "Tenacity/Slow Resist"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 4,
-        "games": 3,
-        "confidencePct": 0.75
+        "sampleGames": 13,
+        "games": 6,
+        "confidencePct": 0.46153846153846156
       },
       "position": {
         "role": "JUNGLE",
-        "games": 2,
-        "sampleGames": 4,
-        "confidencePct": 0.5
+        "games": 8,
+        "sampleGames": 13,
+        "confidencePct": 0.6153846153846154
       },
       "skillOrder": {
         "order": [
@@ -521,8 +521,8 @@
           "E",
           "W"
         ],
-        "games": 4,
-        "sampleGames": 4,
+        "games": 13,
+        "sampleGames": 13,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -535,7 +535,7 @@
       "id": "Darius-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 40290,
+      "totalGames": 43290,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -549,7 +549,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 19
+          "purchaseSamples": 22
         },
         {
           "itemId": 3047,
@@ -557,7 +557,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 21661
+          "purchaseSamples": 23362
         },
         {
           "itemId": 2502,
@@ -573,7 +573,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 465
+          "purchaseSamples": 500
         },
         {
           "itemId": 6665,
@@ -581,7 +581,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 644
+          "purchaseSamples": 693
         },
         {
           "itemId": 3143,
@@ -589,7 +589,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 2315
+          "purchaseSamples": 2485
         }
       ],
       "seedPair": {
@@ -604,7 +604,7 @@
         "games": 3,
         "wins": 3,
         "winrate": 1,
-        "score": 88554081.73039664
+        "score": 87846798.66405801
       },
       "runes": {
         "primaryStyle": {
@@ -687,7 +687,7 @@
       "id": "Darius-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 40290,
+      "totalGames": 43290,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -701,7 +701,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 21661
+          "purchaseSamples": 23362
         },
         {
           "itemId": 3071,
@@ -709,7 +709,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 1851
+          "purchaseSamples": 2027
         },
         {
           "itemId": 6662,
@@ -717,7 +717,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 15
+          "purchaseSamples": 18
         },
         {
           "itemId": 2504,
@@ -725,7 +725,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 1005
+          "purchaseSamples": 1072
         },
         {
           "itemId": 6665,
@@ -733,7 +733,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 644
+          "purchaseSamples": 693
         },
         {
           "itemId": 3065,
@@ -741,7 +741,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 465
+          "purchaseSamples": 500
         }
       ],
       "seedPair": {
@@ -756,7 +756,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 45804781.489405215
+        "score": 44367898.744622655
       },
       "runes": {
         "primaryStyle": {
@@ -837,14 +837,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 40290,
+    "totalGames": 43290,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5101265822784811,
+    "winrate": 0.5106491106491107,
     "items": [
       {
         "itemId": 3142,
@@ -852,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 24073
+        "purchaseSamples": 25567
       },
       {
         "itemId": 3047,
@@ -860,7 +860,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 21661
+        "purchaseSamples": 23362
       },
       {
         "itemId": 3742,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 20267
+        "purchaseSamples": 21603
       },
       {
         "itemId": 6333,
@@ -876,7 +876,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 13066
+        "purchaseSamples": 13963
       },
       {
         "itemId": 4401,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 10850
+        "purchaseSamples": 11523
       },
       {
         "itemId": 3053,
@@ -892,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 11146
+        "purchaseSamples": 12101
       }
     ],
     "runes": {
@@ -946,15 +946,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 40290,
-      "games": 13516,
-      "confidencePct": 0.3354678580292877
+      "sampleGames": 43290,
+      "games": 14375,
+      "confidencePct": 0.33206283206283205
     },
     "position": {
       "role": "TOP",
-      "games": 33479,
-      "sampleGames": 40290,
-      "confidencePct": 0.8309506080913378
+      "games": 36105,
+      "sampleGames": 43290,
+      "confidencePct": 0.834026334026334
     },
     "skillOrder": {
       "order": [
@@ -962,9 +962,9 @@
         "E",
         "W"
       ],
-      "games": 38439,
-      "sampleGames": 40046,
-      "confidencePct": 0.9598711481795935
+      "games": 41422,
+      "sampleGames": 43124,
+      "confidencePct": 0.9605324181430294
     }
   }
 }

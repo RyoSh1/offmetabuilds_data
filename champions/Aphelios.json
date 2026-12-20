@@ -1,8 +1,22 @@
 {
   "championId": "Aphelios",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-17T23:06:47.668Z",
+  "generatedAt": "2026-12-20T00:36:52.956Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3172,
+        6697
+      ],
+      "names": [
+        "Gunmetal Greaves",
+        "Hubris"
+      ],
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 478919814.40193987
+    },
     {
       "itemIds": [
         3032,
@@ -12,10 +26,10 @@
         "Yun Tal Wildarrows",
         "Gunmetal Greaves"
       ],
-      "games": 5,
+      "games": 6,
       "wins": 3,
-      "winrate": 0.6,
-      "score": 270434353.3421995
+      "winrate": 0.5,
+      "score": 272970217.2744101
     },
     {
       "itemIds": [
@@ -26,10 +40,10 @@
         "Bloodthirster",
         "Gunmetal Greaves"
       ],
-      "games": 7,
+      "games": 8,
       "wins": 5,
-      "winrate": 0.7142857142857143,
-      "score": 136810341.95745504
+      "winrate": 0.625,
+      "score": 139281870.8219752
     },
     {
       "itemIds": [
@@ -40,10 +54,10 @@
         "Gunmetal Greaves",
         "Immortal Shieldbow"
       ],
-      "games": 9,
-      "wins": 6,
-      "winrate": 0.6666666666666666,
-      "score": 107603074.7373735
+      "games": 10,
+      "wins": 7,
+      "winrate": 0.7,
+      "score": 125077429.91027503
     },
     {
       "itemIds": [
@@ -57,21 +71,7 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 97501748.15833871
-    },
-    {
-      "itemIds": [
-        6696,
-        6697
-      ],
-      "names": [
-        "Axiom Arc",
-        "Hubris"
-      ],
-      "games": 10,
-      "wins": 4,
-      "winrate": 0.4,
-      "score": 62464377.13689573
+      "score": 97260283.33270557
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Aphelios-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 40640,
+      "totalGames": 44366,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -88,67 +88,67 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 3032,
-          "name": "Yun Tal Wildarrows",
+          "itemId": 6697,
+          "name": "Hubris",
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 668
+          "purchaseSamples": 57
+        },
+        {
+          "itemId": 3032,
+          "name": "Yun Tal Wildarrows",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 718
         },
         {
           "itemId": 3172,
           "name": "Gunmetal Greaves",
           "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 1
-        },
-        {
-          "itemId": 3168,
-          "name": "Immortal Path",
-          "isBoots": true,
           "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 2
         },
         {
-          "itemId": 6673,
-          "name": "Immortal Shieldbow",
-          "isBoots": false,
+          "itemId": 3008,
+          "name": "Gluttonous Greaves",
+          "isBoots": true,
           "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 3109
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 15447
+        },
+        {
+          "itemId": 3033,
+          "name": "Mortal Reminder",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 4245
         },
         {
           "itemId": 3072,
           "name": "Bloodthirster",
           "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 2249
-        },
-        {
-          "itemId": 3139,
-          "name": "Mercurial Scimitar",
-          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 1308
+          "purchaseSamples": 2413
         }
       ],
       "seedPair": {
         "itemIds": [
-          3032,
-          3172
+          3172,
+          6697
         ],
         "names": [
-          "Yun Tal Wildarrows",
-          "Gunmetal Greaves"
+          "Gunmetal Greaves",
+          "Hubris"
         ],
-        "games": 5,
-        "wins": 3,
-        "winrate": 0.6,
-        "score": 270434353.3421995
+        "games": 3,
+        "wins": 1,
+        "winrate": 0.3333333333333333,
+        "score": 478919814.40193987
       },
       "runes": {
         "primaryStyle": {
@@ -169,22 +169,22 @@
             "name": "Legend: Alacrity"
           },
           {
-            "id": 8014,
-            "name": "Coup de Grace"
+            "id": 8017,
+            "name": "Cut Down"
           }
         ],
         "subStyle": {
-          "id": 8100,
-          "name": "Domination"
+          "id": 8300,
+          "name": "Inspiration"
         },
         "secondaryPerks": [
           {
-            "id": 8135,
-            "name": "Treasure Hunter"
+            "id": 8321,
+            "name": "Cash Back"
           },
           {
-            "id": 8139,
-            "name": "Taste of Blood"
+            "id": 8313,
+            "name": "Triple Tonic"
           }
         ],
         "statPerks": [
@@ -201,14 +201,14 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 5,
-        "games": 1,
-        "confidencePct": 0.2
+        "sampleGames": 3,
+        "games": 2,
+        "confidencePct": 0.6666666666666666
       },
       "position": {
         "role": "MIDDLE",
-        "games": 5,
-        "sampleGames": 5,
+        "games": 3,
+        "sampleGames": 3,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -217,9 +217,9 @@
           "E",
           "W"
         ],
-        "games": 3,
-        "sampleGames": 5,
-        "confidencePct": 0.6
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
       },
       "asWholeSet": {
         "games": 0,
@@ -231,7 +231,159 @@
       "id": "Aphelios-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 40640,
+      "totalGames": 44366,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3032,
+          "name": "Yun Tal Wildarrows",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 718
+        },
+        {
+          "itemId": 3172,
+          "name": "Gunmetal Greaves",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 2
+        },
+        {
+          "itemId": 3008,
+          "name": "Gluttonous Greaves",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 15447
+        },
+        {
+          "itemId": 6673,
+          "name": "Immortal Shieldbow",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 3388
+        },
+        {
+          "itemId": 3072,
+          "name": "Bloodthirster",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 2413
+        },
+        {
+          "itemId": 3139,
+          "name": "Mercurial Scimitar",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 1425
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3172,
+          6673
+        ],
+        "names": [
+          "Gunmetal Greaves",
+          "Immortal Shieldbow"
+        ],
+        "games": 10,
+        "wins": 7,
+        "winrate": 0.7,
+        "score": 125077429.91027503
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8005,
+          "name": "Press the Attack"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9103,
+            "name": "Legend: Bloodline"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8321,
+            "name": "Cash Back"
+          },
+          {
+            "id": 8347,
+            "name": "Cosmic Insight"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 10,
+        "games": 2,
+        "confidencePct": 0.2
+      },
+      "position": {
+        "role": "MIDDLE",
+        "games": 10,
+        "sampleGames": 10,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 6,
+        "sampleGames": 10,
+        "confidencePct": 0.6
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Aphelios-3",
+      "buildIndex": 2,
+      "rarityVariant": "normal",
+      "totalGames": 44366,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -245,7 +397,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 53
+          "purchaseSamples": 57
         },
         {
           "itemId": 2523,
@@ -253,7 +405,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 12277
+          "purchaseSamples": 13583
         },
         {
           "itemId": 6676,
@@ -261,7 +413,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 17823
+          "purchaseSamples": 19491
         },
         {
           "itemId": 6696,
@@ -272,12 +424,12 @@
           "purchaseSamples": 12
         },
         {
-          "itemId": 3168,
-          "name": "Immortal Path",
+          "itemId": 3008,
+          "name": "Gluttonous Greaves",
           "isBoots": true,
           "order": 5,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 15447
         },
         {
           "itemId": 3036,
@@ -285,7 +437,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 18150
+          "purchaseSamples": 19719
         }
       ],
       "seedPair": {
@@ -300,7 +452,7 @@
         "games": 10,
         "wins": 4,
         "winrate": 0.4,
-        "score": 62464377.13689573
+        "score": 65343880.05205525
       },
       "runes": {
         "primaryStyle": {
@@ -380,162 +532,10 @@
       }
     },
     {
-      "id": "Aphelios-3",
-      "buildIndex": 2,
-      "rarityVariant": "normal",
-      "totalGames": 40640,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3168,
-          "name": "Immortal Path",
-          "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1
-        },
-        {
-          "itemId": 3142,
-          "name": "Youmuu's Ghostblade",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 236
-        },
-        {
-          "itemId": 3814,
-          "name": "Edge of Night",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 140
-        },
-        {
-          "itemId": 3139,
-          "name": "Mercurial Scimitar",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 1308
-        },
-        {
-          "itemId": 3026,
-          "name": "Guardian Angel",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 3028
-        },
-        {
-          "itemId": 3156,
-          "name": "Maw of Malmortius",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 539
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3142,
-          3814
-        ],
-        "names": [
-          "Youmuu's Ghostblade",
-          "Edge of Night"
-        ],
-        "games": 11,
-        "wins": 8,
-        "winrate": 0.7272727272727273,
-        "score": 15214822.51101884
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8005,
-          "name": "Press the Attack"
-        },
-        "primaryPerks": [
-          {
-            "id": 9111,
-            "name": "Triumph"
-          },
-          {
-            "id": 9103,
-            "name": "Legend: Bloodline"
-          },
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          }
-        ],
-        "subStyle": {
-          "id": 8300,
-          "name": "Inspiration"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8321,
-            "name": "Cash Back"
-          },
-          {
-            "id": 8313,
-            "name": "Triple Tonic"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 11,
-        "games": 4,
-        "confidencePct": 0.36363636363636365
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 11,
-        "sampleGames": 11,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 7,
-        "sampleGames": 11,
-        "confidencePct": 0.6363636363636364
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
       "id": "Aphelios-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 40640,
+      "totalGames": 44366,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -549,7 +549,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 84
+          "purchaseSamples": 85
         },
         {
           "itemId": 3032,
@@ -557,15 +557,15 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 668
+          "purchaseSamples": 718
         },
         {
-          "itemId": 3168,
-          "name": "Immortal Path",
+          "itemId": 3008,
+          "name": "Gluttonous Greaves",
           "isBoots": true,
           "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 15447
         },
         {
           "itemId": 3153,
@@ -573,7 +573,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 40
+          "purchaseSamples": 41
         },
         {
           "itemId": 3072,
@@ -581,7 +581,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 2249
+          "purchaseSamples": 2413
         },
         {
           "itemId": 3026,
@@ -589,7 +589,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 3028
+          "purchaseSamples": 3335
         }
       ],
       "seedPair": {
@@ -604,7 +604,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 13792956.95277692
+        "score": 14843529.643391937
       },
       "runes": {
         "primaryStyle": {
@@ -687,7 +687,7 @@
       "id": "Aphelios-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 40640,
+      "totalGames": 44366,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -696,67 +696,67 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 3168,
-          "name": "Immortal Path",
+          "itemId": 3008,
+          "name": "Gluttonous Greaves",
           "isBoots": true,
           "order": 1,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 15447
         },
         {
-          "itemId": 3156,
-          "name": "Maw of Malmortius",
+          "itemId": 3142,
+          "name": "Youmuu's Ghostblade",
           "isBoots": false,
           "order": 2,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 539
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 277
         },
         {
-          "itemId": 3157,
-          "name": "Zhonya's Hourglass",
+          "itemId": 3814,
+          "name": "Edge of Night",
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 71
-        },
-        {
-          "itemId": 3026,
-          "name": "Guardian Angel",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 3028
+          "purchaseSamples": 152
         },
         {
           "itemId": 3139,
           "name": "Mercurial Scimitar",
           "isBoots": false,
-          "order": 5,
+          "order": 4,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 1308
+          "purchaseSamples": 1425
         },
         {
-          "itemId": 3072,
-          "name": "Bloodthirster",
+          "itemId": 3026,
+          "name": "Guardian Angel",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 3335
+        },
+        {
+          "itemId": 3156,
+          "name": "Maw of Malmortius",
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 2249
+          "purchaseSamples": 581
         }
       ],
       "seedPair": {
         "itemIds": [
-          3156,
-          3157
+          3142,
+          3814
         ],
         "names": [
-          "Maw of Malmortius",
-          "Zhonya's Hourglass"
+          "Youmuu's Ghostblade",
+          "Edge of Night"
         ],
-        "games": 6,
-        "wins": 3,
-        "winrate": 0.5,
-        "score": 4608913.446082526
+        "games": 12,
+        "wins": 8,
+        "winrate": 0.6666666666666666,
+        "score": 14595880.497705353
       },
       "runes": {
         "primaryStyle": {
@@ -787,18 +787,18 @@
         },
         "secondaryPerks": [
           {
-            "id": 8321,
-            "name": "Cash Back"
-          },
-          {
             "id": 8347,
             "name": "Cosmic Insight"
+          },
+          {
+            "id": 8321,
+            "name": "Cash Back"
           }
         ],
         "statPerks": [
           {
-            "id": 5008,
-            "name": "Adaptive Force"
+            "id": 5005,
+            "name": "Attack Speed"
           },
           {
             "id": 5008,
@@ -809,14 +809,14 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 6,
-        "games": 2,
-        "confidencePct": 0.3333333333333333
+        "sampleGames": 12,
+        "games": 5,
+        "confidencePct": 0.4166666666666667
       },
       "position": {
         "role": "BOTTOM",
-        "games": 6,
-        "sampleGames": 6,
+        "games": 12,
+        "sampleGames": 12,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -825,9 +825,9 @@
           "E",
           "W"
         ],
-        "games": 6,
-        "sampleGames": 6,
-        "confidencePct": 1
+        "games": 7,
+        "sampleGames": 12,
+        "confidencePct": 0.5833333333333334
       },
       "asWholeSet": {
         "games": 0,
@@ -837,14 +837,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 40640,
+    "totalGames": 44366,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.49904035433070865,
+    "winrate": 0.4977911012937835,
     "items": [
       {
         "itemId": 6676,
@@ -852,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 17823
+        "purchaseSamples": 19491
       },
       {
         "itemId": 3095,
@@ -860,7 +860,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 13648
+        "purchaseSamples": 14938
       },
       {
         "itemId": 2523,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 12277
+        "purchaseSamples": 13583
       },
       {
         "itemId": 3008,
@@ -876,7 +876,7 @@
         "isBoots": true,
         "order": 4,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 14238
+        "purchaseSamples": 15447
       },
       {
         "itemId": 3031,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 30221
+        "purchaseSamples": 33023
       },
       {
         "itemId": 3036,
@@ -892,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 18150
+        "purchaseSamples": 19719
       }
     ],
     "runes": {
@@ -924,8 +924,8 @@
       },
       "secondaryPerks": [
         {
-          "id": 8313,
-          "name": "Triple Tonic"
+          "id": 8347,
+          "name": "Cosmic Insight"
         },
         {
           "id": 8321,
@@ -942,19 +942,19 @@
           "name": "Adaptive Force"
         },
         {
-          "id": 5011,
-          "name": "Health"
+          "id": 5001,
+          "name": "Health Scaling"
         }
       ],
-      "sampleGames": 40640,
-      "games": 10089,
-      "confidencePct": 0.2482529527559055
+      "sampleGames": 44366,
+      "games": 11026,
+      "confidencePct": 0.2485236442320696
     },
     "position": {
       "role": "BOTTOM",
-      "games": 40149,
-      "sampleGames": 40640,
-      "confidencePct": 0.9879183070866142
+      "games": 43821,
+      "sampleGames": 44366,
+      "confidencePct": 0.9877158184195104
     },
     "skillOrder": {
       "order": [
@@ -962,9 +962,9 @@
         "E",
         "W"
       ],
-      "games": 29733,
-      "sampleGames": 40399,
-      "confidencePct": 0.7359835639496027
+      "games": 32640,
+      "sampleGames": 44304,
+      "confidencePct": 0.7367280606717227
     }
   }
 }
