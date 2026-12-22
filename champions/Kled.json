@@ -1,7 +1,7 @@
 {
   "championId": "Kled",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-20T00:36:52.956Z",
+  "generatedAt": "2026-12-22T01:13:00.165Z",
   "corePairs": [
     {
       "itemIds": [
@@ -12,10 +12,10 @@
         "Knight's Vow",
         "Locket of the Iron Solari"
       ],
-      "games": 3,
+      "games": 4,
       "wins": 2,
-      "winrate": 0.6666666666666666,
-      "score": 1275576053.3148775
+      "winrate": 0.5,
+      "score": 1149364405.784312
     },
     {
       "itemIds": [
@@ -26,10 +26,24 @@
         "Unending Despair",
         "Kaenic Rookern"
       ],
-      "games": 4,
+      "games": 6,
       "wins": 2,
-      "winrate": 0.5,
-      "score": 310126136.0478511
+      "winrate": 0.3333333333333333,
+      "score": 279540977.5811174
+    },
+    {
+      "itemIds": [
+        3190,
+        6696
+      ],
+      "names": [
+        "Locket of the Iron Solari",
+        "Axiom Arc"
+      ],
+      "games": 4,
+      "wins": 1,
+      "winrate": 0.25,
+      "score": 213936328.79823536
     },
     {
       "itemIds": [
@@ -43,7 +57,7 @@
       "games": 3,
       "wins": 1,
       "winrate": 0.3333333333333333,
-      "score": 187587685.03041345
+      "score": 203974170.93555927
     },
     {
       "itemIds": [
@@ -57,21 +71,7 @@
       "games": 9,
       "wins": 4,
       "winrate": 0.4444444444444444,
-      "score": 167271693.85259074
-    },
-    {
-      "itemIds": [
-        3153,
-        3172
-      ],
-      "names": [
-        "Blade of The Ruined King",
-        "Gunmetal Greaves"
-      ],
-      "games": 4,
-      "wins": 3,
-      "winrate": 0.75,
-      "score": 111029816.94544017
+      "score": 155297187.50774977
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Kled-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 15046,
+      "totalGames": 16291,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +93,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 8075
+          "purchaseSamples": 8683
         },
         {
           "itemId": 3109,
@@ -101,15 +101,15 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 16
+          "purchaseSamples": 19
         },
         {
-          "itemId": 3181,
-          "name": "Hullbreaker",
+          "itemId": 6696,
+          "name": "Axiom Arc",
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 3441
+          "purchaseSamples": 107
         },
         {
           "itemId": 3190,
@@ -117,7 +117,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 15
+          "purchaseSamples": 17
         },
         {
           "itemId": 3053,
@@ -125,15 +125,15 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 2239
+          "purchaseSamples": 2409
         },
         {
-          "itemId": 2501,
-          "name": "Overlord's Bloodmail",
+          "itemId": 6609,
+          "name": "Chempunk Chainsword",
           "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 2592
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 108
         }
       ],
       "seedPair": {
@@ -145,52 +145,52 @@
           "Knight's Vow",
           "Locket of the Iron Solari"
         ],
-        "games": 3,
+        "games": 4,
         "wins": 2,
-        "winrate": 0.6666666666666666,
-        "score": 1275576053.3148775
+        "winrate": 0.5,
+        "score": 1149364405.784312
       },
       "runes": {
         "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
+          "id": 8100,
+          "name": "Domination"
         },
         "keystone": {
-          "id": 8010,
-          "name": "Conqueror"
+          "id": 9923,
+          "name": "Hail of Blades"
         },
         "primaryPerks": [
           {
-            "id": 9111,
-            "name": "Triumph"
+            "id": 8143,
+            "name": "Sudden Impact"
           },
+          {
+            "id": 8141,
+            "name": "Deep Ward"
+          },
+          {
+            "id": 8106,
+            "name": "Ultimate Hunter"
+          }
+        ],
+        "subStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "secondaryPerks": [
           {
             "id": 9104,
             "name": "Legend: Alacrity"
           },
           {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8446,
-            "name": "Demolish"
-          },
-          {
-            "id": 8444,
-            "name": "Second Wind"
+            "id": 8017,
+            "name": "Cut Down"
           }
         ],
         "statPerks": [
           {
-            "id": 5005,
-            "name": "Attack Speed"
+            "id": 5008,
+            "name": "Adaptive Force"
           },
           {
             "id": 5008,
@@ -201,15 +201,15 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 3,
-        "games": 1,
-        "confidencePct": 0.3333333333333333
+        "sampleGames": 4,
+        "games": 2,
+        "confidencePct": 0.5
       },
       "position": {
         "role": "UTILITY",
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
+        "games": 3,
+        "sampleGames": 4,
+        "confidencePct": 0.75
       },
       "skillOrder": {
         "order": [
@@ -217,8 +217,8 @@
           "W",
           "E"
         ],
-        "games": 3,
-        "sampleGames": 3,
+        "games": 4,
+        "sampleGames": 4,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -231,7 +231,7 @@
       "id": "Kled-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 15046,
+      "totalGames": 16291,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -245,7 +245,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 8075
+          "purchaseSamples": 8683
         },
         {
           "itemId": 3075,
@@ -253,7 +253,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 79
+          "purchaseSamples": 83
         },
         {
           "itemId": 3143,
@@ -261,7 +261,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 399
+          "purchaseSamples": 440
         },
         {
           "itemId": 2502,
@@ -269,7 +269,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4.5,
-          "purchaseSamples": 22
+          "purchaseSamples": 28
         },
         {
           "itemId": 2504,
@@ -277,7 +277,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 123
+          "purchaseSamples": 134
         },
         {
           "itemId": 6665,
@@ -285,7 +285,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 165
+          "purchaseSamples": 175
         }
       ],
       "seedPair": {
@@ -297,10 +297,10 @@
           "Unending Despair",
           "Kaenic Rookern"
         ],
-        "games": 4,
+        "games": 6,
         "wins": 2,
-        "winrate": 0.5,
-        "score": 310126136.0478511
+        "winrate": 0.3333333333333333,
+        "score": 279540977.5811174
       },
       "runes": {
         "primaryStyle": {
@@ -353,14 +353,14 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 4,
+        "sampleGames": 6,
         "games": 3,
-        "confidencePct": 0.75
+        "confidencePct": 0.5
       },
       "position": {
         "role": "BOTTOM",
-        "games": 2,
-        "sampleGames": 4,
+        "games": 3,
+        "sampleGames": 6,
         "confidencePct": 0.5
       },
       "skillOrder": {
@@ -369,8 +369,8 @@
           "W",
           "E"
         ],
-        "games": 4,
-        "sampleGames": 4,
+        "games": 6,
+        "sampleGames": 6,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -383,7 +383,7 @@
       "id": "Kled-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 15046,
+      "totalGames": 16291,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -413,7 +413,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 258
+          "purchaseSamples": 271
         },
         {
           "itemId": 3047,
@@ -421,7 +421,7 @@
           "isBoots": true,
           "order": 4,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 8075
+          "purchaseSamples": 8683
         },
         {
           "itemId": 3181,
@@ -429,7 +429,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 3441
+          "purchaseSamples": 3743
         },
         {
           "itemId": 3071,
@@ -437,7 +437,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 6460
+          "purchaseSamples": 6941
         }
       ],
       "seedPair": {
@@ -452,7 +452,7 @@
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 187587685.03041345
+        "score": 203974170.93555927
       },
       "runes": {
         "primaryStyle": {
@@ -535,7 +535,7 @@
       "id": "Kled-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 15046,
+      "totalGames": 16291,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -549,7 +549,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 42
+          "purchaseSamples": 48
         },
         {
           "itemId": 6697,
@@ -557,7 +557,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 388
+          "purchaseSamples": 429
         },
         {
           "itemId": 3142,
@@ -565,7 +565,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 75
+          "purchaseSamples": 80
         },
         {
           "itemId": 3047,
@@ -573,7 +573,7 @@
           "isBoots": true,
           "order": 4,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 8075
+          "purchaseSamples": 8683
         },
         {
           "itemId": 6676,
@@ -581,7 +581,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 478
+          "purchaseSamples": 520
         },
         {
           "itemId": 6695,
@@ -589,7 +589,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 896
+          "purchaseSamples": 970
         }
       ],
       "seedPair": {
@@ -604,7 +604,7 @@
         "games": 9,
         "wins": 4,
         "winrate": 0.4444444444444444,
-        "score": 167271693.85259074
+        "score": 155297187.50774977
       },
       "runes": {
         "primaryStyle": {
@@ -687,7 +687,7 @@
       "id": "Kled-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 15046,
+      "totalGames": 16291,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -701,7 +701,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 361
+          "purchaseSamples": 376
         },
         {
           "itemId": 3047,
@@ -709,7 +709,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 8075
+          "purchaseSamples": 8683
         },
         {
           "itemId": 3073,
@@ -717,7 +717,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 13
+          "purchaseSamples": 15
         },
         {
           "itemId": 3050,
@@ -725,7 +725,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 60
+          "purchaseSamples": 65
         },
         {
           "itemId": 3143,
@@ -733,7 +733,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 399
+          "purchaseSamples": 440
         },
         {
           "itemId": 3053,
@@ -741,7 +741,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 2239
+          "purchaseSamples": 2409
         }
       ],
       "seedPair": {
@@ -756,7 +756,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 67891923.88095623
+        "score": 67448395.27630004
       },
       "runes": {
         "primaryStyle": {
@@ -837,14 +837,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 15046,
+    "totalGames": 16291,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.508640170144889,
+    "winrate": 0.5072739549444478,
     "items": [
       {
         "itemId": 3748,
@@ -852,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 11341
+        "purchaseSamples": 12213
       },
       {
         "itemId": 3047,
@@ -860,7 +860,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 8075
+        "purchaseSamples": 8683
       },
       {
         "itemId": 3071,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 6460
+        "purchaseSamples": 6941
       },
       {
         "itemId": 3181,
@@ -876,7 +876,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 3441
+        "purchaseSamples": 3743
       },
       {
         "itemId": 2501,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 2592
+        "purchaseSamples": 2857
       },
       {
         "itemId": 3053,
@@ -892,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 2239
+        "purchaseSamples": 2409
       }
     ],
     "runes": {
@@ -946,15 +946,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 15046,
-      "games": 3434,
-      "confidencePct": 0.22823341751960655
+      "sampleGames": 16291,
+      "games": 3663,
+      "confidencePct": 0.22484807562457798
     },
     "position": {
       "role": "TOP",
-      "games": 13814,
-      "sampleGames": 15046,
-      "confidencePct": 0.9181177721653596
+      "games": 14954,
+      "sampleGames": 16291,
+      "confidencePct": 0.9179301454790989
     },
     "skillOrder": {
       "order": [
@@ -962,9 +962,9 @@
         "W",
         "E"
       ],
-      "games": 14782,
-      "sampleGames": 15012,
-      "confidencePct": 0.9846789235278444
+      "games": 15894,
+      "sampleGames": 16140,
+      "confidencePct": 0.9847583643122677
     }
   }
 }

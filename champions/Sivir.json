@@ -1,8 +1,22 @@
 {
   "championId": "Sivir",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-20T00:36:52.956Z",
+  "generatedAt": "2026-12-22T01:13:00.165Z",
   "corePairs": [
+    {
+      "itemIds": [
+        2520,
+        6699
+      ],
+      "names": [
+        "Bastionbreaker",
+        "Voltaic Cyclosword"
+      ],
+      "games": 3,
+      "wins": 3,
+      "winrate": 1,
+      "score": 133168120.46382846
+    },
     {
       "itemIds": [
         3095,
@@ -15,7 +29,21 @@
       "games": 5,
       "wins": 2,
       "winrate": 0.4,
-      "score": 116715417.61649582
+      "score": 116203715.67066188
+    },
+    {
+      "itemIds": [
+        3172,
+        6676
+      ],
+      "names": [
+        "Gunmetal Greaves",
+        "The Collector"
+      ],
+      "games": 6,
+      "wins": 4,
+      "winrate": 0.6666666666666666,
+      "score": 116149665.56244797
     },
     {
       "itemIds": [
@@ -29,7 +57,7 @@
       "games": 5,
       "wins": 5,
       "winrate": 1,
-      "score": 112901897.11511149
+      "score": 109310158.69442223
     },
     {
       "itemIds": [
@@ -43,35 +71,7 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 86095078.60244231
-    },
-    {
-      "itemIds": [
-        3172,
-        6676
-      ],
-      "names": [
-        "Gunmetal Greaves",
-        "The Collector"
-      ],
-      "games": 4,
-      "wins": 3,
-      "winrate": 0.75,
-      "score": 83737760.91740529
-    },
-    {
-      "itemIds": [
-        3172,
-        3508
-      ],
-      "names": [
-        "Gunmetal Greaves",
-        "Essence Reaver"
-      ],
-      "games": 81,
-      "wins": 38,
-      "winrate": 0.4691358024691358,
-      "score": 40498378.53523378
+      "score": 86734444.9956471
     }
   ],
   "builds": [
@@ -79,7 +79,159 @@
       "id": "Sivir-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 28790,
+      "totalGames": 31411,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6676,
+          "name": "The Collector",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 644
+        },
+        {
+          "itemId": 3006,
+          "name": "Berserker's Greaves",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 18790
+        },
+        {
+          "itemId": 6699,
+          "name": "Voltaic Cyclosword",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 7
+        },
+        {
+          "itemId": 3036,
+          "name": "Lord Dominik's Regards",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 10157
+        },
+        {
+          "itemId": 2520,
+          "name": "Bastionbreaker",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 5
+        },
+        {
+          "itemId": 3042,
+          "name": "Muramana",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          2520,
+          6699
+        ],
+        "names": [
+          "Bastionbreaker",
+          "Voltaic Cyclosword"
+        ],
+        "games": 3,
+        "wins": 3,
+        "winrate": 1,
+        "score": 133168120.46382846
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8008,
+          "name": "Lethal Tempo"
+        },
+        "primaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 9103,
+            "name": "Legend: Bloodline"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8347,
+            "name": "Cosmic Insight"
+          },
+          {
+            "id": 8321,
+            "name": "Cash Back"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 2,
+        "confidencePct": 0.6666666666666666
+      },
+      "position": {
+        "role": "BOTTOM",
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Sivir-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 31411,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +245,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 250
+          "purchaseSamples": 275
         },
         {
           "itemId": 6676,
@@ -101,7 +253,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 619
+          "purchaseSamples": 644
         },
         {
           "itemId": 3006,
@@ -109,15 +261,15 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 17327
+          "purchaseSamples": 18790
         },
         {
           "itemId": 3172,
           "name": "Gunmetal Greaves",
           "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 5
+          "medianPurchaseOrder": 2.5,
+          "purchaseSamples": 6
         },
         {
           "itemId": 3046,
@@ -125,7 +277,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 820
+          "purchaseSamples": 918
         },
         {
           "itemId": 6673,
@@ -133,7 +285,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 379
+          "purchaseSamples": 408
         }
       ],
       "seedPair": {
@@ -148,7 +300,7 @@
         "games": 5,
         "wins": 2,
         "winrate": 0.4,
-        "score": 116715417.61649582
+        "score": 116203715.67066188
       },
       "runes": {
         "primaryStyle": {
@@ -228,10 +380,10 @@
       }
     },
     {
-      "id": "Sivir-2",
-      "buildIndex": 1,
+      "id": "Sivir-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 28790,
+      "totalGames": 31411,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -245,7 +397,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 74
+          "purchaseSamples": 75
         },
         {
           "itemId": 3006,
@@ -253,7 +405,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 17327
+          "purchaseSamples": 18790
         },
         {
           "itemId": 6698,
@@ -284,7 +436,7 @@
         "games": 3,
         "wins": 1,
         "winrate": 0.3333333333333333,
-        "score": 39956018.641842745
+        "score": 40068840.169837095
       },
       "runes": {
         "primaryStyle": {
@@ -364,10 +516,10 @@
       }
     },
     {
-      "id": "Sivir-3",
-      "buildIndex": 2,
+      "id": "Sivir-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 28790,
+      "totalGames": 31411,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -376,28 +528,28 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 3142,
-          "name": "Youmuu's Ghostblade",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 7
-        },
-        {
           "itemId": 6676,
           "name": "The Collector",
           "isBoots": false,
-          "order": 2,
+          "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 619
+          "purchaseSamples": 644
         },
         {
           "itemId": 3508,
           "name": "Essence Reaver",
           "isBoots": false,
-          "order": 3,
+          "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 6320
+          "purchaseSamples": 6713
+        },
+        {
+          "itemId": 3142,
+          "name": "Youmuu's Ghostblade",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 9
         },
         {
           "itemId": 3006,
@@ -405,7 +557,7 @@
           "isBoots": true,
           "order": 4,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 17327
+          "purchaseSamples": 18790
         },
         {
           "itemId": 6695,
@@ -413,7 +565,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 218
+          "purchaseSamples": 229
         },
         {
           "itemId": 3042,
@@ -433,10 +585,10 @@
           "Muramana",
           "Youmuu's Ghostblade"
         ],
-        "games": 3,
+        "games": 4,
         "wins": 1,
-        "winrate": 0.3333333333333333,
-        "score": 28457764.084299415
+        "winrate": 0.25,
+        "score": 24603719.701193236
       },
       "runes": {
         "primaryStyle": {
@@ -489,15 +641,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 3,
+        "sampleGames": 4,
         "games": 1,
-        "confidencePct": 0.3333333333333333
+        "confidencePct": 0.25
       },
       "position": {
         "role": "BOTTOM",
         "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
+        "sampleGames": 4,
+        "confidencePct": 0.5
       },
       "skillOrder": {
         "order": [
@@ -505,8 +657,8 @@
           "W",
           "E"
         ],
-        "games": 3,
-        "sampleGames": 3,
+        "games": 4,
+        "sampleGames": 4,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -516,10 +668,10 @@
       }
     },
     {
-      "id": "Sivir-4",
-      "buildIndex": 3,
+      "id": "Sivir-5",
+      "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 28790,
+      "totalGames": 31411,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -533,7 +685,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 619
+          "purchaseSamples": 644
         },
         {
           "itemId": 3006,
@@ -541,7 +693,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 17327
+          "purchaseSamples": 18790
         },
         {
           "itemId": 2512,
@@ -549,7 +701,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 77
+          "purchaseSamples": 84
         },
         {
           "itemId": 2517,
@@ -557,7 +709,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 37
+          "purchaseSamples": 40
         },
         {
           "itemId": 3026,
@@ -565,7 +717,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 2542
+          "purchaseSamples": 2749
         },
         {
           "itemId": 3072,
@@ -573,7 +725,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 2090
+          "purchaseSamples": 2297
         }
       ],
       "seedPair": {
@@ -588,7 +740,7 @@
         "games": 3,
         "wins": 3,
         "winrate": 1,
-        "score": 17238865.88969399
+        "score": 17118201.173622612
       },
       "runes": {
         "primaryStyle": {
@@ -666,169 +818,17 @@
         "wins": 0,
         "winrate": null
       }
-    },
-    {
-      "id": "Sivir-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 28790,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3095,
-          "name": "Stormrazor",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 250
-        },
-        {
-          "itemId": 3006,
-          "name": "Berserker's Greaves",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 17327
-        },
-        {
-          "itemId": 2512,
-          "name": "Fiendhunter Bolts",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 77
-        },
-        {
-          "itemId": 3046,
-          "name": "Phantom Dancer",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 820
-        },
-        {
-          "itemId": 3094,
-          "name": "Rapid Firecannon",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 23
-        },
-        {
-          "itemId": 3072,
-          "name": "Bloodthirster",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 2090
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3094,
-          3095
-        ],
-        "names": [
-          "Rapid Firecannon",
-          "Stormrazor"
-        ],
-        "games": 4,
-        "wins": 3,
-        "winrate": 0.75,
-        "score": 9841269.161625523
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8021,
-          "name": "Fleet Footwork"
-        },
-        "primaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 9104,
-            "name": "Legend: Alacrity"
-          },
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8233,
-            "name": "Absolute Focus"
-          },
-          {
-            "id": 8236,
-            "name": "Gathering Storm"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 4,
-        "games": 2,
-        "confidencePct": 0.5
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 1,
-        "wins": 1,
-        "winrate": 1
-      }
     }
   ],
   "metaBuild": {
-    "totalGames": 28790,
+    "totalGames": 31411,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5010420284821119,
+    "winrate": 0.5017668969469294,
     "items": [
       {
         "itemId": 3032,
@@ -836,7 +836,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 20742
+        "purchaseSamples": 22600
       },
       {
         "itemId": 3508,
@@ -844,7 +844,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 6320
+        "purchaseSamples": 6713
       },
       {
         "itemId": 3168,
@@ -860,7 +860,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 20064
+        "purchaseSamples": 21845
       },
       {
         "itemId": 6675,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 20196
+        "purchaseSamples": 21774
       },
       {
         "itemId": 3036,
@@ -876,7 +876,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 9282
+        "purchaseSamples": 10157
       }
     ],
     "runes": {
@@ -930,15 +930,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 28790,
-      "games": 10410,
-      "confidencePct": 0.36158388329281
+      "sampleGames": 31411,
+      "games": 11302,
+      "confidencePct": 0.3598102575530865
     },
     "position": {
       "role": "BOTTOM",
-      "games": 28430,
-      "sampleGames": 28790,
-      "confidencePct": 0.9874956582146579
+      "games": 31023,
+      "sampleGames": 31411,
+      "confidencePct": 0.987647639362007
     },
     "skillOrder": {
       "order": [
@@ -946,9 +946,9 @@
         "W",
         "E"
       ],
-      "games": 27545,
-      "sampleGames": 28733,
-      "confidencePct": 0.9586538126892423
+      "games": 29798,
+      "sampleGames": 31084,
+      "confidencePct": 0.9586282331746236
     }
   }
 }
