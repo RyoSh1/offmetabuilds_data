@@ -1,22 +1,8 @@
 {
   "championId": "Jayce",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-22T01:13:00.165Z",
+  "generatedAt": "2026-12-24T00:39:16.274Z",
   "corePairs": [
-    {
-      "itemIds": [
-        6673,
-        6676
-      ],
-      "names": [
-        "Immortal Shieldbow",
-        "The Collector"
-      ],
-      "games": 43,
-      "wins": 23,
-      "winrate": 0.5348837209302325,
-      "score": 5928657420.92056
-    },
     {
       "itemIds": [
         2523,
@@ -26,10 +12,24 @@
         "Hexoptics C44",
         "Infinity Edge"
       ],
-      "games": 23,
+      "games": 25,
       "wins": 15,
-      "winrate": 0.6521739130434783,
-      "score": 572193809.4981514
+      "winrate": 0.6,
+      "score": 544912547.8800256
+    },
+    {
+      "itemIds": [
+        3031,
+        6676
+      ],
+      "names": [
+        "Infinity Edge",
+        "The Collector"
+      ],
+      "games": 137,
+      "wins": 71,
+      "winrate": 0.5182481751824818,
+      "score": 521639964.7871953
     },
     {
       "itemIds": [
@@ -40,24 +40,24 @@
         "Infinity Edge",
         "Bloodthirster"
       ],
-      "games": 5,
+      "games": 6,
       "wins": 2,
-      "winrate": 0.4,
-      "score": 516927233.0503222
+      "winrate": 0.3333333333333333,
+      "score": 487520574.3099999
     },
     {
       "itemIds": [
-        3031,
+        3143,
         6676
       ],
       "names": [
-        "Infinity Edge",
+        "Randuin's Omen",
         "The Collector"
       ],
-      "games": 127,
-      "wins": 66,
-      "winrate": 0.5196850393700787,
-      "score": 505392632.1750468
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 370323658.6670674
     },
     {
       "itemIds": [
@@ -71,7 +71,7 @@
       "games": 4,
       "wins": 2,
       "winrate": 0.5,
-      "score": 313503493.7819552
+      "score": 295076731.5482909
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Jayce-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 99456,
+      "totalGames": 103981,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -88,28 +88,28 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 3179,
-          "name": "Umbral Glaive",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 1503
-        },
-        {
           "itemId": 3158,
           "name": "Ionian Boots of Lucidity",
           "isBoots": true,
-          "order": 2,
+          "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 43979
+          "purchaseSamples": 45892
         },
         {
           "itemId": 6676,
           "name": "The Collector",
           "isBoots": false,
-          "order": 3,
+          "order": 2,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 668
+          "purchaseSamples": 716
+        },
+        {
+          "itemId": 3031,
+          "name": "Infinity Edge",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 317
         },
         {
           "itemId": 6673,
@@ -117,38 +117,190 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 158
-        },
-        {
-          "itemId": 3031,
-          "name": "Infinity Edge",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 291
+          "purchaseSamples": 167
         },
         {
           "itemId": 2523,
           "name": "Hexoptics C44",
           "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5.5,
+          "purchaseSamples": 36
+        },
+        {
+          "itemId": 3072,
+          "name": "Bloodthirster",
+          "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 32
+          "medianPurchaseOrder": 5.5,
+          "purchaseSamples": 18
         }
       ],
       "seedPair": {
         "itemIds": [
-          6673,
+          2523,
+          3031
+        ],
+        "names": [
+          "Hexoptics C44",
+          "Infinity Edge"
+        ],
+        "games": 25,
+        "wins": 15,
+        "winrate": 0.6,
+        "score": 544912547.8800256
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "keystone": {
+          "id": 8369,
+          "name": "First Strike"
+        },
+        "primaryPerks": [
+          {
+            "id": 8321,
+            "name": "Cash Back"
+          },
+          {
+            "id": 8313,
+            "name": "Triple Tonic"
+          },
+          {
+            "id": 8347,
+            "name": "Cosmic Insight"
+          }
+        ],
+        "subStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 25,
+        "games": 7,
+        "confidencePct": 0.28
+      },
+      "position": {
+        "role": "JUNGLE",
+        "games": 13,
+        "sampleGames": 25,
+        "confidencePct": 0.52
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 23,
+        "sampleGames": 24,
+        "confidencePct": 0.9583333333333334
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Jayce-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 103981,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3158,
+          "name": "Ionian Boots of Lucidity",
+          "isBoots": true,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 45892
+        },
+        {
+          "itemId": 6676,
+          "name": "The Collector",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 716
+        },
+        {
+          "itemId": 3143,
+          "name": "Randuin's Omen",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 79
+        },
+        {
+          "itemId": 3031,
+          "name": "Infinity Edge",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 317
+        },
+        {
+          "itemId": 6673,
+          "name": "Immortal Shieldbow",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 167
+        },
+        {
+          "itemId": 6665,
+          "name": "Jak'Sho, The Protean",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 29
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3143,
           6676
         ],
         "names": [
-          "Immortal Shieldbow",
+          "Randuin's Omen",
           "The Collector"
         ],
-        "games": 43,
-        "wins": 23,
-        "winrate": 0.5348837209302325,
-        "score": 5928657420.92056
+        "games": 3,
+        "wins": 1,
+        "winrate": 0.3333333333333333,
+        "score": 370323658.6670674
       },
       "runes": {
         "primaryStyle": {
@@ -179,15 +331,19 @@
         },
         "secondaryPerks": [
           {
-            "id": 8347,
-            "name": "Cosmic Insight"
-          },
-          {
             "id": 8321,
             "name": "Cash Back"
+          },
+          {
+            "id": 8347,
+            "name": "Cosmic Insight"
           }
         ],
         "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
           {
             "id": 5008,
             "name": "Adaptive Force"
@@ -195,21 +351,17 @@
           {
             "id": 5001,
             "name": "Health Scaling"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
           }
         ],
-        "sampleGames": 43,
-        "games": 6,
-        "confidencePct": 0.13953488372093023
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
       },
       "position": {
         "role": "BOTTOM",
-        "games": 16,
-        "sampleGames": 43,
-        "confidencePct": 0.37209302325581395
+        "games": 1,
+        "sampleGames": 3,
+        "confidencePct": 0.3333333333333333
       },
       "skillOrder": {
         "order": [
@@ -217,173 +369,21 @@
           "W",
           "E"
         ],
-        "games": 41,
-        "sampleGames": 43,
-        "confidencePct": 0.9534883720930233
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Jayce-2",
-      "buildIndex": 1,
-      "rarityVariant": "normal",
-      "totalGames": 99456,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6697,
-          "name": "Hubris",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 2444
-        },
-        {
-          "itemId": 3158,
-          "name": "Ionian Boots of Lucidity",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 43979
-        },
-        {
-          "itemId": 6676,
-          "name": "The Collector",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 668
-        },
-        {
-          "itemId": 3031,
-          "name": "Infinity Edge",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 291
-        },
-        {
-          "itemId": 3072,
-          "name": "Bloodthirster",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5.5,
-          "purchaseSamples": 16
-        },
-        {
-          "itemId": 3026,
-          "name": "Guardian Angel",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 4934
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3031,
-          3072
-        ],
-        "names": [
-          "Infinity Edge",
-          "Bloodthirster"
-        ],
-        "games": 5,
-        "wins": 2,
-        "winrate": 0.4,
-        "score": 516927233.0503222
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "keystone": {
-          "id": 8128,
-          "name": "Dark Harvest"
-        },
-        "primaryPerks": [
-          {
-            "id": 8143,
-            "name": "Sudden Impact"
-          },
-          {
-            "id": 8140,
-            "name": "Grisly Mementos"
-          },
-          {
-            "id": 8105,
-            "name": "Relentless Hunter"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8233,
-            "name": "Absolute Focus"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 5,
         "games": 3,
-        "confidencePct": 0.6
-      },
-      "position": {
-        "role": "MIDDLE",
-        "games": 4,
-        "sampleGames": 5,
-        "confidencePct": 0.8
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 5,
-        "sampleGames": 5,
+        "sampleGames": 3,
         "confidencePct": 1
       },
       "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
+        "games": 1,
+        "wins": 1,
+        "winrate": 1
       }
     },
     {
       "id": "Jayce-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 99456,
+      "totalGames": 103981,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -397,7 +397,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 5257
+          "purchaseSamples": 5489
         },
         {
           "itemId": 3158,
@@ -405,7 +405,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 43979
+          "purchaseSamples": 45892
         },
         {
           "itemId": 2502,
@@ -429,7 +429,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 26
+          "purchaseSamples": 29
         },
         {
           "itemId": 3121,
@@ -452,7 +452,7 @@
         "games": 15,
         "wins": 5,
         "winrate": 0.3333333333333333,
-        "score": 214493916.21994483
+        "score": 219863098.08975357
       },
       "runes": {
         "primaryStyle": {
@@ -535,7 +535,7 @@
       "id": "Jayce-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 99456,
+      "totalGames": 103981,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -549,159 +549,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 43979
-        },
-        {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 16824
-        },
-        {
-          "itemId": 3031,
-          "name": "Infinity Edge",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 291
-        },
-        {
-          "itemId": 6673,
-          "name": "Immortal Shieldbow",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 158
-        },
-        {
-          "itemId": 3026,
-          "name": "Guardian Angel",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 4934
-        },
-        {
-          "itemId": 3046,
-          "name": "Phantom Dancer",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 8,
-          "purchaseSamples": 13
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3031,
-          3046
-        ],
-        "names": [
-          "Infinity Edge",
-          "Phantom Dancer"
-        ],
-        "games": 4,
-        "wins": 3,
-        "winrate": 0.75,
-        "score": 173512790.2347299
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8300,
-          "name": "Inspiration"
-        },
-        "keystone": {
-          "id": 8369,
-          "name": "First Strike"
-        },
-        "primaryPerks": [
-          {
-            "id": 8321,
-            "name": "Cash Back"
-          },
-          {
-            "id": 8313,
-            "name": "Triple Tonic"
-          },
-          {
-            "id": 8347,
-            "name": "Cosmic Insight"
-          }
-        ],
-        "subStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8143,
-            "name": "Sudden Impact"
-          },
-          {
-            "id": 8135,
-            "name": "Treasure Hunter"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 4,
-        "games": 3,
-        "confidencePct": 0.75
-      },
-      "position": {
-        "role": "JUNGLE",
-        "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Jayce-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 99456,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3158,
-          "name": "Ionian Boots of Lucidity",
-          "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 43979
+          "purchaseSamples": 45892
         },
         {
           "itemId": 2502,
@@ -712,28 +560,28 @@
           "purchaseSamples": 21
         },
         {
-          "itemId": 6665,
-          "name": "Jak'Sho, The Protean",
+          "itemId": 3075,
+          "name": "Thornmail",
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 26
+          "purchaseSamples": 13
+        },
+        {
+          "itemId": 6665,
+          "name": "Jak'Sho, The Protean",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 29
         },
         {
           "itemId": 3143,
           "name": "Randuin's Omen",
           "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 73
-        },
-        {
-          "itemId": 3075,
-          "name": "Thornmail",
-          "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 5.5,
-          "purchaseSamples": 12
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 79
         },
         {
           "itemId": 3121,
@@ -756,7 +604,7 @@
         "games": 3,
         "wins": 3,
         "winrate": 1,
-        "score": 172704921.9426428
+        "score": 170473461.53885624
       },
       "runes": {
         "primaryStyle": {
@@ -834,17 +682,169 @@
         "wins": 0,
         "winrate": null
       }
+    },
+    {
+      "id": "Jayce-5",
+      "buildIndex": 4,
+      "rarityVariant": "normal",
+      "totalGames": 103981,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3158,
+          "name": "Ionian Boots of Lucidity",
+          "isBoots": true,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 45892
+        },
+        {
+          "itemId": 3036,
+          "name": "Lord Dominik's Regards",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 17652
+        },
+        {
+          "itemId": 3031,
+          "name": "Infinity Edge",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 317
+        },
+        {
+          "itemId": 6673,
+          "name": "Immortal Shieldbow",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 167
+        },
+        {
+          "itemId": 3026,
+          "name": "Guardian Angel",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 5158
+        },
+        {
+          "itemId": 3046,
+          "name": "Phantom Dancer",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 8,
+          "purchaseSamples": 15
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3031,
+          3046
+        ],
+        "names": [
+          "Infinity Edge",
+          "Phantom Dancer"
+        ],
+        "games": 4,
+        "wins": 3,
+        "winrate": 0.75,
+        "score": 163249764.61722845
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "keystone": {
+          "id": 8369,
+          "name": "First Strike"
+        },
+        "primaryPerks": [
+          {
+            "id": 8321,
+            "name": "Cash Back"
+          },
+          {
+            "id": 8313,
+            "name": "Triple Tonic"
+          },
+          {
+            "id": 8347,
+            "name": "Cosmic Insight"
+          }
+        ],
+        "subStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8143,
+            "name": "Sudden Impact"
+          },
+          {
+            "id": 8135,
+            "name": "Treasure Hunter"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 3,
+        "confidencePct": 0.75
+      },
+      "position": {
+        "role": "JUNGLE",
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
     }
   ],
   "metaBuild": {
-    "totalGames": 99456,
+    "totalGames": 103981,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.47113296332046334,
+    "winrate": 0.47106682951693096,
     "items": [
       {
         "itemId": 3142,
@@ -852,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 50860
+        "purchaseSamples": 53216
       },
       {
         "itemId": 2520,
@@ -860,7 +860,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 35301
+        "purchaseSamples": 36673
       },
       {
         "itemId": 6699,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 57863
+        "purchaseSamples": 60398
       },
       {
         "itemId": 3158,
@@ -876,7 +876,7 @@
         "isBoots": true,
         "order": 4,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 43979
+        "purchaseSamples": 45892
       },
       {
         "itemId": 3814,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 21684
+        "purchaseSamples": 22635
       },
       {
         "itemId": 3042,
@@ -946,15 +946,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 99456,
-      "games": 25667,
-      "confidencePct": 0.25807392213642216
+      "sampleGames": 103981,
+      "games": 26800,
+      "confidencePct": 0.2577393946971081
     },
     "position": {
       "role": "TOP",
-      "games": 54152,
-      "sampleGames": 99456,
-      "confidencePct": 0.5444819819819819
+      "games": 56649,
+      "sampleGames": 103981,
+      "confidencePct": 0.5448014541118089
     },
     "skillOrder": {
       "order": [
@@ -962,9 +962,9 @@
         "W",
         "E"
       ],
-      "games": 93859,
-      "sampleGames": 98473,
-      "confidencePct": 0.9531445167710946
+      "games": 97937,
+      "sampleGames": 102799,
+      "confidencePct": 0.9527038200760708
     }
   }
 }

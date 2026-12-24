@@ -1,8 +1,22 @@
 {
   "championId": "Janna",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-22T01:13:00.165Z",
+  "generatedAt": "2026-12-24T00:39:16.274Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3124,
+        3153
+      ],
+      "names": [
+        "Guinsoo's Rageblade",
+        "Blade of The Ruined King"
+      ],
+      "games": 3,
+      "wins": 2,
+      "winrate": 0.6666666666666666,
+      "score": 9017559422.63587
+    },
     {
       "itemIds": [
         2503,
@@ -12,10 +26,10 @@
         "Blackfire Torch",
         "Seraph's Embrace"
       ],
-      "games": 7,
-      "wins": 5,
-      "winrate": 0.7142857142857143,
-      "score": 7356884597.969586
+      "games": 9,
+      "wins": 6,
+      "winrate": 0.6666666666666666,
+      "score": 8082295467.335794
     },
     {
       "itemIds": [
@@ -26,10 +40,10 @@
         "Actualizer",
         "Seraph's Embrace"
       ],
-      "games": 3,
-      "wins": 2,
-      "winrate": 0.6666666666666666,
-      "score": 6003143875.371705
+      "games": 4,
+      "wins": 3,
+      "winrate": 0.75,
+      "score": 7840182292.690945
     },
     {
       "itemIds": [
@@ -40,10 +54,10 @@
         "Blackfire Torch",
         "Actualizer"
       ],
-      "games": 3,
-      "wins": 2,
-      "winrate": 0.6666666666666666,
-      "score": 5048016242.524638
+      "games": 4,
+      "wins": 3,
+      "winrate": 0.75,
+      "score": 6875352413.331407
     },
     {
       "itemIds": [
@@ -57,21 +71,7 @@
       "games": 8,
       "wins": 2,
       "winrate": 0.25,
-      "score": 2963313910.1032763
-    },
-    {
-      "itemIds": [
-        4645,
-        6655
-      ],
-      "names": [
-        "Shadowflame",
-        "Luden's Echo"
-      ],
-      "games": 4,
-      "wins": 2,
-      "winrate": 0.5,
-      "score": 1200656526.102144
+      "score": 2730735340.6291704
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Janna-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 41633,
+      "totalGames": 44471,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -88,28 +88,156 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 2503,
-          "name": "Blackfire Torch",
-          "isBoots": false,
+          "itemId": 3009,
+          "name": "Boots of Swiftness",
+          "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 21
+          "purchaseSamples": 37589
         },
+        {
+          "itemId": 3124,
+          "name": "Guinsoo's Rageblade",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 3153,
+          "name": "Blade of The Ruined King",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 2.5,
+          "purchaseSamples": 4
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3124,
+          3153
+        ],
+        "names": [
+          "Guinsoo's Rageblade",
+          "Blade of The Ruined King"
+        ],
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 9017559422.63587
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8008,
+          "name": "Lethal Tempo"
+        },
+        "primaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 9104,
+            "name": "Legend: Alacrity"
+          },
+          {
+            "id": 8014,
+            "name": "Coup de Grace"
+          }
+        ],
+        "subStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8234,
+            "name": "Celerity"
+          },
+          {
+            "id": 8237,
+            "name": "Scorch"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5010,
+            "name": "Move Speed"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
+      },
+      "position": {
+        "role": "TOP",
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
+      "skillOrder": {
+        "order": [
+          "W",
+          "E",
+          "Q"
+        ],
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666
+      }
+    },
+    {
+      "id": "Janna-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 44471,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
         {
           "itemId": 3009,
           "name": "Boots of Swiftness",
           "isBoots": true,
-          "order": 2,
+          "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 35309
+          "purchaseSamples": 37589
+        },
+        {
+          "itemId": 2503,
+          "name": "Blackfire Torch",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 24
         },
         {
           "itemId": 2522,
           "name": "Actualizer",
           "isBoots": false,
           "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 5
+          "medianPurchaseOrder": 3.5,
+          "purchaseSamples": 6
         },
         {
           "itemId": 3040,
@@ -129,10 +257,10 @@
           "Blackfire Torch",
           "Seraph's Embrace"
         ],
-        "games": 7,
-        "wins": 5,
-        "winrate": 0.7142857142857143,
-        "score": 7356884597.969586
+        "games": 9,
+        "wins": 6,
+        "winrate": 0.6666666666666666,
+        "score": 8082295467.335794
       },
       "runes": {
         "primaryStyle": {
@@ -185,14 +313,14 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 7,
-        "games": 6,
-        "confidencePct": 0.8571428571428571
+        "sampleGames": 9,
+        "games": 8,
+        "confidencePct": 0.8888888888888888
       },
       "position": {
         "role": "TOP",
-        "games": 7,
-        "sampleGames": 7,
+        "games": 9,
+        "sampleGames": 9,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -201,21 +329,21 @@
           "E",
           "W"
         ],
-        "games": 5,
-        "sampleGames": 7,
-        "confidencePct": 0.7142857142857143
+        "games": 6,
+        "sampleGames": 9,
+        "confidencePct": 0.6666666666666666
       },
       "asWholeSet": {
-        "games": 3,
-        "wins": 2,
-        "winrate": 0.6666666666666666
+        "games": 4,
+        "wins": 3,
+        "winrate": 0.75
       }
     },
     {
-      "id": "Janna-2",
-      "buildIndex": 1,
+      "id": "Janna-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 41633,
+      "totalGames": 44471,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -229,7 +357,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 35309
+          "purchaseSamples": 37589
         },
         {
           "itemId": 3087,
@@ -237,7 +365,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 25
+          "purchaseSamples": 28
         },
         {
           "itemId": 3115,
@@ -253,7 +381,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 11804
+          "purchaseSamples": 12614
         },
         {
           "itemId": 3100,
@@ -261,7 +389,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 52
+          "purchaseSamples": 61
         },
         {
           "itemId": 3041,
@@ -269,7 +397,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 4877
+          "purchaseSamples": 5174
         }
       ],
       "seedPair": {
@@ -284,7 +412,7 @@
         "games": 8,
         "wins": 2,
         "winrate": 0.25,
-        "score": 2963313910.1032763
+        "score": 2730735340.6291704
       },
       "runes": {
         "primaryStyle": {
@@ -364,10 +492,10 @@
       }
     },
     {
-      "id": "Janna-3",
-      "buildIndex": 2,
+      "id": "Janna-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 41633,
+      "totalGames": 44471,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -381,7 +509,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 35309
+          "purchaseSamples": 37589
         },
         {
           "itemId": 6655,
@@ -389,7 +517,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 203
+          "purchaseSamples": 209
         },
         {
           "itemId": 4646,
@@ -413,7 +541,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 41
+          "purchaseSamples": 45
         },
         {
           "itemId": 3041,
@@ -421,7 +549,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 4877
+          "purchaseSamples": 5174
         }
       ],
       "seedPair": {
@@ -436,7 +564,7 @@
         "games": 4,
         "wins": 2,
         "winrate": 0.5,
-        "score": 1200656526.102144
+        "score": 1233348934.8030212
       },
       "runes": {
         "primaryStyle": {
@@ -516,10 +644,10 @@
       }
     },
     {
-      "id": "Janna-4",
-      "buildIndex": 3,
+      "id": "Janna-5",
+      "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 41633,
+      "totalGames": 44471,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -533,7 +661,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 35309
+          "purchaseSamples": 37589
         },
         {
           "itemId": 6655,
@@ -541,7 +669,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 203
+          "purchaseSamples": 209
         },
         {
           "itemId": 3087,
@@ -549,7 +677,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 25
+          "purchaseSamples": 28
         },
         {
           "itemId": 3100,
@@ -557,7 +685,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 52
+          "purchaseSamples": 61
         },
         {
           "itemId": 3157,
@@ -565,7 +693,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 122
+          "purchaseSamples": 125
         },
         {
           "itemId": 3041,
@@ -573,7 +701,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 4877
+          "purchaseSamples": 5174
         }
       ],
       "seedPair": {
@@ -585,10 +713,10 @@
           "Lich Bane",
           "Luden's Echo"
         ],
-        "games": 8,
+        "games": 9,
         "wins": 4,
-        "winrate": 0.5,
-        "score": 949205630.6291184
+        "winrate": 0.4444444444444444,
+        "score": 905041370.8292264
       },
       "runes": {
         "primaryStyle": {
@@ -641,15 +769,15 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 8,
+        "sampleGames": 9,
         "games": 2,
-        "confidencePct": 0.25
+        "confidencePct": 0.2222222222222222
       },
       "position": {
         "role": "TOP",
-        "games": 3,
-        "sampleGames": 8,
-        "confidencePct": 0.375
+        "games": 4,
+        "sampleGames": 9,
+        "confidencePct": 0.4444444444444444
       },
       "skillOrder": {
         "order": [
@@ -658,160 +786,8 @@
           "Q"
         ],
         "games": 5,
-        "sampleGames": 8,
-        "confidencePct": 0.625
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Janna-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 41633,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3009,
-          "name": "Boots of Swiftness",
-          "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 35309
-        },
-        {
-          "itemId": 6620,
-          "name": "Echoes of Helia",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 1393
-        },
-        {
-          "itemId": 3109,
-          "name": "Knight's Vow",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1579
-        },
-        {
-          "itemId": 2524,
-          "name": "Bandlepipes",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 261
-        },
-        {
-          "itemId": 3190,
-          "name": "Locket of the Iron Solari",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 929
-        },
-        {
-          "itemId": 2530,
-          "name": "Diadem of Songs",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          2530,
-          3109
-        ],
-        "names": [
-          "Diadem of Songs",
-          "Knight's Vow"
-        ],
-        "games": 16,
-        "wins": 10,
-        "winrate": 0.625,
-        "score": 146824746.87994516
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8214,
-          "name": "Summon Aery"
-        },
-        "primaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8234,
-            "name": "Celerity"
-          },
-          {
-            "id": 8237,
-            "name": "Scorch"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8453,
-            "name": "Revitalize"
-          },
-          {
-            "id": 8473,
-            "name": "Bone Plating"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 16,
-        "games": 12,
-        "confidencePct": 0.75
-      },
-      "position": {
-        "role": "TOP",
-        "games": 12,
-        "sampleGames": 16,
-        "confidencePct": 0.75
-      },
-      "skillOrder": {
-        "order": [
-          "E",
-          "W",
-          "Q"
-        ],
-        "games": 15,
-        "sampleGames": 16,
-        "confidencePct": 0.9375
+        "sampleGames": 9,
+        "confidencePct": 0.5555555555555556
       },
       "asWholeSet": {
         "games": 0,
@@ -821,14 +797,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 41633,
+    "totalGames": 44471,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5168015756731439,
+    "winrate": 0.517573249983135,
     "items": [
       {
         "itemId": 3009,
@@ -836,7 +812,7 @@
         "isBoots": true,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 35309
+        "purchaseSamples": 37589
       },
       {
         "itemId": 6617,
@@ -844,7 +820,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 30245
+        "purchaseSamples": 32141
       },
       {
         "itemId": 2065,
@@ -852,7 +828,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 11804
+        "purchaseSamples": 12614
       },
       {
         "itemId": 3107,
@@ -860,7 +836,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 16110
+        "purchaseSamples": 17099
       },
       {
         "itemId": 3222,
@@ -868,7 +844,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 7000
+        "purchaseSamples": 7455
       },
       {
         "itemId": 3504,
@@ -876,7 +852,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 5962
+        "purchaseSamples": 6387
       }
     ],
     "runes": {
@@ -930,15 +906,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 41633,
-      "games": 10691,
-      "confidencePct": 0.2567914875219177
+      "sampleGames": 44471,
+      "games": 11387,
+      "confidencePct": 0.2560545074318095
     },
     "position": {
       "role": "UTILITY",
-      "games": 41133,
-      "sampleGames": 41633,
-      "confidencePct": 0.9879902961592967
+      "games": 43913,
+      "sampleGames": 44471,
+      "confidencePct": 0.987452497132963
     },
     "skillOrder": {
       "order": [
@@ -946,9 +922,9 @@
         "W",
         "Q"
       ],
-      "games": 24222,
-      "sampleGames": 41266,
-      "confidencePct": 0.586972325885717
+      "games": 25741,
+      "sampleGames": 43878,
+      "confidencePct": 0.5866493459136697
     }
   }
 }
