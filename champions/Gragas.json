@@ -1,21 +1,21 @@
 {
   "championId": "Gragas",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-24T00:39:16.274Z",
+  "generatedAt": "2026-12-26T00:54:46.463Z",
   "corePairs": [
     {
       "itemIds": [
-        2530,
-        6620
+        2065,
+        3050
       ],
       "names": [
-        "Diadem of Songs",
-        "Echoes of Helia"
+        "Shurelya's Battlesong",
+        "Zeke's Convergence"
       ],
-      "games": 4,
-      "wins": 2,
-      "winrate": 0.5,
-      "score": 2258557541.1200314
+      "games": 16,
+      "wins": 14,
+      "winrate": 0.875,
+      "score": 413734758.10321504
     },
     {
       "itemIds": [
@@ -26,10 +26,24 @@
         "Knight's Vow",
         "Locket of the Iron Solari"
       ],
-      "games": 146,
-      "wins": 82,
-      "winrate": 0.5616438356164384,
-      "score": 832252506.074786
+      "games": 73,
+      "wins": 38,
+      "winrate": 0.5205479452054794,
+      "score": 368294392.966611
+    },
+    {
+      "itemIds": [
+        2524,
+        2525
+      ],
+      "names": [
+        "Bandlepipes",
+        "Protoplasm Harness"
+      ],
+      "games": 9,
+      "wins": 5,
+      "winrate": 0.5555555555555556,
+      "score": 284771663.0487224
     },
     {
       "itemIds": [
@@ -40,38 +54,24 @@
         "Protoplasm Harness",
         "Locket of the Iron Solari"
       ],
-      "games": 43,
-      "wins": 32,
-      "winrate": 0.7441860465116279,
-      "score": 675863709.9218622
+      "games": 19,
+      "wins": 12,
+      "winrate": 0.631578947368421,
+      "score": 271253914.6613592
     },
     {
       "itemIds": [
-        2065,
-        3050
+        2524,
+        3109
       ],
       "names": [
-        "Shurelya's Battlesong",
-        "Zeke's Convergence"
+        "Bandlepipes",
+        "Knight's Vow"
       ],
-      "games": 25,
-      "wins": 19,
-      "winrate": 0.76,
-      "score": 647950601.9502925
-    },
-    {
-      "itemIds": [
-        3050,
-        3190
-      ],
-      "names": [
-        "Zeke's Convergence",
-        "Locket of the Iron Solari"
-      ],
-      "games": 68,
-      "wins": 40,
-      "winrate": 0.5882352941176471,
-      "score": 563726186.229863
+      "games": 16,
+      "wins": 9,
+      "winrate": 0.5625,
+      "score": 219778911.7336424
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Gragas-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 31671,
+      "totalGames": 14079,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -88,126 +88,150 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 6620,
-          "name": "Echoes of Helia",
+          "itemId": 2065,
+          "name": "Shurelya's Battlesong",
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 6
+          "purchaseSamples": 84
+        },
+        {
+          "itemId": 3190,
+          "name": "Locket of the Iron Solari",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 269
         },
         {
           "itemId": 3158,
           "name": "Ionian Boots of Lucidity",
           "isBoots": true,
-          "order": 2,
+          "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 13770
+          "purchaseSamples": 6227
         },
         {
-          "itemId": 2530,
-          "name": "Diadem of Songs",
+          "itemId": 3050,
+          "name": "Zeke's Convergence",
           "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 96
+        },
+        {
+          "itemId": 3109,
+          "name": "Knight's Vow",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 126
+        },
+        {
+          "itemId": 2524,
+          "name": "Bandlepipes",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 78
         }
       ],
       "seedPair": {
         "itemIds": [
-          2530,
-          6620
+          2065,
+          3050
         ],
         "names": [
-          "Diadem of Songs",
-          "Echoes of Helia"
+          "Shurelya's Battlesong",
+          "Zeke's Convergence"
         ],
-        "games": 4,
-        "wins": 2,
-        "winrate": 0.5,
-        "score": 2258557541.1200314
+        "games": 16,
+        "wins": 14,
+        "winrate": 0.875,
+        "score": 413734758.10321504
       },
       "runes": {
         "primaryStyle": {
-          "id": 8300,
-          "name": "Inspiration"
+          "id": 8100,
+          "name": "Domination"
         },
         "keystone": {
-          "id": 8360,
-          "name": "Unsealed Spellbook"
+          "id": 8112,
+          "name": "Electrocute"
         },
         "primaryPerks": [
           {
-            "id": 8306,
-            "name": "Hextech Flashtraption"
+            "id": 8143,
+            "name": "Sudden Impact"
           },
           {
-            "id": 8345,
-            "name": "Biscuit Delivery"
+            "id": 8141,
+            "name": "Deep Ward"
           },
           {
-            "id": 8347,
-            "name": "Cosmic Insight"
+            "id": 8105,
+            "name": "Relentless Hunter"
           }
         ],
         "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
+          "id": 8200,
+          "name": "Sorcery"
         },
         "secondaryPerks": [
           {
-            "id": 8463,
-            "name": "Font of Life"
+            "id": 8210,
+            "name": "Transcendence"
           },
           {
-            "id": 8453,
-            "name": "Revitalize"
+            "id": 8236,
+            "name": "Gathering Storm"
           }
         ],
         "statPerks": [
           {
-            "id": 5007,
-            "name": "Ability Haste"
+            "id": 5005,
+            "name": "Attack Speed"
           },
           {
-            "id": 5010,
-            "name": "Move Speed"
+            "id": 5008,
+            "name": "Adaptive Force"
           },
           {
-            "id": 5011,
-            "name": "Health"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 4,
-        "games": 2,
-        "confidencePct": 0.5
+        "sampleGames": 16,
+        "games": 7,
+        "confidencePct": 0.4375
       },
       "position": {
         "role": "UTILITY",
-        "games": 3,
-        "sampleGames": 4,
-        "confidencePct": 0.75
+        "games": 9,
+        "sampleGames": 16,
+        "confidencePct": 0.5625
       },
       "skillOrder": {
         "order": [
-          "W",
+          "Q",
           "E",
-          "Q"
+          "W"
         ],
-        "games": 2,
-        "sampleGames": 4,
-        "confidencePct": 0.5
+        "games": 14,
+        "sampleGames": 16,
+        "confidencePct": 0.875
       },
       "asWholeSet": {
-        "games": 4,
-        "wins": 2,
-        "winrate": 0.5
+        "games": 0,
+        "wins": 0,
+        "winrate": null
       }
     },
     {
       "id": "Gragas-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 31671,
+      "totalGames": 14079,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -221,23 +245,23 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 578
-        },
-        {
-          "itemId": 2525,
-          "name": "Protoplasm Harness",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 91
+          "purchaseSamples": 269
         },
         {
           "itemId": 3158,
           "name": "Ionian Boots of Lucidity",
           "isBoots": true,
-          "order": 3,
+          "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 13770
+          "purchaseSamples": 6227
+        },
+        {
+          "itemId": 3222,
+          "name": "Mikael's Blessing",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 25
         },
         {
           "itemId": 3109,
@@ -245,38 +269,38 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 269
+          "purchaseSamples": 126
+        },
+        {
+          "itemId": 2525,
+          "name": "Protoplasm Harness",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 36
         },
         {
           "itemId": 2524,
           "name": "Bandlepipes",
           "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 141
-        },
-        {
-          "itemId": 3050,
-          "name": "Zeke's Convergence",
-          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 169
+          "purchaseSamples": 78
         }
       ],
       "seedPair": {
         "itemIds": [
-          3109,
-          3190
+          3190,
+          3222
         ],
         "names": [
-          "Knight's Vow",
-          "Locket of the Iron Solari"
+          "Locket of the Iron Solari",
+          "Mikael's Blessing"
         ],
-        "games": 146,
-        "wins": 82,
-        "winrate": 0.5616438356164384,
-        "score": 832252506.074786
+        "games": 11,
+        "wins": 6,
+        "winrate": 0.5454545454545454,
+        "score": 167914363.00985885
       },
       "runes": {
         "primaryStyle": {
@@ -317,6 +341,158 @@
         ],
         "statPerks": [
           {
+            "id": 5007,
+            "name": "Ability Haste"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 11,
+        "games": 3,
+        "confidencePct": 0.2727272727272727
+      },
+      "position": {
+        "role": "UTILITY",
+        "games": 11,
+        "sampleGames": 11,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "E",
+          "W",
+          "Q"
+        ],
+        "games": 6,
+        "sampleGames": 11,
+        "confidencePct": 0.5454545454545454
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Gragas-3",
+      "buildIndex": 2,
+      "rarityVariant": "normal",
+      "totalGames": 14079,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3190,
+          "name": "Locket of the Iron Solari",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 269
+        },
+        {
+          "itemId": 2065,
+          "name": "Shurelya's Battlesong",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 84
+        },
+        {
+          "itemId": 3158,
+          "name": "Ionian Boots of Lucidity",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 6227
+        },
+        {
+          "itemId": 3109,
+          "name": "Knight's Vow",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 126
+        },
+        {
+          "itemId": 4005,
+          "name": "Imperial Mandate",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 1131
+        },
+        {
+          "itemId": 3107,
+          "name": "Redemption",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 8
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3107,
+          3190
+        ],
+        "names": [
+          "Redemption",
+          "Locket of the Iron Solari"
+        ],
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 103892768.69932555
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8229,
+          "name": "Arcane Comet"
+        },
+        "primaryPerks": [
+          {
+            "id": 8226,
+            "name": "Manaflow Band"
+          },
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          },
+          {
+            "id": 8237,
+            "name": "Scorch"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8321,
+            "name": "Cash Back"
+          },
+          {
+            "id": 8410,
+            "name": "Approach Velocity"
+          }
+        ],
+        "statPerks": [
+          {
             "id": 5008,
             "name": "Adaptive Force"
           },
@@ -329,25 +505,25 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 146,
-        "games": 28,
-        "confidencePct": 0.1917808219178082
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
       },
       "position": {
         "role": "UTILITY",
-        "games": 142,
-        "sampleGames": 146,
-        "confidencePct": 0.9726027397260274
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
       },
       "skillOrder": {
         "order": [
           "E",
-          "W",
-          "Q"
+          "Q",
+          "W"
         ],
-        "games": 59,
-        "sampleGames": 144,
-        "confidencePct": 0.4097222222222222
+        "games": 1,
+        "sampleGames": 3,
+        "confidencePct": 0.3333333333333333
       },
       "asWholeSet": {
         "games": 0,
@@ -357,14 +533,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 31671,
+    "totalGames": 14079,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5082567648637555,
+    "winrate": 0.5035869024788693,
     "items": [
       {
         "itemId": 3100,
@@ -372,7 +548,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 16167
+        "purchaseSamples": 7333
       },
       {
         "itemId": 3020,
@@ -380,7 +556,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 13004
+        "purchaseSamples": 5765
       },
       {
         "itemId": 4645,
@@ -388,7 +564,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 9693
+        "purchaseSamples": 4309
       },
       {
         "itemId": 4646,
@@ -396,7 +572,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 4428
+        "purchaseSamples": 2071
       },
       {
         "itemId": 3089,
@@ -404,7 +580,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 3792
+        "purchaseSamples": 1677
       },
       {
         "itemId": 3157,
@@ -412,7 +588,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 5054
+        "purchaseSamples": 2156
       }
     ],
     "runes": {
@@ -466,15 +642,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 31671,
-      "games": 7177,
-      "confidencePct": 0.2266110953237978
+      "sampleGames": 14079,
+      "games": 3273,
+      "confidencePct": 0.23247389729384188
     },
     "position": {
       "role": "TOP",
-      "games": 20693,
-      "sampleGames": 31671,
-      "confidencePct": 0.6533737488554198
+      "games": 9044,
+      "sampleGames": 14079,
+      "confidencePct": 0.6423751686909581
     },
     "skillOrder": {
       "order": [
@@ -482,9 +658,9 @@
         "E",
         "W"
       ],
-      "games": 23468,
-      "sampleGames": 31279,
-      "confidencePct": 0.750279740400908
+      "games": 10596,
+      "sampleGames": 13896,
+      "confidencePct": 0.7625215889464594
     }
   }
 }

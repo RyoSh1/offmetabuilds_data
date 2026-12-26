@@ -1,36 +1,8 @@
 {
   "championId": "Neeko",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-24T00:39:16.274Z",
+  "generatedAt": "2026-12-26T00:54:46.463Z",
   "corePairs": [
-    {
-      "itemIds": [
-        3032,
-        3072
-      ],
-      "names": [
-        "Yun Tal Wildarrows",
-        "Bloodthirster"
-      ],
-      "games": 3,
-      "wins": 3,
-      "winrate": 1,
-      "score": 2461935125.8980465
-    },
-    {
-      "itemIds": [
-        3031,
-        3036
-      ],
-      "names": [
-        "Infinity Edge",
-        "Lord Dominik's Regards"
-      ],
-      "games": 4,
-      "wins": 2,
-      "winrate": 0.5,
-      "score": 1814235806.8510964
-    },
     {
       "itemIds": [
         3031,
@@ -40,10 +12,38 @@
         "Infinity Edge",
         "Yun Tal Wildarrows"
       ],
+      "games": 5,
+      "wins": 3,
+      "winrate": 0.6,
+      "score": 718572194.09126
+    },
+    {
+      "itemIds": [
+        2501,
+        3032
+      ],
+      "names": [
+        "Overlord's Bloodmail",
+        "Yun Tal Wildarrows"
+      ],
+      "games": 4,
+      "wins": 2,
+      "winrate": 0.5,
+      "score": 441065334.83197486
+    },
+    {
+      "itemIds": [
+        3072,
+        3085
+      ],
+      "names": [
+        "Bloodthirster",
+        "Runaan's Hurricane"
+      ],
       "games": 7,
-      "wins": 4,
-      "winrate": 0.5714285714285714,
-      "score": 1535566172.8141654
+      "wins": 6,
+      "winrate": 0.8571428571428571,
+      "score": 394843318.88171494
     },
     {
       "itemIds": [
@@ -54,24 +54,24 @@
         "Jak'Sho, The Protean",
         "Kraken Slayer"
       ],
-      "games": 36,
+      "games": 34,
       "wins": 26,
-      "winrate": 0.7222222222222222,
-      "score": 991395364.4355639
+      "winrate": 0.7647058823529411,
+      "score": 297307141.85955715
     },
     {
       "itemIds": [
-        3026,
-        3046
+        3085,
+        3181
       ],
       "names": [
-        "Guardian Angel",
-        "Phantom Dancer"
+        "Runaan's Hurricane",
+        "Hullbreaker"
       ],
-      "games": 3,
-      "wins": 2,
-      "winrate": 0.6666666666666666,
-      "score": 939138398.6209017
+      "games": 7,
+      "wins": 5,
+      "winrate": 0.7142857142857143,
+      "score": 283018607.260078
     }
   ],
   "builds": [
@@ -79,7 +79,159 @@
       "id": "Neeko-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 26388,
+      "totalGames": 12403,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3032,
+          "name": "Yun Tal Wildarrows",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 18
+        },
+        {
+          "itemId": 3153,
+          "name": "Blade of The Ruined King",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 328
+        },
+        {
+          "itemId": 3158,
+          "name": "Ionian Boots of Lucidity",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 6604
+        },
+        {
+          "itemId": 3085,
+          "name": "Runaan's Hurricane",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 78
+        },
+        {
+          "itemId": 3031,
+          "name": "Infinity Edge",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 3302,
+          "name": "Terminus",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 444
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3031,
+          3032
+        ],
+        "names": [
+          "Infinity Edge",
+          "Yun Tal Wildarrows"
+        ],
+        "games": 5,
+        "wins": 3,
+        "winrate": 0.6,
+        "score": 718572194.09126
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8008,
+          "name": "Lethal Tempo"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9104,
+            "name": "Legend: Alacrity"
+          },
+          {
+            "id": 8299,
+            "name": "Last Stand"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8321,
+            "name": "Cash Back"
+          },
+          {
+            "id": 8313,
+            "name": "Triple Tonic"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 5,
+        "games": 1,
+        "confidencePct": 0.2
+      },
+      "position": {
+        "role": "TOP",
+        "games": 2,
+        "sampleGames": 5,
+        "confidencePct": 0.4
+      },
+      "skillOrder": {
+        "order": [
+          "W",
+          "E",
+          "Q"
+        ],
+        "games": 5,
+        "sampleGames": 5,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 1,
+        "wins": 1,
+        "winrate": 1
+      }
+    },
+    {
+      "id": "Neeko-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 12403,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -101,206 +253,54 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 14734
-        },
-        {
-          "itemId": 3031,
-          "name": "Infinity Edge",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 14
+          "purchaseSamples": 6604
         },
         {
           "itemId": 3085,
           "name": "Runaan's Hurricane",
           "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 109
-        },
-        {
-          "itemId": 3072,
-          "name": "Bloodthirster",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 15
-        },
-        {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 6
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3032,
-          3072
-        ],
-        "names": [
-          "Yun Tal Wildarrows",
-          "Bloodthirster"
-        ],
-        "games": 3,
-        "wins": 3,
-        "winrate": 1,
-        "score": 2461935125.8980465
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8008,
-          "name": "Lethal Tempo"
-        },
-        "primaryPerks": [
-          {
-            "id": 9111,
-            "name": "Triumph"
-          },
-          {
-            "id": 9104,
-            "name": "Legend: Alacrity"
-          },
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8234,
-            "name": "Celerity"
-          },
-          {
-            "id": 8236,
-            "name": "Gathering Storm"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 3,
-        "games": 1,
-        "confidencePct": 0.3333333333333333
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
-      },
-      "skillOrder": {
-        "order": [
-          "W",
-          "E",
-          "Q"
-        ],
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Neeko-2",
-      "buildIndex": 1,
-      "rarityVariant": "normal",
-      "totalGames": 26388,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6672,
-          "name": "Kraken Slayer",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 372
-        },
-        {
-          "itemId": 3158,
-          "name": "Ionian Boots of Lucidity",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 14734
-        },
-        {
-          "itemId": 3124,
-          "name": "Guinsoo's Rageblade",
-          "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 903
+          "purchaseSamples": 78
+        },
+        {
+          "itemId": 2501,
+          "name": "Overlord's Bloodmail",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 6
         },
         {
           "itemId": 3302,
           "name": "Terminus",
           "isBoots": false,
-          "order": 4,
+          "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 543
+          "purchaseSamples": 444
         },
         {
           "itemId": 3091,
           "name": "Wit's End",
           "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 159
-        },
-        {
-          "itemId": 6665,
-          "name": "Jak'Sho, The Protean",
-          "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 127
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 112
         }
       ],
       "seedPair": {
         "itemIds": [
-          6665,
-          6672
+          2501,
+          3032
         ],
         "names": [
-          "Jak'Sho, The Protean",
-          "Kraken Slayer"
+          "Overlord's Bloodmail",
+          "Yun Tal Wildarrows"
         ],
-        "games": 36,
-        "wins": 26,
-        "winrate": 0.7222222222222222,
-        "score": 991395364.4355639
+        "games": 4,
+        "wins": 2,
+        "winrate": 0.5,
+        "score": 441065334.83197486
       },
       "runes": {
         "primaryStyle": {
@@ -310,158 +310,6 @@
         "keystone": {
           "id": 8008,
           "name": "Lethal Tempo"
-        },
-        "primaryPerks": [
-          {
-            "id": 9111,
-            "name": "Triumph"
-          },
-          {
-            "id": 9104,
-            "name": "Legend: Alacrity"
-          },
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8429,
-            "name": "Conditioning"
-          },
-          {
-            "id": 8451,
-            "name": "Overgrowth"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 36,
-        "games": 14,
-        "confidencePct": 0.3888888888888889
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 22,
-        "sampleGames": 36,
-        "confidencePct": 0.6111111111111112
-      },
-      "skillOrder": {
-        "order": [
-          "W",
-          "E",
-          "Q"
-        ],
-        "games": 33,
-        "sampleGames": 36,
-        "confidencePct": 0.9166666666666666
-      },
-      "asWholeSet": {
-        "games": 3,
-        "wins": 3,
-        "winrate": 1
-      }
-    },
-    {
-      "id": "Neeko-3",
-      "buildIndex": 2,
-      "rarityVariant": "normal",
-      "totalGames": 26388,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6672,
-          "name": "Kraken Slayer",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 372
-        },
-        {
-          "itemId": 3158,
-          "name": "Ionian Boots of Lucidity",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 14734
-        },
-        {
-          "itemId": 3124,
-          "name": "Guinsoo's Rageblade",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 903
-        },
-        {
-          "itemId": 3302,
-          "name": "Terminus",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 543
-        },
-        {
-          "itemId": 3046,
-          "name": "Phantom Dancer",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 14
-        },
-        {
-          "itemId": 3026,
-          "name": "Guardian Angel",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 6.5,
-          "purchaseSamples": 12
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3026,
-          3046
-        ],
-        "names": [
-          "Guardian Angel",
-          "Phantom Dancer"
-        ],
-        "games": 3,
-        "wins": 2,
-        "winrate": 0.6666666666666666,
-        "score": 939138398.6209017
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8005,
-          "name": "Press the Attack"
         },
         "primaryPerks": [
           {
@@ -478,17 +326,17 @@
           }
         ],
         "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
+          "id": 8200,
+          "name": "Sorcery"
         },
         "secondaryPerks": [
           {
-            "id": 8473,
-            "name": "Bone Plating"
+            "id": 8275,
+            "name": "Nimbus Cloak"
           },
           {
-            "id": 8451,
-            "name": "Overgrowth"
+            "id": 8234,
+            "name": "Celerity"
           }
         ],
         "statPerks": [
@@ -505,15 +353,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 3,
+        "sampleGames": 4,
         "games": 1,
-        "confidencePct": 0.3333333333333333
+        "confidencePct": 0.25
       },
       "position": {
         "role": "TOP",
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
       },
       "skillOrder": {
         "order": [
@@ -521,21 +369,21 @@
           "E",
           "Q"
         ],
-        "games": 3,
-        "sampleGames": 3,
+        "games": 4,
+        "sampleGames": 4,
         "confidencePct": 1
       },
       "asWholeSet": {
-        "games": 1,
+        "games": 0,
         "wins": 0,
-        "winrate": 0
+        "winrate": null
       }
     },
     {
-      "id": "Neeko-4",
-      "buildIndex": 3,
+      "id": "Neeko-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 26388,
+      "totalGames": 12403,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -544,12 +392,12 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 3032,
-          "name": "Yun Tal Wildarrows",
+          "itemId": 3153,
+          "name": "Blade of The Ruined King",
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 18
+          "purchaseSamples": 328
         },
         {
           "itemId": 3158,
@@ -557,7 +405,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 14734
+          "purchaseSamples": 6604
         },
         {
           "itemId": 3085,
@@ -565,82 +413,82 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 109
+          "purchaseSamples": 78
+        },
+        {
+          "itemId": 3072,
+          "name": "Bloodthirster",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 11
+        },
+        {
+          "itemId": 3091,
+          "name": "Wit's End",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 112
         },
         {
           "itemId": 3302,
           "name": "Terminus",
           "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 543
-        },
-        {
-          "itemId": 6665,
-          "name": "Jak'Sho, The Protean",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 127
-        },
-        {
-          "itemId": 3748,
-          "name": "Titanic Hydra",
-          "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 9
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 444
         }
       ],
       "seedPair": {
         "itemIds": [
-          3085,
-          3748
+          3072,
+          3085
         ],
         "names": [
-          "Runaan's Hurricane",
-          "Titanic Hydra"
+          "Bloodthirster",
+          "Runaan's Hurricane"
         ],
         "games": 7,
-        "wins": 4,
-        "winrate": 0.5714285714285714,
-        "score": 656646848.5986611
+        "wins": 6,
+        "winrate": 0.8571428571428571,
+        "score": 394843318.88171494
       },
       "runes": {
         "primaryStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "keystone": {
-          "id": 8437,
-          "name": "Grasp of the Undying"
-        },
-        "primaryPerks": [
-          {
-            "id": 8446,
-            "name": "Demolish"
-          },
-          {
-            "id": 8429,
-            "name": "Conditioning"
-          },
-          {
-            "id": 8451,
-            "name": "Overgrowth"
-          }
-        ],
-        "subStyle": {
           "id": 8000,
           "name": "Precision"
         },
-        "secondaryPerks": [
+        "keystone": {
+          "id": 8008,
+          "name": "Lethal Tempo"
+        },
+        "primaryPerks": [
           {
-            "id": 9103,
-            "name": "Legend: Bloodline"
+            "id": 9101,
+            "name": "Absorb Life"
+          },
+          {
+            "id": 9104,
+            "name": "Legend: Alacrity"
           },
           {
             "id": 8017,
             "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8275,
+            "name": "Nimbus Cloak"
+          },
+          {
+            "id": 8234,
+            "name": "Celerity"
           }
         ],
         "statPerks": [
@@ -649,17 +497,17 @@
             "name": "Attack Speed"
           },
           {
-            "id": 5010,
-            "name": "Move Speed"
+            "id": 5008,
+            "name": "Adaptive Force"
           },
           {
-            "id": 5001,
-            "name": "Health Scaling"
+            "id": 5011,
+            "name": "Health"
           }
         ],
         "sampleGames": 7,
-        "games": 3,
-        "confidencePct": 0.42857142857142855
+        "games": 2,
+        "confidencePct": 0.2857142857142857
       },
       "position": {
         "role": "TOP",
@@ -684,10 +532,162 @@
       }
     },
     {
+      "id": "Neeko-4",
+      "buildIndex": 3,
+      "rarityVariant": "normal",
+      "totalGames": 12403,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3087,
+          "name": "Statikk Shiv",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 275
+        },
+        {
+          "itemId": 6672,
+          "name": "Kraken Slayer",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 361
+        },
+        {
+          "itemId": 3158,
+          "name": "Ionian Boots of Lucidity",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 6604
+        },
+        {
+          "itemId": 3302,
+          "name": "Terminus",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 444
+        },
+        {
+          "itemId": 3091,
+          "name": "Wit's End",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 112
+        },
+        {
+          "itemId": 6665,
+          "name": "Jak'Sho, The Protean",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 102
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          6665,
+          6672
+        ],
+        "names": [
+          "Jak'Sho, The Protean",
+          "Kraken Slayer"
+        ],
+        "games": 34,
+        "wins": 26,
+        "winrate": 0.7647058823529411,
+        "score": 297307141.85955715
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8008,
+          "name": "Lethal Tempo"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9104,
+            "name": "Legend: Alacrity"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8429,
+            "name": "Conditioning"
+          },
+          {
+            "id": 8451,
+            "name": "Overgrowth"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 34,
+        "games": 14,
+        "confidencePct": 0.4117647058823529
+      },
+      "position": {
+        "role": "BOTTOM",
+        "games": 21,
+        "sampleGames": 34,
+        "confidencePct": 0.6176470588235294
+      },
+      "skillOrder": {
+        "order": [
+          "W",
+          "E",
+          "Q"
+        ],
+        "games": 31,
+        "sampleGames": 34,
+        "confidencePct": 0.9117647058823529
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
       "id": "Neeko-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 26388,
+      "totalGames": 12403,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -701,7 +701,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 372
+          "purchaseSamples": 361
         },
         {
           "itemId": 3158,
@@ -709,7 +709,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 14734
+          "purchaseSamples": 6604
         },
         {
           "itemId": 3085,
@@ -717,7 +717,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 109
+          "purchaseSamples": 78
         },
         {
           "itemId": 3181,
@@ -725,7 +725,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 37
+          "purchaseSamples": 34
         },
         {
           "itemId": 3302,
@@ -733,7 +733,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 543
+          "purchaseSamples": 444
         },
         {
           "itemId": 6665,
@@ -741,7 +741,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 127
+          "purchaseSamples": 102
         }
       ],
       "seedPair": {
@@ -756,7 +756,7 @@
         "games": 7,
         "wins": 5,
         "winrate": 0.7142857142857143,
-        "score": 588956360.0562521
+        "score": 283018607.260078
       },
       "runes": {
         "primaryStyle": {
@@ -837,14 +837,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 26388,
+    "totalGames": 12403,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5010610883735032,
+    "winrate": 0.5029428364105458,
     "items": [
       {
         "itemId": 3152,
@@ -852,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 22034
+        "purchaseSamples": 9911
       },
       {
         "itemId": 3020,
@@ -860,7 +860,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 6698
+        "purchaseSamples": 3139
       },
       {
         "itemId": 3157,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 8311
+        "purchaseSamples": 3724
       },
       {
         "itemId": 4646,
@@ -876,7 +876,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 4109
+        "purchaseSamples": 1898
       },
       {
         "itemId": 4645,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 2410
+        "purchaseSamples": 1004
       },
       {
         "itemId": 4005,
@@ -892,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 2507
+        "purchaseSamples": 1217
       }
     ],
     "runes": {
@@ -934,8 +934,8 @@
       ],
       "statPerks": [
         {
-          "id": 5005,
-          "name": "Attack Speed"
+          "id": 5008,
+          "name": "Adaptive Force"
         },
         {
           "id": 5008,
@@ -946,15 +946,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 26388,
-      "games": 4355,
-      "confidencePct": 0.1650371380930726
+      "sampleGames": 12403,
+      "games": 1748,
+      "confidencePct": 0.1409336450858663
     },
     "position": {
       "role": "UTILITY",
-      "games": 18527,
-      "sampleGames": 26388,
-      "confidencePct": 0.7020994391390025
+      "games": 8283,
+      "sampleGames": 12403,
+      "confidencePct": 0.6678223010561961
     },
     "skillOrder": {
       "order": [
@@ -962,9 +962,9 @@
         "E",
         "W"
       ],
-      "games": 21258,
-      "sampleGames": 26075,
-      "confidencePct": 0.8152636625119847
+      "games": 9499,
+      "sampleGames": 12280,
+      "confidencePct": 0.7735342019543974
     }
   }
 }

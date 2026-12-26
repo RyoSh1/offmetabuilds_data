@@ -1,7 +1,7 @@
 {
   "championId": "Seraphine",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-24T00:39:16.274Z",
+  "generatedAt": "2026-12-26T00:54:46.463Z",
   "corePairs": [
     {
       "itemIds": [
@@ -15,7 +15,7 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 2232969303.7176967
+      "score": 1143663938.063142
     },
     {
       "itemIds": [
@@ -29,7 +29,7 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 1909642674.762482
+      "score": 961823642.71685
     },
     {
       "itemIds": [
@@ -43,21 +43,7 @@
       "games": 4,
       "wins": 2,
       "winrate": 0.5,
-      "score": 1716057195.4381154
-    },
-    {
-      "itemIds": [
-        3135,
-        3152
-      ],
-      "names": [
-        "Void Staff",
-        "Hextech Rocketbelt"
-      ],
-      "games": 3,
-      "wins": 2,
-      "winrate": 0.6666666666666666,
-      "score": 738898780.0454324
+      "score": 854885854.1919591
     },
     {
       "itemIds": [
@@ -68,10 +54,24 @@
         "Lich Bane",
         "Cryptbloom"
       ],
-      "games": 79,
-      "wins": 53,
-      "winrate": 0.6708860759493671,
-      "score": 447525527.4804993
+      "games": 25,
+      "wins": 19,
+      "winrate": 0.76,
+      "score": 637336235.6405379
+    },
+    {
+      "itemIds": [
+        3089,
+        3100
+      ],
+      "names": [
+        "Rabadon's Deathcap",
+        "Lich Bane"
+      ],
+      "games": 11,
+      "wins": 7,
+      "winrate": 0.6363636363636364,
+      "score": 258266135.9284313
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Seraphine-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 42758,
+      "totalGames": 17785,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -88,36 +88,36 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 3158,
-          "name": "Ionian Boots of Lucidity",
-          "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 36317
-        },
-        {
           "itemId": 3508,
           "name": "Essence Reaver",
           "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 1
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 6
         },
         {
-          "itemId": 3031,
-          "name": "Infinity Edge",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
+          "itemId": 3158,
+          "name": "Ionian Boots of Lucidity",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 15126
         },
         {
           "itemId": 3094,
           "name": "Rapid Firecannon",
           "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 4
+        },
+        {
+          "itemId": 3031,
+          "name": "Infinity Edge",
+          "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 3
         }
       ],
       "seedPair": {
@@ -132,7 +132,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 2232969303.7176967
+        "score": 1143663938.063142
       },
       "runes": {
         "primaryStyle": {
@@ -195,7 +195,16 @@
         "sampleGames": 3,
         "confidencePct": 1
       },
-      "skillOrder": null,
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
       "asWholeSet": {
         "games": 3,
         "wins": 2,
@@ -206,7 +215,7 @@
       "id": "Seraphine-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 42758,
+      "totalGames": 17785,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -220,7 +229,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 729
+          "purchaseSamples": 287
         },
         {
           "itemId": 3158,
@@ -228,159 +237,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 36317
-        },
-        {
-          "itemId": 3152,
-          "name": "Hextech Rocketbelt",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 36
-        },
-        {
-          "itemId": 4645,
-          "name": "Shadowflame",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 457
-        },
-        {
-          "itemId": 3135,
-          "name": "Void Staff",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 55
-        },
-        {
-          "itemId": 3089,
-          "name": "Rabadon's Deathcap",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 498
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3135,
-          3152
-        ],
-        "names": [
-          "Void Staff",
-          "Hextech Rocketbelt"
-        ],
-        "games": 3,
-        "wins": 2,
-        "winrate": 0.6666666666666666,
-        "score": 738898780.0454324
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8229,
-          "name": "Arcane Comet"
-        },
-        "primaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          },
-          {
-            "id": 8236,
-            "name": "Gathering Storm"
-          }
-        ],
-        "subStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "secondaryPerks": [
-          {
-            "id": 9105,
-            "name": "Legend: Haste"
-          },
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 3,
-        "games": 2,
-        "confidencePct": 0.6666666666666666
-      },
-      "position": {
-        "role": "MIDDLE",
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Seraphine-3",
-      "buildIndex": 2,
-      "rarityVariant": "normal",
-      "totalGames": 42758,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6655,
-          "name": "Luden's Echo",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 729
-        },
-        {
-          "itemId": 3158,
-          "name": "Ionian Boots of Lucidity",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 36317
+          "purchaseSamples": 15126
         },
         {
           "itemId": 3100,
@@ -388,15 +245,15 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 229
+          "purchaseSamples": 66
         },
         {
           "itemId": 4645,
           "name": "Shadowflame",
           "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 457
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 238
         },
         {
           "itemId": 3137,
@@ -404,7 +261,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 648
+          "purchaseSamples": 248
         },
         {
           "itemId": 3089,
@@ -412,7 +269,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 498
+          "purchaseSamples": 224
         }
       ],
       "seedPair": {
@@ -424,10 +281,10 @@
           "Lich Bane",
           "Cryptbloom"
         ],
-        "games": 79,
-        "wins": 53,
-        "winrate": 0.6708860759493671,
-        "score": 447525527.4804993
+        "games": 25,
+        "wins": 19,
+        "winrate": 0.76,
+        "score": 637336235.6405379
       },
       "runes": {
         "primaryStyle": {
@@ -458,12 +315,12 @@
         },
         "secondaryPerks": [
           {
-            "id": 8017,
-            "name": "Cut Down"
-          },
-          {
             "id": 8009,
             "name": "Presence of Mind"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
           }
         ],
         "statPerks": [
@@ -480,15 +337,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 79,
-        "games": 48,
-        "confidencePct": 0.6075949367088608
+        "sampleGames": 25,
+        "games": 21,
+        "confidencePct": 0.84
       },
       "position": {
-        "role": "BOTTOM",
-        "games": 41,
-        "sampleGames": 79,
-        "confidencePct": 0.5189873417721519
+        "role": "MIDDLE",
+        "games": 17,
+        "sampleGames": 25,
+        "confidencePct": 0.68
       },
       "skillOrder": {
         "order": [
@@ -496,9 +353,9 @@
           "E",
           "W"
         ],
-        "games": 66,
-        "sampleGames": 79,
-        "confidencePct": 0.8354430379746836
+        "games": 24,
+        "sampleGames": 25,
+        "confidencePct": 0.96
       },
       "asWholeSet": {
         "games": 0,
@@ -507,10 +364,10 @@
       }
     },
     {
-      "id": "Seraphine-4",
-      "buildIndex": 3,
+      "id": "Seraphine-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 42758,
+      "totalGames": 17785,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -524,7 +381,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 729
+          "purchaseSamples": 287
         },
         {
           "itemId": 3158,
@@ -532,31 +389,31 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 36317
+          "purchaseSamples": 15126
         },
         {
-          "itemId": 4646,
-          "name": "Stormsurge",
+          "itemId": 3118,
+          "name": "Malignance",
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 62
+          "purchaseSamples": 89
         },
         {
           "itemId": 4645,
           "name": "Shadowflame",
           "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 457
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 238
         },
         {
-          "itemId": 3102,
-          "name": "Banshee's Veil",
+          "itemId": 4646,
+          "name": "Stormsurge",
           "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 126
+          "medianPurchaseOrder": 3.5,
+          "purchaseSamples": 20
         },
         {
           "itemId": 3089,
@@ -564,22 +421,22 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 498
+          "purchaseSamples": 224
         }
       ],
       "seedPair": {
         "itemIds": [
-          3102,
-          4645
+          3118,
+          6655
         ],
         "names": [
-          "Banshee's Veil",
-          "Shadowflame"
+          "Malignance",
+          "Luden's Echo"
         ],
-        "games": 17,
-        "wins": 13,
-        "winrate": 0.7647058823529411,
-        "score": 209048519.55301473
+        "games": 22,
+        "wins": 10,
+        "winrate": 0.45454545454545453,
+        "score": 90608639.70535573
       },
       "runes": {
         "primaryStyle": {
@@ -587,8 +444,8 @@
           "name": "Sorcery"
         },
         "keystone": {
-          "id": 8229,
-          "name": "Arcane Comet"
+          "id": 8214,
+          "name": "Summon Aery"
         },
         "primaryPerks": [
           {
@@ -600,47 +457,47 @@
             "name": "Transcendence"
           },
           {
-            "id": 8237,
-            "name": "Scorch"
+            "id": 8236,
+            "name": "Gathering Storm"
           }
         ],
         "subStyle": {
-          "id": 8000,
-          "name": "Precision"
+          "id": 8300,
+          "name": "Inspiration"
         },
         "secondaryPerks": [
           {
-            "id": 8009,
-            "name": "Presence of Mind"
+            "id": 8321,
+            "name": "Cash Back"
           },
           {
-            "id": 9105,
-            "name": "Legend: Haste"
+            "id": 8347,
+            "name": "Cosmic Insight"
           }
         ],
         "statPerks": [
           {
-            "id": 5005,
-            "name": "Attack Speed"
+            "id": 5008,
+            "name": "Adaptive Force"
           },
           {
             "id": 5008,
             "name": "Adaptive Force"
           },
           {
-            "id": 5011,
-            "name": "Health"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 17,
-        "games": 4,
-        "confidencePct": 0.23529411764705882
+        "sampleGames": 22,
+        "games": 18,
+        "confidencePct": 0.8181818181818182
       },
       "position": {
         "role": "BOTTOM",
-        "games": 14,
-        "sampleGames": 17,
-        "confidencePct": 0.8235294117647058
+        "games": 19,
+        "sampleGames": 22,
+        "confidencePct": 0.8636363636363636
       },
       "skillOrder": {
         "order": [
@@ -648,9 +505,9 @@
           "E",
           "W"
         ],
-        "games": 15,
-        "sampleGames": 17,
-        "confidencePct": 0.8823529411764706
+        "games": 21,
+        "sampleGames": 22,
+        "confidencePct": 0.9545454545454546
       },
       "asWholeSet": {
         "games": 0,
@@ -660,14 +517,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 42758,
+    "totalGames": 17785,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.4950886383834604,
+    "winrate": 0.49468653359572673,
     "items": [
       {
         "itemId": 6620,
@@ -675,7 +532,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 25074
+        "purchaseSamples": 10188
       },
       {
         "itemId": 3158,
@@ -683,7 +540,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 36317
+        "purchaseSamples": 15126
       },
       {
         "itemId": 6617,
@@ -691,7 +548,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 8861
+        "purchaseSamples": 3652
       },
       {
         "itemId": 3116,
@@ -699,7 +556,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 16435
+        "purchaseSamples": 7143
       },
       {
         "itemId": 4005,
@@ -707,7 +564,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 10124
+        "purchaseSamples": 4131
       },
       {
         "itemId": 2530,
@@ -769,15 +626,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 42758,
-      "games": 12838,
-      "confidencePct": 0.3002479068244539
+      "sampleGames": 17785,
+      "games": 5143,
+      "confidencePct": 0.28917627213944336
     },
     "position": {
       "role": "UTILITY",
-      "games": 35362,
-      "sampleGames": 42758,
-      "confidencePct": 0.8270265213527294
+      "games": 14751,
+      "sampleGames": 17785,
+      "confidencePct": 0.8294068034860838
     },
     "skillOrder": {
       "order": [
@@ -785,9 +642,9 @@
         "W",
         "E"
       ],
-      "games": 21037,
-      "sampleGames": 42237,
-      "confidencePct": 0.49807041219783604
+      "games": 8561,
+      "sampleGames": 17626,
+      "confidencePct": 0.4857029388403495
     }
   }
 }

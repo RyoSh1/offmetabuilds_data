@@ -1,36 +1,8 @@
 {
   "championId": "Ahri",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-24T00:39:16.274Z",
+  "generatedAt": "2026-12-26T00:54:46.463Z",
   "corePairs": [
-    {
-      "itemIds": [
-        2510,
-        3042
-      ],
-      "names": [
-        "Dusk and Dawn",
-        "Muramana"
-      ],
-      "games": 3,
-      "wins": 3,
-      "winrate": 1,
-      "score": 8869367083.594501
-    },
-    {
-      "itemIds": [
-        2510,
-        3087
-      ],
-      "names": [
-        "Dusk and Dawn",
-        "Statikk Shiv"
-      ],
-      "games": 5,
-      "wins": 4,
-      "winrate": 0.8,
-      "score": 8300398192.657606
-    },
     {
       "itemIds": [
         3042,
@@ -40,10 +12,10 @@
         "Muramana",
         "Statikk Shiv"
       ],
-      "games": 5,
-      "wins": 3,
-      "winrate": 0.6,
-      "score": 6591123682.355381
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 3371828058.8642683
     },
     {
       "itemIds": [
@@ -54,10 +26,10 @@
         "Shurelya's Battlesong",
         "Imperial Mandate"
       ],
-      "games": 15,
-      "wins": 7,
-      "winrate": 0.4666666666666667,
-      "score": 1868608274.1146636
+      "games": 6,
+      "wins": 3,
+      "winrate": 0.5,
+      "score": 829858481.5762384
     },
     {
       "itemIds": [
@@ -68,10 +40,38 @@
         "Imperial Mandate",
         "Horizon Focus"
       ],
-      "games": 20,
-      "wins": 15,
-      "winrate": 0.75,
-      "score": 1524424486.9148045
+      "games": 7,
+      "wins": 6,
+      "winrate": 0.8571428571428571,
+      "score": 675521675.1671586
+    },
+    {
+      "itemIds": [
+        2065,
+        3152
+      ],
+      "names": [
+        "Shurelya's Battlesong",
+        "Hextech Rocketbelt"
+      ],
+      "games": 12,
+      "wins": 5,
+      "winrate": 0.4166666666666667,
+      "score": 324343092.4449878
+    },
+    {
+      "itemIds": [
+        2065,
+        3165
+      ],
+      "names": [
+        "Shurelya's Battlesong",
+        "Morellonomicon"
+      ],
+      "games": 3,
+      "wins": 2,
+      "winrate": 0.6666666666666666,
+      "score": 318401167.5543096
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Ahri-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 82245,
+      "totalGames": 35847,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -92,8 +92,8 @@
           "name": "Statikk Shiv",
           "isBoots": false,
           "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 15
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 7
         },
         {
           "itemId": 3175,
@@ -101,38 +101,30 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 124
-        },
-        {
-          "itemId": 2510,
-          "name": "Dusk and Dawn",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 8
+          "purchaseSamples": 50
         },
         {
           "itemId": 3042,
           "name": "Muramana",
           "isBoots": false,
-          "order": 4,
+          "order": 3,
           "medianPurchaseOrder": null,
           "purchaseSamples": 0
         }
       ],
       "seedPair": {
         "itemIds": [
-          2510,
-          3042
+          3042,
+          3087
         ],
         "names": [
-          "Dusk and Dawn",
-          "Muramana"
+          "Muramana",
+          "Statikk Shiv"
         ],
         "games": 3,
-        "wins": 3,
-        "winrate": 1,
-        "score": 8869367083.594501
+        "wins": 1,
+        "winrate": 0.3333333333333333,
+        "score": 3371828058.8642683
       },
       "runes": {
         "primaryStyle": {
@@ -163,12 +155,12 @@
         },
         "secondaryPerks": [
           {
-            "id": 8236,
-            "name": "Gathering Storm"
-          },
-          {
             "id": 8226,
             "name": "Manaflow Band"
+          },
+          {
+            "id": 8236,
+            "name": "Gathering Storm"
           }
         ],
         "statPerks": [
@@ -190,10 +182,10 @@
         "confidencePct": 1
       },
       "position": {
-        "role": "TOP",
-        "games": 3,
+        "role": "BOTTOM",
+        "games": 1,
         "sampleGames": 3,
-        "confidencePct": 1
+        "confidencePct": 0.3333333333333333
       },
       "skillOrder": {
         "order": [
@@ -207,15 +199,15 @@
       },
       "asWholeSet": {
         "games": 3,
-        "wins": 3,
-        "winrate": 1
+        "wins": 1,
+        "winrate": 0.3333333333333333
       }
     },
     {
       "id": "Ahri-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 82245,
+      "totalGames": 35847,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -229,7 +221,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 124
+          "purchaseSamples": 50
         },
         {
           "itemId": 2065,
@@ -237,7 +229,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 109
+          "purchaseSamples": 57
         },
         {
           "itemId": 4005,
@@ -245,7 +237,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 350
+          "purchaseSamples": 114
         },
         {
           "itemId": 4628,
@@ -253,7 +245,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 527
+          "purchaseSamples": 244
         },
         {
           "itemId": 3152,
@@ -261,15 +253,15 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 2129
+          "purchaseSamples": 816
         },
         {
-          "itemId": 3116,
-          "name": "Rylai's Crystal Scepter",
+          "itemId": 3165,
+          "name": "Morellonomicon",
           "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 940
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 270
         }
       ],
       "seedPair": {
@@ -281,71 +273,71 @@
           "Shurelya's Battlesong",
           "Imperial Mandate"
         ],
-        "games": 15,
-        "wins": 7,
-        "winrate": 0.4666666666666667,
-        "score": 1868608274.1146636
+        "games": 6,
+        "wins": 3,
+        "winrate": 0.5,
+        "score": 829858481.5762384
       },
       "runes": {
         "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
+          "id": 8100,
+          "name": "Domination"
         },
         "keystone": {
-          "id": 8214,
-          "name": "Summon Aery"
+          "id": 8112,
+          "name": "Electrocute"
         },
         "primaryPerks": [
           {
-            "id": 8226,
-            "name": "Manaflow Band"
+            "id": 8139,
+            "name": "Taste of Blood"
           },
           {
-            "id": 8210,
-            "name": "Transcendence"
+            "id": 8140,
+            "name": "Grisly Mementos"
           },
           {
-            "id": 8236,
-            "name": "Gathering Storm"
+            "id": 8106,
+            "name": "Ultimate Hunter"
           }
         ],
         "subStyle": {
-          "id": 8000,
-          "name": "Precision"
+          "id": 8200,
+          "name": "Sorcery"
         },
         "secondaryPerks": [
           {
-            "id": 8017,
-            "name": "Cut Down"
+            "id": 8237,
+            "name": "Scorch"
           },
           {
-            "id": 9105,
-            "name": "Legend: Haste"
+            "id": 8226,
+            "name": "Manaflow Band"
           }
         ],
         "statPerks": [
           {
-            "id": 5005,
-            "name": "Attack Speed"
+            "id": 5008,
+            "name": "Adaptive Force"
           },
           {
-            "id": 5010,
-            "name": "Move Speed"
+            "id": 5008,
+            "name": "Adaptive Force"
           },
           {
             "id": 5011,
             "name": "Health"
           }
         ],
-        "sampleGames": 15,
+        "sampleGames": 6,
         "games": 2,
-        "confidencePct": 0.13333333333333333
+        "confidencePct": 0.3333333333333333
       },
       "position": {
         "role": "UTILITY",
-        "games": 14,
-        "sampleGames": 15,
-        "confidencePct": 0.9333333333333333
+        "games": 5,
+        "sampleGames": 6,
+        "confidencePct": 0.8333333333333334
       },
       "skillOrder": {
         "order": [
@@ -353,8 +345,8 @@
           "W",
           "Q"
         ],
-        "games": 9,
-        "sampleGames": 15,
+        "games": 3,
+        "sampleGames": 5,
         "confidencePct": 0.6
       },
       "asWholeSet": {
@@ -367,7 +359,7 @@
       "id": "Ahri-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 82245,
+      "totalGames": 35847,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -381,62 +373,62 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 124
-        },
-        {
-          "itemId": 2065,
-          "name": "Shurelya's Battlesong",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 109
-        },
-        {
-          "itemId": 3050,
-          "name": "Zeke's Convergence",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 11
+          "purchaseSamples": 50
         },
         {
           "itemId": 3152,
           "name": "Hextech Rocketbelt",
           "isBoots": false,
-          "order": 4,
+          "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 2129
+          "purchaseSamples": 816
         },
         {
-          "itemId": 3116,
-          "name": "Rylai's Crystal Scepter",
+          "itemId": 2065,
+          "name": "Shurelya's Battlesong",
           "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 940
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 57
+        },
+        {
+          "itemId": 3050,
+          "name": "Zeke's Convergence",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3.5,
+          "purchaseSamples": 6
         },
         {
           "itemId": 3041,
           "name": "Mejai's Soulstealer",
           "isBoots": false,
-          "order": 6,
+          "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 10432
+          "purchaseSamples": 4554
+        },
+        {
+          "itemId": 3165,
+          "name": "Morellonomicon",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 270
         }
       ],
       "seedPair": {
         "itemIds": [
-          2065,
-          3050
+          3050,
+          3152
         ],
         "names": [
-          "Shurelya's Battlesong",
-          "Zeke's Convergence"
+          "Zeke's Convergence",
+          "Hextech Rocketbelt"
         ],
-        "games": 5,
+        "games": 3,
         "wins": 1,
-        "winrate": 0.2,
-        "score": 1449630936.327716
+        "winrate": 0.3333333333333333,
+        "score": 183365541.06797606
       },
       "runes": {
         "primaryStyle": {
@@ -489,25 +481,25 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 5,
+        "sampleGames": 3,
         "games": 2,
-        "confidencePct": 0.4
+        "confidencePct": 0.6666666666666666
       },
       "position": {
         "role": "UTILITY",
-        "games": 4,
-        "sampleGames": 5,
-        "confidencePct": 0.8
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
       },
       "skillOrder": {
         "order": [
-          "Q",
+          "E",
           "W",
-          "E"
+          "Q"
         ],
         "games": 2,
-        "sampleGames": 5,
-        "confidencePct": 0.4
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
       },
       "asWholeSet": {
         "games": 0,
@@ -519,7 +511,7 @@
       "id": "Ahri-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 82245,
+      "totalGames": 35847,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -528,36 +520,36 @@
       "targetCoreSize": 5,
       "items": [
         {
+          "itemId": 6657,
+          "name": "Rod of Ages",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 55
+        },
+        {
           "itemId": 3175,
           "name": "Spellslinger's Shoes",
           "isBoots": true,
-          "order": 1,
+          "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 124
+          "purchaseSamples": 50
+        },
+        {
+          "itemId": 4005,
+          "name": "Imperial Mandate",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 114
         },
         {
           "itemId": 2065,
           "name": "Shurelya's Battlesong",
           "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 109
-        },
-        {
-          "itemId": 3146,
-          "name": "Hextech Gunblade",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 157
-        },
-        {
-          "itemId": 3152,
-          "name": "Hextech Rocketbelt",
-          "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 2129
+          "purchaseSamples": 57
         },
         {
           "itemId": 4628,
@@ -565,66 +557,66 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 527
+          "purchaseSamples": 244
         },
         {
-          "itemId": 3041,
-          "name": "Mejai's Soulstealer",
+          "itemId": 3116,
+          "name": "Rylai's Crystal Scepter",
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 10432
+          "purchaseSamples": 406
         }
       ],
       "seedPair": {
         "itemIds": [
-          2065,
-          3146
+          3116,
+          6657
         ],
         "names": [
-          "Shurelya's Battlesong",
-          "Hextech Gunblade"
+          "Rylai's Crystal Scepter",
+          "Rod of Ages"
         ],
-        "games": 3,
-        "wins": 3,
-        "winrate": 1,
-        "score": 627490946.1643866
+        "games": 5,
+        "wins": 2,
+        "winrate": 0.4,
+        "score": 115072538.06719825
       },
       "runes": {
         "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8992,
+          "name": "Deathfire Touch"
+        },
+        "primaryPerks": [
+          {
+            "id": 8226,
+            "name": "Manaflow Band"
+          },
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          },
+          {
+            "id": 8237,
+            "name": "Scorch"
+          }
+        ],
+        "subStyle": {
           "id": 8100,
           "name": "Domination"
         },
-        "keystone": {
-          "id": 8112,
-          "name": "Electrocute"
-        },
-        "primaryPerks": [
+        "secondaryPerks": [
           {
             "id": 8139,
             "name": "Taste of Blood"
           },
           {
-            "id": 8137,
-            "name": "Sixth Sense"
-          },
-          {
             "id": 8106,
             "name": "Ultimate Hunter"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8237,
-            "name": "Scorch"
-          },
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
           }
         ],
         "statPerks": [
@@ -633,23 +625,23 @@
             "name": "Attack Speed"
           },
           {
-            "id": 5010,
-            "name": "Move Speed"
+            "id": 5008,
+            "name": "Adaptive Force"
           },
           {
-            "id": 5011,
-            "name": "Health"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 3,
-        "games": 3,
-        "confidencePct": 1
+        "sampleGames": 5,
+        "games": 1,
+        "confidencePct": 0.2
       },
       "position": {
         "role": "TOP",
         "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
+        "sampleGames": 5,
+        "confidencePct": 0.4
       },
       "skillOrder": {
         "order": [
@@ -657,9 +649,9 @@
           "W",
           "E"
         ],
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
+        "games": 4,
+        "sampleGames": 5,
+        "confidencePct": 0.8
       },
       "asWholeSet": {
         "games": 0,
@@ -671,7 +663,7 @@
       "id": "Ahri-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 82245,
+      "totalGames": 35847,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -685,62 +677,62 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 124
+          "purchaseSamples": 50
+        },
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 850
         },
         {
           "itemId": 2065,
           "name": "Shurelya's Battlesong",
           "isBoots": false,
-          "order": 2,
+          "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 109
+          "purchaseSamples": 57
         },
         {
           "itemId": 4005,
           "name": "Imperial Mandate",
           "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 350
-        },
-        {
-          "itemId": 3116,
-          "name": "Rylai's Crystal Scepter",
-          "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 940
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 114
         },
         {
-          "itemId": 3041,
-          "name": "Mejai's Soulstealer",
+          "itemId": 8010,
+          "name": "Bloodletter's Curse",
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 10432
+          "purchaseSamples": 298
         },
         {
-          "itemId": 3143,
-          "name": "Randuin's Omen",
+          "itemId": 3165,
+          "name": "Morellonomicon",
           "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 4.5,
-          "purchaseSamples": 20
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 270
         }
       ],
       "seedPair": {
         "itemIds": [
-          3116,
-          3143
+          6653,
+          8010
         ],
         "names": [
-          "Rylai's Crystal Scepter",
-          "Randuin's Omen"
+          "Liandry's Torment",
+          "Bloodletter's Curse"
         ],
-        "games": 3,
-        "wins": 2,
-        "winrate": 0.6666666666666666,
-        "score": 574702060.1809614
+        "games": 60,
+        "wins": 41,
+        "winrate": 0.6833333333333333,
+        "score": 13143608.074808806
       },
       "runes": {
         "primaryStyle": {
@@ -766,20 +758,24 @@
           }
         ],
         "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
+          "id": 8200,
+          "name": "Sorcery"
         },
         "secondaryPerks": [
           {
-            "id": 8473,
-            "name": "Bone Plating"
+            "id": 8226,
+            "name": "Manaflow Band"
           },
           {
-            "id": 8451,
-            "name": "Overgrowth"
+            "id": 8210,
+            "name": "Transcendence"
           }
         ],
         "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
           {
             "id": 5008,
             "name": "Adaptive Force"
@@ -787,31 +783,27 @@
           {
             "id": 5001,
             "name": "Health Scaling"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 3,
-        "games": 1,
-        "confidencePct": 0.3333333333333333
+        "sampleGames": 60,
+        "games": 9,
+        "confidencePct": 0.15
       },
       "position": {
-        "role": "UTILITY",
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
+        "role": "MIDDLE",
+        "games": 32,
+        "sampleGames": 60,
+        "confidencePct": 0.5333333333333333
       },
       "skillOrder": {
         "order": [
           "Q",
-          "E",
-          "W"
+          "W",
+          "E"
         ],
-        "games": 1,
-        "sampleGames": 3,
-        "confidencePct": 0.3333333333333333
+        "games": 49,
+        "sampleGames": 60,
+        "confidencePct": 0.8166666666666667
       },
       "asWholeSet": {
         "games": 0,
@@ -821,14 +813,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 82245,
+    "totalGames": 35847,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.511994650130707,
+    "winrate": 0.5106424526459676,
     "items": [
       {
         "itemId": 3118,
@@ -836,7 +828,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 48262
+        "purchaseSamples": 21147
       },
       {
         "itemId": 3175,
@@ -844,7 +836,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 124
+        "purchaseSamples": 50
       },
       {
         "itemId": 3100,
@@ -852,7 +844,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 35816
+        "purchaseSamples": 15830
       },
       {
         "itemId": 4645,
@@ -860,7 +852,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 24489
+        "purchaseSamples": 10423
       },
       {
         "itemId": 3157,
@@ -868,7 +860,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 21336
+        "purchaseSamples": 9418
       },
       {
         "itemId": 3089,
@@ -876,7 +868,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 18146
+        "purchaseSamples": 7884
       }
     ],
     "runes": {
@@ -930,15 +922,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 82245,
-      "games": 33626,
-      "confidencePct": 0.40885160192108944
+      "sampleGames": 35847,
+      "games": 14617,
+      "confidencePct": 0.4077607610120791
     },
     "position": {
       "role": "MIDDLE",
-      "games": 77323,
-      "sampleGames": 82245,
-      "confidencePct": 0.9401544166818652
+      "games": 33730,
+      "sampleGames": 35847,
+      "confidencePct": 0.9409434541244734
     },
     "skillOrder": {
       "order": [
@@ -946,9 +938,9 @@
         "W",
         "E"
       ],
-      "games": 74914,
-      "sampleGames": 81272,
-      "confidencePct": 0.9217688748892607
+      "games": 32710,
+      "sampleGames": 35404,
+      "confidencePct": 0.9239069031747825
     }
   }
 }

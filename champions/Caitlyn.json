@@ -1,7 +1,7 @@
 {
   "championId": "Caitlyn",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-24T00:39:16.274Z",
+  "generatedAt": "2026-12-26T00:54:46.463Z",
   "corePairs": [
     {
       "itemIds": [
@@ -12,24 +12,10 @@
         "Umbral Glaive",
         "Edge of Night"
       ],
-      "games": 9,
-      "wins": 5,
-      "winrate": 0.5555555555555556,
-      "score": 2847513113.3360376
-    },
-    {
-      "itemIds": [
-        3179,
-        6699
-      ],
-      "names": [
-        "Umbral Glaive",
-        "Voltaic Cyclosword"
-      ],
-      "games": 8,
-      "wins": 5,
-      "winrate": 0.625,
-      "score": 2645423804.4371653
+      "games": 5,
+      "wins": 3,
+      "winrate": 0.6,
+      "score": 1650314313.1475122
     },
     {
       "itemIds": [
@@ -40,38 +26,52 @@
         "Umbral Glaive",
         "Serpent's Fang"
       ],
-      "games": 11,
-      "wins": 7,
-      "winrate": 0.6363636363636364,
-      "score": 2268764251.359624
+      "games": 4,
+      "wins": 3,
+      "winrate": 0.75,
+      "score": 1033078993.3145694
     },
     {
       "itemIds": [
-        3142,
-        3179
+        3814,
+        6695
       ],
       "names": [
-        "Youmuu's Ghostblade",
-        "Umbral Glaive"
+        "Edge of Night",
+        "Serpent's Fang"
+      ],
+      "games": 6,
+      "wins": 2,
+      "winrate": 0.3333333333333333,
+      "score": 380832227.153258
+    },
+    {
+      "itemIds": [
+        6695,
+        6699
+      ],
+      "names": [
+        "Serpent's Fang",
+        "Voltaic Cyclosword"
       ],
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 1637011246.9879854
+      "score": 371807602.2532258
     },
     {
       "itemIds": [
-        6696,
-        6697
+        3172,
+        3814
       ],
       "names": [
-        "Axiom Arc",
-        "Hubris"
+        "Gunmetal Greaves",
+        "Edge of Night"
       ],
-      "games": 4,
+      "games": 3,
       "wins": 2,
-      "winrate": 0.5,
-      "score": 956819643.328257
+      "winrate": 0.6666666666666666,
+      "score": 345486926.0464491
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Caitlyn-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 52807,
+      "totalGames": 23412,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,31 +93,31 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 62
-        },
-        {
-          "itemId": 3142,
-          "name": "Youmuu's Ghostblade",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 86
+          "purchaseSamples": 26
         },
         {
           "itemId": 3006,
           "name": "Berserker's Greaves",
           "isBoots": true,
-          "order": 3,
+          "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 40396
+          "purchaseSamples": 18031
         },
         {
           "itemId": 6695,
           "name": "Serpent's Fang",
           "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 156
+        },
+        {
+          "itemId": 2520,
+          "name": "Bastionbreaker",
+          "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 380
+          "purchaseSamples": 12
         },
         {
           "itemId": 3814,
@@ -125,7 +125,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 160
+          "purchaseSamples": 77
         },
         {
           "itemId": 6699,
@@ -133,7 +133,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 177
+          "purchaseSamples": 81
         }
       ],
       "seedPair": {
@@ -145,46 +145,46 @@
           "Umbral Glaive",
           "Edge of Night"
         ],
-        "games": 9,
-        "wins": 5,
-        "winrate": 0.5555555555555556,
-        "score": 2847513113.3360376
+        "games": 5,
+        "wins": 3,
+        "winrate": 0.6,
+        "score": 1650314313.1475122
       },
       "runes": {
         "primaryStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "keystone": {
+          "id": 8128,
+          "name": "Dark Harvest"
+        },
+        "primaryPerks": [
+          {
+            "id": 8143,
+            "name": "Sudden Impact"
+          },
+          {
+            "id": 8137,
+            "name": "Sixth Sense"
+          },
+          {
+            "id": 8106,
+            "name": "Ultimate Hunter"
+          }
+        ],
+        "subStyle": {
           "id": 8300,
           "name": "Inspiration"
         },
-        "keystone": {
-          "id": 8369,
-          "name": "First Strike"
-        },
-        "primaryPerks": [
+        "secondaryPerks": [
           {
             "id": 8304,
             "name": "Magical Footwear"
           },
           {
-            "id": 8345,
-            "name": "Biscuit Delivery"
-          },
-          {
             "id": 8347,
             "name": "Cosmic Insight"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8233,
-            "name": "Absolute Focus"
-          },
-          {
-            "id": 8236,
-            "name": "Gathering Storm"
           }
         ],
         "statPerks": [
@@ -197,18 +197,18 @@
             "name": "Adaptive Force"
           },
           {
-            "id": 5011,
-            "name": "Health"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 9,
-        "games": 2,
-        "confidencePct": 0.2222222222222222
+        "sampleGames": 5,
+        "games": 1,
+        "confidencePct": 0.2
       },
       "position": {
         "role": "UTILITY",
-        "games": 9,
-        "sampleGames": 9,
+        "games": 5,
+        "sampleGames": 5,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -217,9 +217,9 @@
           "W",
           "E"
         ],
-        "games": 7,
-        "sampleGames": 8,
-        "confidencePct": 0.875
+        "games": 5,
+        "sampleGames": 5,
+        "confidencePct": 1
       },
       "asWholeSet": {
         "games": 0,
@@ -231,7 +231,7 @@
       "id": "Caitlyn-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 52807,
+      "totalGames": 23412,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -245,15 +245,15 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 308
+          "purchaseSamples": 162
         },
         {
-          "itemId": 3179,
-          "name": "Umbral Glaive",
+          "itemId": 3172,
+          "name": "Gunmetal Greaves",
           "isBoots": false,
           "order": 2,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 62
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 3
         },
         {
           "itemId": 3006,
@@ -261,15 +261,15 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 40396
+          "purchaseSamples": 18031
         },
         {
-          "itemId": 6696,
-          "name": "Axiom Arc",
+          "itemId": 6695,
+          "name": "Serpent's Fang",
           "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 20
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 156
         },
         {
           "itemId": 3814,
@@ -277,91 +277,91 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 160
+          "purchaseSamples": 77
         },
         {
-          "itemId": 6699,
-          "name": "Voltaic Cyclosword",
+          "itemId": 3139,
+          "name": "Mercurial Scimitar",
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 177
+          "purchaseSamples": 371
         }
       ],
       "seedPair": {
         "itemIds": [
-          6696,
-          6697
+          3172,
+          3814
         ],
         "names": [
-          "Axiom Arc",
-          "Hubris"
+          "Gunmetal Greaves",
+          "Edge of Night"
         ],
-        "games": 4,
+        "games": 3,
         "wins": 2,
-        "winrate": 0.5,
-        "score": 956819643.328257
+        "winrate": 0.6666666666666666,
+        "score": 345486926.0464491
       },
       "runes": {
         "primaryStyle": {
-          "id": 8300,
-          "name": "Inspiration"
+          "id": 8000,
+          "name": "Precision"
         },
         "keystone": {
-          "id": 8369,
-          "name": "First Strike"
+          "id": 8008,
+          "name": "Lethal Tempo"
         },
         "primaryPerks": [
           {
-            "id": 8304,
-            "name": "Magical Footwear"
+            "id": 8009,
+            "name": "Presence of Mind"
           },
           {
-            "id": 8313,
-            "name": "Triple Tonic"
+            "id": 9103,
+            "name": "Legend: Bloodline"
           },
           {
-            "id": 8347,
-            "name": "Cosmic Insight"
+            "id": 8014,
+            "name": "Coup de Grace"
           }
         ],
         "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
+          "id": 8300,
+          "name": "Inspiration"
         },
         "secondaryPerks": [
           {
-            "id": 8233,
-            "name": "Absolute Focus"
+            "id": 8347,
+            "name": "Cosmic Insight"
           },
           {
-            "id": 8236,
-            "name": "Gathering Storm"
+            "id": 8321,
+            "name": "Cash Back"
           }
         ],
         "statPerks": [
           {
-            "id": 5008,
-            "name": "Adaptive Force"
+            "id": 5005,
+            "name": "Attack Speed"
           },
           {
             "id": 5008,
             "name": "Adaptive Force"
           },
           {
-            "id": 5011,
-            "name": "Health"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 4,
+        "sampleGames": 3,
         "games": 1,
-        "confidencePct": 0.25
+        "confidencePct": 0.3333333333333333
       },
       "position": {
         "role": "MIDDLE",
-        "games": 2,
-        "sampleGames": 4,
-        "confidencePct": 0.5
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
       },
       "skillOrder": {
         "order": [
@@ -369,8 +369,8 @@
           "W",
           "E"
         ],
-        "games": 4,
-        "sampleGames": 4,
+        "games": 2,
+        "sampleGames": 2,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -383,7 +383,7 @@
       "id": "Caitlyn-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 52807,
+      "totalGames": 23412,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -392,89 +392,89 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 6697,
-          "name": "Hubris",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 308
-        },
-        {
-          "itemId": 3172,
-          "name": "Gunmetal Greaves",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 7
-        },
-        {
           "itemId": 3006,
           "name": "Berserker's Greaves",
           "isBoots": true,
-          "order": 3,
+          "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 40396
+          "purchaseSamples": 18031
         },
         {
-          "itemId": 3814,
-          "name": "Edge of Night",
+          "itemId": 3033,
+          "name": "Mortal Reminder",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 1602
+        },
+        {
+          "itemId": 6673,
+          "name": "Immortal Shieldbow",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 668
+        },
+        {
+          "itemId": 3139,
+          "name": "Mercurial Scimitar",
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 160
+          "purchaseSamples": 371
+        },
+        {
+          "itemId": 6665,
+          "name": "Jak'Sho, The Protean",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 14
         },
         {
           "itemId": 3026,
           "name": "Guardian Angel",
           "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 3673
-        },
-        {
-          "itemId": 3072,
-          "name": "Bloodthirster",
-          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 3483
+          "purchaseSamples": 1661
         }
       ],
       "seedPair": {
         "itemIds": [
-          3172,
-          6697
+          3139,
+          6665
         ],
         "names": [
-          "Gunmetal Greaves",
-          "Hubris"
+          "Mercurial Scimitar",
+          "Jak'Sho, The Protean"
         ],
-        "games": 14,
-        "wins": 5,
-        "winrate": 0.35714285714285715,
-        "score": 574356190.678557
+        "games": 3,
+        "wins": 3,
+        "winrate": 1,
+        "score": 6392634.983222996
       },
       "runes": {
         "primaryStyle": {
-          "id": 8300,
-          "name": "Inspiration"
+          "id": 8000,
+          "name": "Precision"
         },
         "keystone": {
-          "id": 8369,
-          "name": "First Strike"
+          "id": 8008,
+          "name": "Lethal Tempo"
         },
         "primaryPerks": [
           {
-            "id": 8321,
-            "name": "Cash Back"
+            "id": 8009,
+            "name": "Presence of Mind"
           },
           {
-            "id": 8313,
-            "name": "Triple Tonic"
+            "id": 9103,
+            "name": "Legend: Bloodline"
           },
           {
-            "id": 8347,
-            "name": "Cosmic Insight"
+            "id": 8014,
+            "name": "Coup de Grace"
           }
         ],
         "subStyle": {
@@ -501,18 +501,18 @@
             "name": "Adaptive Force"
           },
           {
-            "id": 5011,
-            "name": "Health"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 14,
-        "games": 3,
-        "confidencePct": 0.21428571428571427
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
       },
       "position": {
-        "role": "MIDDLE",
-        "games": 14,
-        "sampleGames": 14,
+        "role": "BOTTOM",
+        "games": 3,
+        "sampleGames": 3,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -521,8 +521,160 @@
           "W",
           "E"
         ],
-        "games": 14,
-        "sampleGames": 14,
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Caitlyn-4",
+      "buildIndex": 3,
+      "rarityVariant": "normal",
+      "totalGames": 23412,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3032,
+          "name": "Yun Tal Wildarrows",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 1492
+        },
+        {
+          "itemId": 3006,
+          "name": "Berserker's Greaves",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 18031
+        },
+        {
+          "itemId": 3085,
+          "name": "Runaan's Hurricane",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 163
+        },
+        {
+          "itemId": 6695,
+          "name": "Serpent's Fang",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 156
+        },
+        {
+          "itemId": 3814,
+          "name": "Edge of Night",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 77
+        },
+        {
+          "itemId": 6699,
+          "name": "Voltaic Cyclosword",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 81
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3085,
+          3814
+        ],
+        "names": [
+          "Runaan's Hurricane",
+          "Edge of Night"
+        ],
+        "games": 4,
+        "wins": 3,
+        "winrate": 0.75,
+        "score": 5017514.836877153
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8008,
+          "name": "Lethal Tempo"
+        },
+        "primaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 9103,
+            "name": "Legend: Bloodline"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8233,
+            "name": "Absolute Focus"
+          },
+          {
+            "id": 8236,
+            "name": "Gathering Storm"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5010,
+            "name": "Move Speed"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 3,
+        "confidencePct": 0.75
+      },
+      "position": {
+        "role": "BOTTOM",
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 4,
+        "sampleGames": 4,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -533,14 +685,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 52807,
+    "totalGames": 23412,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.4810725850739485,
+    "winrate": 0.4807790876473603,
     "items": [
       {
         "itemId": 2523,
@@ -548,7 +700,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 29803
+        "purchaseSamples": 12741
       },
       {
         "itemId": 6676,
@@ -556,7 +708,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 16038
+        "purchaseSamples": 7705
       },
       {
         "itemId": 3006,
@@ -564,7 +716,7 @@
         "isBoots": true,
         "order": 3,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 40396
+        "purchaseSamples": 18031
       },
       {
         "itemId": 3031,
@@ -572,7 +724,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 42992
+        "purchaseSamples": 19169
       },
       {
         "itemId": 3036,
@@ -580,7 +732,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 22500
+        "purchaseSamples": 10108
       },
       {
         "itemId": 3094,
@@ -588,7 +740,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 18279
+        "purchaseSamples": 7967
       }
     ],
     "runes": {
@@ -642,15 +794,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 52807,
-      "games": 15620,
-      "confidencePct": 0.29579411820402596
+      "sampleGames": 23412,
+      "games": 6626,
+      "confidencePct": 0.2830172561079788
     },
     "position": {
       "role": "BOTTOM",
-      "games": 52080,
-      "sampleGames": 52807,
-      "confidencePct": 0.9862328857916564
+      "games": 23070,
+      "sampleGames": 23412,
+      "confidencePct": 0.9853921066119938
     },
     "skillOrder": {
       "order": [
@@ -658,9 +810,9 @@
         "W",
         "E"
       ],
-      "games": 50568,
-      "sampleGames": 52093,
-      "confidencePct": 0.9707254333595685
+      "games": 22540,
+      "sampleGames": 23242,
+      "confidencePct": 0.9697960588589623
     }
   }
 }

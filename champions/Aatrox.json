@@ -1,22 +1,8 @@
 {
   "championId": "Aatrox",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-24T00:39:16.274Z",
+  "generatedAt": "2026-12-26T00:54:46.463Z",
   "corePairs": [
-    {
-      "itemIds": [
-        2524,
-        3109
-      ],
-      "names": [
-        "Bandlepipes",
-        "Knight's Vow"
-      ],
-      "games": 5,
-      "wins": 2,
-      "winrate": 0.4,
-      "score": 2364096242.721256
-    },
     {
       "itemIds": [
         2524,
@@ -26,38 +12,10 @@
         "Bandlepipes",
         "Zeke's Convergence"
       ],
-      "games": 5,
-      "wins": 4,
-      "winrate": 0.8,
-      "score": 1439093260.524774
-    },
-    {
-      "itemIds": [
-        2512,
-        6676
-      ],
-      "names": [
-        "Fiendhunter Bolts",
-        "The Collector"
-      ],
-      "games": 7,
-      "wins": 3,
-      "winrate": 0.42857142857142855,
-      "score": 774108943.462899
-    },
-    {
-      "itemIds": [
-        3179,
-        3814
-      ],
-      "names": [
-        "Umbral Glaive",
-        "Edge of Night"
-      ],
-      "games": 11,
-      "wins": 7,
-      "winrate": 0.6363636363636364,
-      "score": 350878767.0659375
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 382410551.37546253
     },
     {
       "itemIds": [
@@ -68,10 +26,52 @@
         "The Collector",
         "Profane Hydra"
       ],
-      "games": 12,
-      "wins": 7,
-      "winrate": 0.5833333333333334,
-      "score": 260429651.75715417
+      "games": 5,
+      "wins": 3,
+      "winrate": 0.6,
+      "score": 116086047.14045067
+    },
+    {
+      "itemIds": [
+        3142,
+        3814
+      ],
+      "names": [
+        "Youmuu's Ghostblade",
+        "Edge of Night"
+      ],
+      "games": 47,
+      "wins": 29,
+      "winrate": 0.6170212765957447,
+      "score": 92284733.97673316
+    },
+    {
+      "itemIds": [
+        2504,
+        3065
+      ],
+      "names": [
+        "Kaenic Rookern",
+        "Spirit Visage"
+      ],
+      "games": 6,
+      "wins": 5,
+      "winrate": 0.8333333333333334,
+      "score": 59912382.072947
+    },
+    {
+      "itemIds": [
+        2502,
+        3065
+      ],
+      "names": [
+        "Unending Despair",
+        "Spirit Visage"
+      ],
+      "games": 4,
+      "wins": 2,
+      "winrate": 0.5,
+      "score": 39869080.0882262
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Aatrox-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 50995,
+      "totalGames": 22391,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,73 +93,83 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 412
+          "purchaseSamples": 174
+        },
+        {
+          "itemId": 3161,
+          "name": "Spear of Shojin",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 8450
         },
         {
           "itemId": 3047,
           "name": "Plated Steelcaps",
           "isBoots": true,
-          "order": 2,
+          "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 28233
+          "purchaseSamples": 12284
         },
         {
           "itemId": 2524,
           "name": "Bandlepipes",
           "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 2.5,
-          "purchaseSamples": 18
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 7
         },
         {
           "itemId": 3109,
           "name": "Knight's Vow",
           "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 60
-        },
-        {
-          "itemId": 3026,
-          "name": "Guardian Angel",
-          "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 961
-        },
-        {
-          "itemId": 3143,
-          "name": "Randuin's Omen",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 583
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 24
         }
       ],
       "seedPair": {
         "itemIds": [
           2524,
-          3109
+          3050
         ],
         "names": [
           "Bandlepipes",
-          "Knight's Vow"
+          "Zeke's Convergence"
         ],
-        "games": 5,
-        "wins": 2,
-        "winrate": 0.4,
-        "score": 2364096242.721256
+        "games": 3,
+        "wins": 1,
+        "winrate": 0.3333333333333333,
+        "score": 382410551.37546253
       },
       "runes": {
         "primaryStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "keystone": {
+          "id": 8439,
+          "name": "Aftershock"
+        },
+        "primaryPerks": [
+          {
+            "id": 8463,
+            "name": "Font of Life"
+          },
+          {
+            "id": 8444,
+            "name": "Second Wind"
+          },
+          {
+            "id": 8242,
+            "name": "Unflinching"
+          }
+        ],
+        "subStyle": {
           "id": 8300,
           "name": "Inspiration"
         },
-        "keystone": {
-          "id": 8360,
-          "name": "Unsealed Spellbook"
-        },
-        "primaryPerks": [
+        "secondaryPerks": [
           {
             "id": 8304,
             "name": "Magical Footwear"
@@ -167,49 +177,31 @@
           {
             "id": 8345,
             "name": "Biscuit Delivery"
-          },
-          {
-            "id": 8347,
-            "name": "Cosmic Insight"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8463,
-            "name": "Font of Life"
-          },
-          {
-            "id": 8242,
-            "name": "Unflinching"
           }
         ],
         "statPerks": [
           {
-            "id": 5008,
-            "name": "Adaptive Force"
+            "id": 5007,
+            "name": "Ability Haste"
           },
           {
             "id": 5008,
             "name": "Adaptive Force"
           },
           {
-            "id": 5001,
-            "name": "Health Scaling"
+            "id": 5011,
+            "name": "Health"
           }
         ],
-        "sampleGames": 5,
-        "games": 1,
-        "confidencePct": 0.2
+        "sampleGames": 3,
+        "games": 2,
+        "confidencePct": 0.6666666666666666
       },
       "position": {
         "role": "UTILITY",
-        "games": 4,
-        "sampleGames": 5,
-        "confidencePct": 0.8
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
       },
       "skillOrder": {
         "order": [
@@ -217,8 +209,8 @@
           "E",
           "W"
         ],
-        "games": 5,
-        "sampleGames": 5,
+        "games": 3,
+        "sampleGames": 3,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -231,7 +223,7 @@
       "id": "Aatrox-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 50995,
+      "totalGames": 22391,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -245,31 +237,31 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 5061
+          "purchaseSamples": 2197
+        },
+        {
+          "itemId": 6698,
+          "name": "Profane Hydra",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 608
         },
         {
           "itemId": 3047,
           "name": "Plated Steelcaps",
           "isBoots": true,
-          "order": 2,
+          "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 28233
+          "purchaseSamples": 12284
         },
         {
           "itemId": 6676,
           "name": "The Collector",
           "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 47
-        },
-        {
-          "itemId": 2512,
-          "name": "Fiendhunter Bolts",
-          "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 9
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 24
         },
         {
           "itemId": 3036,
@@ -277,7 +269,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 707
+          "purchaseSamples": 311
         },
         {
           "itemId": 3031,
@@ -285,311 +277,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 14
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          2512,
-          6676
-        ],
-        "names": [
-          "Fiendhunter Bolts",
-          "The Collector"
-        ],
-        "games": 7,
-        "wins": 3,
-        "winrate": 0.42857142857142855,
-        "score": 774108943.462899
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "keystone": {
-          "id": 9923,
-          "name": "Hail of Blades"
-        },
-        "primaryPerks": [
-          {
-            "id": 8143,
-            "name": "Sudden Impact"
-          },
-          {
-            "id": 8137,
-            "name": "Sixth Sense"
-          },
-          {
-            "id": 8135,
-            "name": "Treasure Hunter"
-          }
-        ],
-        "subStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "secondaryPerks": [
-          {
-            "id": 9104,
-            "name": "Legend: Alacrity"
-          },
-          {
-            "id": 9111,
-            "name": "Triumph"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 7,
-        "games": 2,
-        "confidencePct": 0.2857142857142857
-      },
-      "position": {
-        "role": "JUNGLE",
-        "games": 4,
-        "sampleGames": 7,
-        "confidencePct": 0.5714285714285714
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 7,
-        "sampleGames": 7,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 1,
-        "wins": 1,
-        "winrate": 1
-      }
-    },
-    {
-      "id": "Aatrox-3",
-      "buildIndex": 2,
-      "rarityVariant": "normal",
-      "totalGames": 50995,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3179,
-          "name": "Umbral Glaive",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 130
-        },
-        {
-          "itemId": 2520,
-          "name": "Bastionbreaker",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 1240
-        },
-        {
-          "itemId": 3142,
-          "name": "Youmuu's Ghostblade",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 442
-        },
-        {
-          "itemId": 6698,
-          "name": "Profane Hydra",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 1660
-        },
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 5,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 28233
-        },
-        {
-          "itemId": 3814,
-          "name": "Edge of Night",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1301
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3179,
-          3814
-        ],
-        "names": [
-          "Umbral Glaive",
-          "Edge of Night"
-        ],
-        "games": 11,
-        "wins": 7,
-        "winrate": 0.6363636363636364,
-        "score": 350878767.0659375
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8010,
-          "name": "Conqueror"
-        },
-        "primaryPerks": [
-          {
-            "id": 9111,
-            "name": "Triumph"
-          },
-          {
-            "id": 9105,
-            "name": "Legend: Haste"
-          },
-          {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "subStyle": {
-          "id": 8300,
-          "name": "Inspiration"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8321,
-            "name": "Cash Back"
-          },
-          {
-            "id": 8313,
-            "name": "Triple Tonic"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 11,
-        "games": 4,
-        "confidencePct": 0.36363636363636365
-      },
-      "position": {
-        "role": "UTILITY",
-        "games": 5,
-        "sampleGames": 11,
-        "confidencePct": 0.45454545454545453
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 11,
-        "sampleGames": 11,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Aatrox-4",
-      "buildIndex": 3,
-      "rarityVariant": "normal",
-      "totalGames": 50995,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6698,
-          "name": "Profane Hydra",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 1660
-        },
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 28233
-        },
-        {
-          "itemId": 6676,
-          "name": "The Collector",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 47
-        },
-        {
-          "itemId": 3814,
-          "name": "Edge of Night",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1301
-        },
-        {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 707
-        },
-        {
-          "itemId": 3031,
-          "name": "Infinity Edge",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 14
+          "purchaseSamples": 6
         }
       ],
       "seedPair": {
@@ -601,10 +289,10 @@
           "The Collector",
           "Profane Hydra"
         ],
-        "games": 12,
-        "wins": 7,
-        "winrate": 0.5833333333333334,
-        "score": 260429651.75715417
+        "games": 5,
+        "wins": 3,
+        "winrate": 0.6,
+        "score": 116086047.14045067
       },
       "runes": {
         "primaryStyle": {
@@ -635,8 +323,8 @@
         },
         "secondaryPerks": [
           {
-            "id": 8444,
-            "name": "Second Wind"
+            "id": 8473,
+            "name": "Bone Plating"
           },
           {
             "id": 8453,
@@ -657,15 +345,15 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 12,
-        "games": 5,
-        "confidencePct": 0.4166666666666667
+        "sampleGames": 5,
+        "games": 4,
+        "confidencePct": 0.8
       },
       "position": {
         "role": "MIDDLE",
-        "games": 10,
-        "sampleGames": 12,
-        "confidencePct": 0.8333333333333334
+        "games": 4,
+        "sampleGames": 5,
+        "confidencePct": 0.8
       },
       "skillOrder": {
         "order": [
@@ -673,8 +361,8 @@
           "E",
           "W"
         ],
-        "games": 12,
-        "sampleGames": 12,
+        "games": 5,
+        "sampleGames": 5,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -684,10 +372,162 @@
       }
     },
     {
-      "id": "Aatrox-5",
-      "buildIndex": 4,
+      "id": "Aatrox-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 50995,
+      "totalGames": 22391,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3142,
+          "name": "Youmuu's Ghostblade",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 186
+        },
+        {
+          "itemId": 2520,
+          "name": "Bastionbreaker",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 499
+        },
+        {
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 12284
+        },
+        {
+          "itemId": 3814,
+          "name": "Edge of Night",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 547
+        },
+        {
+          "itemId": 3036,
+          "name": "Lord Dominik's Regards",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 311
+        },
+        {
+          "itemId": 3026,
+          "name": "Guardian Angel",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 424
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3142,
+          3814
+        ],
+        "names": [
+          "Youmuu's Ghostblade",
+          "Edge of Night"
+        ],
+        "games": 47,
+        "wins": 29,
+        "winrate": 0.6170212765957447,
+        "score": 92284733.97673316
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8230,
+          "name": "Stormraider's Surge"
+        },
+        "primaryPerks": [
+          {
+            "id": 8275,
+            "name": "Nimbus Cloak"
+          },
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          },
+          {
+            "id": 8232,
+            "name": "Waterwalking"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8347,
+            "name": "Cosmic Insight"
+          },
+          {
+            "id": 8304,
+            "name": "Magical Footwear"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 47,
+        "games": 13,
+        "confidencePct": 0.2765957446808511
+      },
+      "position": {
+        "role": "JUNGLE",
+        "games": 31,
+        "sampleGames": 47,
+        "confidencePct": 0.6595744680851063
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 47,
+        "sampleGames": 47,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Aatrox-4",
+      "buildIndex": 3,
+      "rarityVariant": "normal",
+      "totalGames": 22391,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -701,7 +541,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 5061
+          "purchaseSamples": 2197
         },
         {
           "itemId": 3047,
@@ -709,54 +549,54 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 28233
+          "purchaseSamples": 12284
         },
         {
-          "itemId": 2502,
-          "name": "Unending Despair",
+          "itemId": 6694,
+          "name": "Serylda's Grudge",
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 17
+          "purchaseSamples": 1176
         },
         {
-          "itemId": 4401,
-          "name": "Force of Nature",
+          "itemId": 3156,
+          "name": "Maw of Malmortius",
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 85
+          "purchaseSamples": 2474
+        },
+        {
+          "itemId": 2504,
+          "name": "Kaenic Rookern",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 38
         },
         {
           "itemId": 3065,
           "name": "Spirit Visage",
           "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 793
-        },
-        {
-          "itemId": 3143,
-          "name": "Randuin's Omen",
-          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 583
+          "purchaseSamples": 381
         }
       ],
       "seedPair": {
         "itemIds": [
-          2502,
+          2504,
           3065
         ],
         "names": [
-          "Unending Despair",
+          "Kaenic Rookern",
           "Spirit Visage"
         ],
-        "games": 5,
-        "wins": 4,
-        "winrate": 0.8,
-        "score": 113619748.41146818
+        "games": 6,
+        "wins": 5,
+        "winrate": 0.8333333333333334,
+        "score": 59912382.072947
       },
       "runes": {
         "primaryStyle": {
@@ -787,8 +627,8 @@
         },
         "secondaryPerks": [
           {
-            "id": 8304,
-            "name": "Magical Footwear"
+            "id": 8321,
+            "name": "Cash Back"
           },
           {
             "id": 8347,
@@ -809,14 +649,166 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 5,
+        "sampleGames": 6,
         "games": 3,
-        "confidencePct": 0.6
+        "confidencePct": 0.5
       },
       "position": {
         "role": "JUNGLE",
-        "games": 5,
-        "sampleGames": 5,
+        "games": 3,
+        "sampleGames": 6,
+        "confidencePct": 0.5
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 6,
+        "sampleGames": 6,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Aatrox-5",
+      "buildIndex": 4,
+      "rarityVariant": "normal",
+      "totalGames": 22391,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6697,
+          "name": "Hubris",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 2197
+        },
+        {
+          "itemId": 3071,
+          "name": "Black Cleaver",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 4566
+        },
+        {
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 12284
+        },
+        {
+          "itemId": 6610,
+          "name": "Sundered Sky",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 7786
+        },
+        {
+          "itemId": 2502,
+          "name": "Unending Despair",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 14
+        },
+        {
+          "itemId": 3065,
+          "name": "Spirit Visage",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 381
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          2502,
+          3065
+        ],
+        "names": [
+          "Unending Despair",
+          "Spirit Visage"
+        ],
+        "games": 4,
+        "wins": 2,
+        "winrate": 0.5,
+        "score": 39869080.0882262
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8010,
+          "name": "Conqueror"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
+          },
+          {
+            "id": 8299,
+            "name": "Last Stand"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8304,
+            "name": "Magical Footwear"
+          },
+          {
+            "id": 8347,
+            "name": "Cosmic Insight"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 3,
+        "confidencePct": 0.75
+      },
+      "position": {
+        "role": "JUNGLE",
+        "games": 4,
+        "sampleGames": 4,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -837,14 +829,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 50995,
+    "totalGames": 22391,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.49410726541817823,
+    "winrate": 0.48970568531999464,
     "items": [
       {
         "itemId": 6692,
@@ -852,7 +844,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 14812
+        "purchaseSamples": 6379
       },
       {
         "itemId": 3161,
@@ -860,7 +852,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 18707
+        "purchaseSamples": 8450
       },
       {
         "itemId": 3071,
@@ -868,7 +860,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 10510
+        "purchaseSamples": 4566
       },
       {
         "itemId": 3047,
@@ -876,7 +868,7 @@
         "isBoots": true,
         "order": 4,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 28233
+        "purchaseSamples": 12284
       },
       {
         "itemId": 6610,
@@ -884,7 +876,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 17692
+        "purchaseSamples": 7786
       },
       {
         "itemId": 6333,
@@ -892,7 +884,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 17415
+        "purchaseSamples": 7521
       }
     ],
     "runes": {
@@ -946,15 +938,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 50995,
-      "games": 12868,
-      "confidencePct": 0.2523384645553486
+      "sampleGames": 22391,
+      "games": 5747,
+      "confidencePct": 0.256665624581305
     },
     "position": {
       "role": "TOP",
-      "games": 40370,
-      "sampleGames": 50995,
-      "confidencePct": 0.7916462398274341
+      "games": 17493,
+      "sampleGames": 22391,
+      "confidencePct": 0.781251395650038
     },
     "skillOrder": {
       "order": [
@@ -962,9 +954,9 @@
         "E",
         "W"
       ],
-      "games": 49237,
-      "sampleGames": 50371,
-      "confidencePct": 0.9774870461178059
+      "games": 21716,
+      "sampleGames": 22194,
+      "confidencePct": 0.9784626475624043
     }
   }
 }

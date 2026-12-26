@@ -1,22 +1,8 @@
 {
   "championId": "Renekton",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-24T00:39:16.274Z",
+  "generatedAt": "2026-12-26T00:54:46.463Z",
   "corePairs": [
-    {
-      "itemIds": [
-        3153,
-        3179
-      ],
-      "names": [
-        "Blade of The Ruined King",
-        "Umbral Glaive"
-      ],
-      "games": 3,
-      "wins": 3,
-      "winrate": 1,
-      "score": 132655977.91910657
-    },
     {
       "itemIds": [
         3050,
@@ -29,49 +15,63 @@
       "games": 4,
       "wins": 1,
       "winrate": 0.25,
-      "score": 111212511.58659069
+      "score": 108442283.2185107
     },
     {
       "itemIds": [
-        3050,
-        6672
+        2517,
+        3033
       ],
       "names": [
-        "Zeke's Convergence",
-        "Kraken Slayer"
+        "Endless Hunger",
+        "Mortal Reminder"
       ],
-      "games": 4,
+      "games": 3,
       "wins": 3,
-      "winrate": 0.75,
-      "score": 86269550.7508591
+      "winrate": 1,
+      "score": 92066546.47797704
     },
     {
       "itemIds": [
-        2520,
+        6697,
         6699
       ],
       "names": [
-        "Bastionbreaker",
+        "Hubris",
         "Voltaic Cyclosword"
       ],
-      "games": 58,
-      "wins": 28,
-      "winrate": 0.4827586206896552,
-      "score": 43265838.58217247
+      "games": 4,
+      "wins": 1,
+      "winrate": 0.25,
+      "score": 73221113.61356378
     },
     {
       "itemIds": [
-        2520,
+        2517,
+        6610
+      ],
+      "names": [
+        "Endless Hunger",
+        "Sundered Sky"
+      ],
+      "games": 3,
+      "wins": 2,
+      "winrate": 0.6666666666666666,
+      "score": 68200325.2103848
+    },
+    {
+      "itemIds": [
+        6697,
         6698
       ],
       "names": [
-        "Bastionbreaker",
+        "Hubris",
         "Profane Hydra"
       ],
-      "games": 75,
-      "wins": 48,
-      "winrate": 0.64,
-      "score": 42473368.434947945
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 38009999.8597764
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Renekton-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 47917,
+      "totalGames": 21017,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -88,28 +88,332 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 3153,
-          "name": "Blade of The Ruined King",
-          "isBoots": false,
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 1053
+          "purchaseSamples": 13087
+        },
+        {
+          "itemId": 3050,
+          "name": "Zeke's Convergence",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 1181
         },
         {
           "itemId": 3179,
           "name": "Umbral Glaive",
           "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 13
+        },
+        {
+          "itemId": 3143,
+          "name": "Randuin's Omen",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 551
+        },
+        {
+          "itemId": 3075,
+          "name": "Thornmail",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 130
+        },
+        {
+          "itemId": 3026,
+          "name": "Guardian Angel",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 921
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3050,
+          3179
+        ],
+        "names": [
+          "Zeke's Convergence",
+          "Umbral Glaive"
+        ],
+        "games": 4,
+        "wins": 1,
+        "winrate": 0.25,
+        "score": 108442283.2185107
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8005,
+          "name": "Press the Attack"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8473,
+            "name": "Bone Plating"
+          },
+          {
+            "id": 8242,
+            "name": "Unflinching"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 2,
+        "confidencePct": 0.5
+      },
+      "position": {
+        "role": "UTILITY",
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "W",
+          "E",
+          "Q"
+        ],
+        "games": 3,
+        "sampleGames": 4,
+        "confidencePct": 0.75
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Renekton-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 21017,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6698,
+          "name": "Profane Hydra",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 299
+        },
+        {
+          "itemId": 3047,
+          "name": "Plated Steelcaps",
+          "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 33
+          "purchaseSamples": 13087
+        },
+        {
+          "itemId": 2520,
+          "name": "Bastionbreaker",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 76
+        },
+        {
+          "itemId": 6699,
+          "name": "Voltaic Cyclosword",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 125
+        },
+        {
+          "itemId": 2517,
+          "name": "Endless Hunger",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 319
+        },
+        {
+          "itemId": 3033,
+          "name": "Mortal Reminder",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 48
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          2517,
+          3033
+        ],
+        "names": [
+          "Endless Hunger",
+          "Mortal Reminder"
+        ],
+        "games": 3,
+        "wins": 3,
+        "winrate": 1,
+        "score": 92066546.47797704
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8010,
+          "name": "Conqueror"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9105,
+            "name": "Legend: Haste"
+          },
+          {
+            "id": 8299,
+            "name": "Last Stand"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8453,
+            "name": "Revitalize"
+          },
+          {
+            "id": 8444,
+            "name": "Second Wind"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
+      },
+      "position": {
+        "role": "MIDDLE",
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Renekton-3",
+      "buildIndex": 2,
+      "rarityVariant": "normal",
+      "totalGames": 21017,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6697,
+          "name": "Hubris",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 38
         },
         {
           "itemId": 6698,
           "name": "Profane Hydra",
           "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 299
+        },
+        {
+          "itemId": 3142,
+          "name": "Youmuu's Ghostblade",
+          "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 644
+          "purchaseSamples": 121
         },
         {
           "itemId": 3047,
@@ -117,38 +421,38 @@
           "isBoots": true,
           "order": 4,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 29661
+          "purchaseSamples": 13087
         },
         {
-          "itemId": 3050,
-          "name": "Zeke's Convergence",
+          "itemId": 6699,
+          "name": "Voltaic Cyclosword",
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 2625
+          "purchaseSamples": 125
         },
         {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
+          "itemId": 2520,
+          "name": "Bastionbreaker",
           "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 199
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 76
         }
       ],
       "seedPair": {
         "itemIds": [
-          3153,
-          3179
+          6697,
+          6699
         ],
         "names": [
-          "Blade of The Ruined King",
-          "Umbral Glaive"
+          "Hubris",
+          "Voltaic Cyclosword"
         ],
-        "games": 3,
-        "wins": 3,
-        "winrate": 1,
-        "score": 132655977.91910657
+        "games": 4,
+        "wins": 1,
+        "winrate": 0.25,
+        "score": 73221113.61356378
       },
       "runes": {
         "primaryStyle": {
@@ -179,8 +483,8 @@
         },
         "secondaryPerks": [
           {
-            "id": 8444,
-            "name": "Second Wind"
+            "id": 8473,
+            "name": "Bone Plating"
           },
           {
             "id": 8242,
@@ -201,25 +505,25 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 3,
-        "games": 1,
-        "confidencePct": 0.3333333333333333
+        "sampleGames": 4,
+        "games": 2,
+        "confidencePct": 0.5
       },
       "position": {
         "role": "MIDDLE",
         "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
+        "sampleGames": 4,
+        "confidencePct": 0.5
       },
       "skillOrder": {
         "order": [
-          "W",
           "Q",
-          "E"
+          "E",
+          "W"
         ],
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
+        "games": 3,
+        "sampleGames": 4,
+        "confidencePct": 0.75
       },
       "asWholeSet": {
         "games": 0,
@@ -228,10 +532,10 @@
       }
     },
     {
-      "id": "Renekton-2",
-      "buildIndex": 1,
+      "id": "Renekton-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 47917,
+      "totalGames": 21017,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -240,67 +544,67 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 6672,
-          "name": "Kraken Slayer",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 10
-        },
-        {
-          "itemId": 3302,
-          "name": "Terminus",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 89
-        },
-        {
-          "itemId": 3153,
-          "name": "Blade of The Ruined King",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 1053
-        },
-        {
           "itemId": 3047,
           "name": "Plated Steelcaps",
           "isBoots": true,
-          "order": 4,
+          "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 29661
+          "purchaseSamples": 13087
+        },
+        {
+          "itemId": 6610,
+          "name": "Sundered Sky",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 40
+        },
+        {
+          "itemId": 3156,
+          "name": "Maw of Malmortius",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 1679
         },
         {
           "itemId": 3050,
           "name": "Zeke's Convergence",
           "isBoots": false,
-          "order": 5,
+          "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 2625
+          "purchaseSamples": 1181
         },
         {
           "itemId": 2517,
           "name": "Endless Hunger",
           "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 319
+        },
+        {
+          "itemId": 3143,
+          "name": "Randuin's Omen",
+          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 673
+          "purchaseSamples": 551
         }
       ],
       "seedPair": {
         "itemIds": [
-          3050,
-          6672
+          2517,
+          6610
         ],
         "names": [
-          "Zeke's Convergence",
-          "Kraken Slayer"
+          "Endless Hunger",
+          "Sundered Sky"
         ],
-        "games": 4,
-        "wins": 3,
-        "winrate": 0.75,
-        "score": 86269550.7508591
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 68200325.2103848
       },
       "runes": {
         "primaryStyle": {
@@ -331,189 +635,37 @@
         },
         "secondaryPerks": [
           {
-            "id": 8242,
-            "name": "Unflinching"
-          },
-          {
             "id": 8473,
             "name": "Bone Plating"
+          },
+          {
+            "id": 8242,
+            "name": "Unflinching"
           }
         ],
         "statPerks": [
           {
-            "id": 5008,
-            "name": "Adaptive Force"
+            "id": 5005,
+            "name": "Attack Speed"
           },
           {
             "id": 5008,
             "name": "Adaptive Force"
           },
           {
-            "id": 5011,
-            "name": "Health"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 4,
+        "sampleGames": 3,
         "games": 2,
-        "confidencePct": 0.5
+        "confidencePct": 0.6666666666666666
       },
       "position": {
         "role": "MIDDLE",
         "games": 2,
-        "sampleGames": 4,
-        "confidencePct": 0.5
-      },
-      "skillOrder": {
-        "order": [
-          "W",
-          "E",
-          "Q"
-        ],
-        "games": 1,
-        "sampleGames": 4,
-        "confidencePct": 0.25
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Renekton-3",
-      "buildIndex": 2,
-      "rarityVariant": "normal",
-      "totalGames": 47917,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6698,
-          "name": "Profane Hydra",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 644
-        },
-        {
-          "itemId": 3142,
-          "name": "Youmuu's Ghostblade",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 232
-        },
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 29661
-        },
-        {
-          "itemId": 2520,
-          "name": "Bastionbreaker",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 179
-        },
-        {
-          "itemId": 6699,
-          "name": "Voltaic Cyclosword",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 305
-        },
-        {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 199
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          2520,
-          6699
-        ],
-        "names": [
-          "Bastionbreaker",
-          "Voltaic Cyclosword"
-        ],
-        "games": 58,
-        "wins": 28,
-        "winrate": 0.4827586206896552,
-        "score": 43265838.58217247
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8005,
-          "name": "Press the Attack"
-        },
-        "primaryPerks": [
-          {
-            "id": 9111,
-            "name": "Triumph"
-          },
-          {
-            "id": 9104,
-            "name": "Legend: Alacrity"
-          },
-          {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8473,
-            "name": "Bone Plating"
-          },
-          {
-            "id": 8242,
-            "name": "Unflinching"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 58,
-        "games": 13,
-        "confidencePct": 0.22413793103448276
-      },
-      "position": {
-        "role": "TOP",
-        "games": 49,
-        "sampleGames": 58,
-        "confidencePct": 0.8448275862068966
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
       },
       "skillOrder": {
         "order": [
@@ -521,161 +673,9 @@
           "E",
           "W"
         ],
-        "games": 35,
-        "sampleGames": 54,
-        "confidencePct": 0.6481481481481481
-      },
-      "asWholeSet": {
-        "games": 1,
-        "wins": 0,
-        "winrate": 0
-      }
-    },
-    {
-      "id": "Renekton-4",
-      "buildIndex": 3,
-      "rarityVariant": "normal",
-      "totalGames": 47917,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6698,
-          "name": "Profane Hydra",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 644
-        },
-        {
-          "itemId": 3047,
-          "name": "Plated Steelcaps",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 29661
-        },
-        {
-          "itemId": 2520,
-          "name": "Bastionbreaker",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 179
-        },
-        {
-          "itemId": 6699,
-          "name": "Voltaic Cyclosword",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 305
-        },
-        {
-          "itemId": 3033,
-          "name": "Mortal Reminder",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 97
-        },
-        {
-          "itemId": 6676,
-          "name": "The Collector",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 18
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3033,
-          6676
-        ],
-        "names": [
-          "Mortal Reminder",
-          "The Collector"
-        ],
-        "games": 3,
-        "wins": 3,
-        "winrate": 1,
-        "score": 33749931.064545706
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8005,
-          "name": "Press the Attack"
-        },
-        "primaryPerks": [
-          {
-            "id": 9111,
-            "name": "Triumph"
-          },
-          {
-            "id": 9104,
-            "name": "Legend: Alacrity"
-          },
-          {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8453,
-            "name": "Revitalize"
-          },
-          {
-            "id": 8444,
-            "name": "Second Wind"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 3,
-        "games": 1,
-        "confidencePct": 0.3333333333333333
-      },
-      "position": {
-        "role": "TOP",
         "games": 3,
         "sampleGames": 3,
         "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 1,
-        "sampleGames": 3,
-        "confidencePct": 0.3333333333333333
       },
       "asWholeSet": {
         "games": 0,
@@ -687,7 +687,7 @@
       "id": "Renekton-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 47917,
+      "totalGames": 21017,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -701,7 +701,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 87
+          "purchaseSamples": 38
         },
         {
           "itemId": 3142,
@@ -709,39 +709,39 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 232
+          "purchaseSamples": 121
+        },
+        {
+          "itemId": 6698,
+          "name": "Profane Hydra",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 299
         },
         {
           "itemId": 3047,
           "name": "Plated Steelcaps",
           "isBoots": true,
-          "order": 3,
+          "order": 4,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 29661
+          "purchaseSamples": 13087
         },
         {
           "itemId": 6699,
           "name": "Voltaic Cyclosword",
           "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 305
-        },
-        {
-          "itemId": 2520,
-          "name": "Bastionbreaker",
-          "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 179
+          "purchaseSamples": 125
         },
         {
-          "itemId": 6694,
-          "name": "Serylda's Grudge",
+          "itemId": 3036,
+          "name": "Lord Dominik's Regards",
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 106
+          "purchaseSamples": 110
         }
       ],
       "seedPair": {
@@ -753,10 +753,10 @@
           "Trinity Force",
           "Youmuu's Ghostblade"
         ],
-        "games": 28,
-        "wins": 10,
-        "winrate": 0.35714285714285715,
-        "score": 28897602.118382208
+        "games": 20,
+        "wins": 8,
+        "winrate": 0.4,
+        "score": 21079984.529926114
       },
       "runes": {
         "primaryStyle": {
@@ -809,15 +809,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 28,
+        "sampleGames": 20,
         "games": 7,
-        "confidencePct": 0.25
+        "confidencePct": 0.35
       },
       "position": {
         "role": "TOP",
-        "games": 26,
-        "sampleGames": 28,
-        "confidencePct": 0.9285714285714286
+        "games": 20,
+        "sampleGames": 20,
+        "confidencePct": 1
       },
       "skillOrder": {
         "order": [
@@ -825,9 +825,9 @@
           "W",
           "E"
         ],
-        "games": 13,
-        "sampleGames": 28,
-        "confidencePct": 0.4642857142857143
+        "games": 12,
+        "sampleGames": 20,
+        "confidencePct": 0.6
       },
       "asWholeSet": {
         "games": 0,
@@ -837,14 +837,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 47917,
+    "totalGames": 21017,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.4912244088736774,
+    "winrate": 0.49103107008612074,
     "items": [
       {
         "itemId": 6692,
@@ -852,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 28416
+        "purchaseSamples": 12384
       },
       {
         "itemId": 3047,
@@ -860,7 +860,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 29661
+        "purchaseSamples": 13087
       },
       {
         "itemId": 3071,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 29142
+        "purchaseSamples": 12923
       },
       {
         "itemId": 3161,
@@ -876,7 +876,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 7680
+        "purchaseSamples": 3323
       },
       {
         "itemId": 6333,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 15049
+        "purchaseSamples": 6583
       },
       {
         "itemId": 3053,
@@ -892,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 11949
+        "purchaseSamples": 5119
       }
     ],
     "runes": {
@@ -946,15 +946,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 47917,
-      "games": 13808,
-      "confidencePct": 0.2881649518959868
+      "sampleGames": 21017,
+      "games": 5951,
+      "confidencePct": 0.2831517343103202
     },
     "position": {
       "role": "TOP",
-      "games": 45453,
-      "sampleGames": 47917,
-      "confidencePct": 0.9485777490243547
+      "games": 19867,
+      "sampleGames": 21017,
+      "confidencePct": 0.9452823904458295
     },
     "skillOrder": {
       "order": [
@@ -962,9 +962,9 @@
         "E",
         "W"
       ],
-      "games": 38866,
-      "sampleGames": 47233,
-      "confidencePct": 0.8228569008955603
+      "games": 17104,
+      "sampleGames": 20761,
+      "confidencePct": 0.8238524155869178
     }
   }
 }
