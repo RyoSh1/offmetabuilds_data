@@ -1,7 +1,7 @@
 {
   "championId": "Jinx",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-26T00:54:46.463Z",
+  "generatedAt": "2026-12-27T23:21:33.773Z",
   "corePairs": [
     {
       "itemIds": [
@@ -12,10 +12,10 @@
         "Gunmetal Greaves",
         "Kraken Slayer"
       ],
-      "games": 4,
-      "wins": 1,
-      "winrate": 0.25,
-      "score": 59383801.56568883
+      "games": 6,
+      "wins": 3,
+      "winrate": 0.5,
+      "score": 175825265.63948643
     },
     {
       "itemIds": [
@@ -26,10 +26,24 @@
         "Yun Tal Wildarrows",
         "Gunmetal Greaves"
       ],
-      "games": 8,
-      "wins": 2,
-      "winrate": 0.25,
-      "score": 14621079.845094517
+      "games": 9,
+      "wins": 3,
+      "winrate": 0.3333333333333333,
+      "score": 20231577.913277816
+    },
+    {
+      "itemIds": [
+        2517,
+        6676
+      ],
+      "names": [
+        "Endless Hunger",
+        "The Collector"
+      ],
+      "games": 4,
+      "wins": 4,
+      "winrate": 1,
+      "score": 13146008.645768201
     },
     {
       "itemIds": [
@@ -43,21 +57,7 @@
       "games": 11,
       "wins": 5,
       "winrate": 0.45454545454545453,
-      "score": 10507793.285962788
-    },
-    {
-      "itemIds": [
-        3094,
-        3095
-      ],
-      "names": [
-        "Rapid Firecannon",
-        "Stormrazor"
-      ],
-      "games": 32,
-      "wins": 16,
-      "winrate": 0.5,
-      "score": 7329247.793959259
+      "score": 10840166.72137688
     },
     {
       "itemIds": [
@@ -68,10 +68,10 @@
         "Edge of Night",
         "The Collector"
       ],
-      "games": 5,
-      "wins": 4,
-      "winrate": 0.8,
-      "score": 5739264.656333202
+      "games": 7,
+      "wins": 6,
+      "winrate": 0.8571428571428571,
+      "score": 8215532.189369227
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Jinx-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 21850,
+      "totalGames": 25229,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +93,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 1548
+          "purchaseSamples": 1719
         },
         {
           "itemId": 3032,
@@ -101,29 +101,21 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 5069
-        },
-        {
-          "itemId": 6676,
-          "name": "The Collector",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 359
+          "purchaseSamples": 5888
         },
         {
           "itemId": 3006,
           "name": "Berserker's Greaves",
           "isBoots": true,
-          "order": 4,
+          "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 18663
+          "purchaseSamples": 21449
         },
         {
           "itemId": 3172,
           "name": "Gunmetal Greaves",
           "isBoots": false,
-          "order": 5,
+          "order": 4,
           "medianPurchaseOrder": 3,
           "purchaseSamples": 1
         },
@@ -131,9 +123,17 @@
           "itemId": 3046,
           "name": "Phantom Dancer",
           "isBoots": false,
-          "order": 6,
+          "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 3136
+          "purchaseSamples": 3524
+        },
+        {
+          "itemId": 3036,
+          "name": "Lord Dominik's Regards",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 9108
         }
       ],
       "seedPair": {
@@ -145,10 +145,10 @@
           "Gunmetal Greaves",
           "Kraken Slayer"
         ],
-        "games": 4,
-        "wins": 1,
-        "winrate": 0.25,
-        "score": 59383801.56568883
+        "games": 6,
+        "wins": 3,
+        "winrate": 0.5,
+        "score": 175825265.63948643
       },
       "runes": {
         "primaryStyle": {
@@ -201,12 +201,164 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 4,
+        "sampleGames": 6,
         "games": 1,
-        "confidencePct": 0.25
+        "confidencePct": 0.16666666666666666
       },
       "position": {
         "role": "MIDDLE",
+        "games": 6,
+        "sampleGames": 6,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 5,
+        "sampleGames": 6,
+        "confidencePct": 0.8333333333333334
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Jinx-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 25229,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6676,
+          "name": "The Collector",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 423
+        },
+        {
+          "itemId": 3006,
+          "name": "Berserker's Greaves",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 21449
+        },
+        {
+          "itemId": 3046,
+          "name": "Phantom Dancer",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 3524
+        },
+        {
+          "itemId": 3033,
+          "name": "Mortal Reminder",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 1987
+        },
+        {
+          "itemId": 2517,
+          "name": "Endless Hunger",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 5
+        },
+        {
+          "itemId": 3072,
+          "name": "Bloodthirster",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 1255
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          2517,
+          6676
+        ],
+        "names": [
+          "Endless Hunger",
+          "The Collector"
+        ],
+        "games": 4,
+        "wins": 4,
+        "winrate": 1,
+        "score": 13146008.645768201
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8008,
+          "name": "Lethal Tempo"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9103,
+            "name": "Legend: Bloodline"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8321,
+            "name": "Cash Back"
+          },
+          {
+            "id": 8347,
+            "name": "Cosmic Insight"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 3,
+        "confidencePct": 0.75
+      },
+      "position": {
+        "role": "BOTTOM",
         "games": 4,
         "sampleGames": 4,
         "confidencePct": 1
@@ -228,10 +380,10 @@
       }
     },
     {
-      "id": "Jinx-2",
-      "buildIndex": 1,
+      "id": "Jinx-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 21850,
+      "totalGames": 25229,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -245,7 +397,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 359
+          "purchaseSamples": 423
         },
         {
           "itemId": 6697,
@@ -261,7 +413,7 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 18663
+          "purchaseSamples": 21449
         },
         {
           "itemId": 3094,
@@ -269,7 +421,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 251
+          "purchaseSamples": 286
         },
         {
           "itemId": 3033,
@@ -277,7 +429,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 1716
+          "purchaseSamples": 1987
         },
         {
           "itemId": 3139,
@@ -285,7 +437,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 456
+          "purchaseSamples": 523
         }
       ],
       "seedPair": {
@@ -300,7 +452,7 @@
         "games": 11,
         "wins": 5,
         "winrate": 0.45454545454545453,
-        "score": 10507793.285962788
+        "score": 10840166.72137688
       },
       "runes": {
         "primaryStyle": {
@@ -380,10 +532,162 @@
       }
     },
     {
-      "id": "Jinx-3",
-      "buildIndex": 2,
+      "id": "Jinx-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 21850,
+      "totalGames": 25229,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6676,
+          "name": "The Collector",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 423
+        },
+        {
+          "itemId": 3006,
+          "name": "Berserker's Greaves",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 21449
+        },
+        {
+          "itemId": 3814,
+          "name": "Edge of Night",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 33
+        },
+        {
+          "itemId": 3072,
+          "name": "Bloodthirster",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 1255
+        },
+        {
+          "itemId": 3026,
+          "name": "Guardian Angel",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 2111
+        },
+        {
+          "itemId": 3139,
+          "name": "Mercurial Scimitar",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 523
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3814,
+          6676
+        ],
+        "names": [
+          "Edge of Night",
+          "The Collector"
+        ],
+        "games": 7,
+        "wins": 6,
+        "winrate": 0.8571428571428571,
+        "score": 8215532.189369227
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8008,
+          "name": "Lethal Tempo"
+        },
+        "primaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 9103,
+            "name": "Legend: Bloodline"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8347,
+            "name": "Cosmic Insight"
+          },
+          {
+            "id": 8321,
+            "name": "Cash Back"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 7,
+        "games": 3,
+        "confidencePct": 0.42857142857142855
+      },
+      "position": {
+        "role": "BOTTOM",
+        "games": 7,
+        "sampleGames": 7,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 6,
+        "sampleGames": 6,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Jinx-5",
+      "buildIndex": 4,
+      "rarityVariant": "normal",
+      "totalGames": 25229,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -397,7 +701,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 271
+          "purchaseSamples": 321
         },
         {
           "itemId": 3006,
@@ -405,7 +709,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 18663
+          "purchaseSamples": 21449
         },
         {
           "itemId": 3094,
@@ -413,7 +717,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 251
+          "purchaseSamples": 286
         },
         {
           "itemId": 3072,
@@ -421,7 +725,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 1075
+          "purchaseSamples": 1255
         },
         {
           "itemId": 3026,
@@ -429,7 +733,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 1863
+          "purchaseSamples": 2111
         },
         {
           "itemId": 3139,
@@ -437,7 +741,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 456
+          "purchaseSamples": 523
         }
       ],
       "seedPair": {
@@ -449,10 +753,10 @@
           "Rapid Firecannon",
           "Stormrazor"
         ],
-        "games": 32,
-        "wins": 16,
+        "games": 34,
+        "wins": 17,
         "winrate": 0.5,
-        "score": 7329247.793959259
+        "score": 7638842.463520575
       },
       "runes": {
         "primaryStyle": {
@@ -505,14 +809,14 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 32,
-        "games": 11,
-        "confidencePct": 0.34375
+        "sampleGames": 34,
+        "games": 12,
+        "confidencePct": 0.35294117647058826
       },
       "position": {
         "role": "BOTTOM",
-        "games": 32,
-        "sampleGames": 32,
+        "games": 34,
+        "sampleGames": 34,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -521,322 +825,26 @@
           "W",
           "E"
         ],
-        "games": 32,
-        "sampleGames": 32,
+        "games": 34,
+        "sampleGames": 34,
         "confidencePct": 1
       },
       "asWholeSet": {
         "games": 0,
         "wins": 0,
         "winrate": null
-      }
-    },
-    {
-      "id": "Jinx-4",
-      "buildIndex": 3,
-      "rarityVariant": "normal",
-      "totalGames": 21850,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6676,
-          "name": "The Collector",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 359
-        },
-        {
-          "itemId": 3006,
-          "name": "Berserker's Greaves",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 18663
-        },
-        {
-          "itemId": 3814,
-          "name": "Edge of Night",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 30
-        },
-        {
-          "itemId": 3072,
-          "name": "Bloodthirster",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 1075
-        },
-        {
-          "itemId": 3026,
-          "name": "Guardian Angel",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 1863
-        },
-        {
-          "itemId": 3139,
-          "name": "Mercurial Scimitar",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 456
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3814,
-          6676
-        ],
-        "names": [
-          "Edge of Night",
-          "The Collector"
-        ],
-        "games": 5,
-        "wins": 4,
-        "winrate": 0.8,
-        "score": 5739264.656333202
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8008,
-          "name": "Lethal Tempo"
-        },
-        "primaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 9103,
-            "name": "Legend: Bloodline"
-          },
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          }
-        ],
-        "subStyle": {
-          "id": 8300,
-          "name": "Inspiration"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8347,
-            "name": "Cosmic Insight"
-          },
-          {
-            "id": 8321,
-            "name": "Cash Back"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 5,
-        "games": 3,
-        "confidencePct": 0.6
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 5,
-        "sampleGames": 5,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 5,
-        "sampleGames": 5,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Jinx-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 21850,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6676,
-          "name": "The Collector",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 359
-        },
-        {
-          "itemId": 3032,
-          "name": "Yun Tal Wildarrows",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 5069
-        },
-        {
-          "itemId": 3006,
-          "name": "Berserker's Greaves",
-          "isBoots": true,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 18663
-        },
-        {
-          "itemId": 6696,
-          "name": "Axiom Arc",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 2.5,
-          "purchaseSamples": 4
-        },
-        {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 7931
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          6676,
-          6696
-        ],
-        "names": [
-          "The Collector",
-          "Axiom Arc"
-        ],
-        "games": 3,
-        "wins": 1,
-        "winrate": 0.3333333333333333,
-        "score": 3948398.124064365
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8008,
-          "name": "Lethal Tempo"
-        },
-        "primaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 9103,
-            "name": "Legend: Bloodline"
-          },
-          {
-            "id": 8014,
-            "name": "Coup de Grace"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8233,
-            "name": "Absolute Focus"
-          },
-          {
-            "id": 8236,
-            "name": "Gathering Storm"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 3,
-        "games": 2,
-        "confidencePct": 0.6666666666666666
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 1,
-        "wins": 0,
-        "winrate": 0
       }
     }
   ],
   "metaBuild": {
-    "totalGames": 21850,
+    "totalGames": 25229,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5091533180778032,
+    "winrate": 0.5086606682785683,
     "items": [
       {
         "itemId": 2523,
@@ -844,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 14849
+        "purchaseSamples": 16996
       },
       {
         "itemId": 3032,
@@ -852,7 +860,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 5069
+        "purchaseSamples": 5888
       },
       {
         "itemId": 3006,
@@ -860,7 +868,7 @@
         "isBoots": true,
         "order": 3,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 18663
+        "purchaseSamples": 21449
       },
       {
         "itemId": 3085,
@@ -868,7 +876,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 14935
+        "purchaseSamples": 17202
       },
       {
         "itemId": 3031,
@@ -876,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 13387
+        "purchaseSamples": 15411
       },
       {
         "itemId": 3036,
@@ -884,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 5,
-        "purchaseSamples": 7931
+        "purchaseSamples": 9108
       }
     ],
     "runes": {
@@ -926,8 +934,8 @@
       ],
       "statPerks": [
         {
-          "id": 5005,
-          "name": "Attack Speed"
+          "id": 5008,
+          "name": "Adaptive Force"
         },
         {
           "id": 5008,
@@ -938,15 +946,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 21850,
-      "games": 6820,
-      "confidencePct": 0.31212814645308923
+      "sampleGames": 25229,
+      "games": 7936,
+      "confidencePct": 0.31455864283166196
     },
     "position": {
       "role": "BOTTOM",
-      "games": 21811,
-      "sampleGames": 21850,
-      "confidencePct": 0.9982151029748284
+      "games": 25180,
+      "sampleGames": 25229,
+      "confidencePct": 0.9980577906377581
     },
     "skillOrder": {
       "order": [
@@ -954,9 +962,9 @@
         "W",
         "E"
       ],
-      "games": 21672,
-      "sampleGames": 21711,
-      "confidencePct": 0.9982036755561697
+      "games": 24865,
+      "sampleGames": 24912,
+      "confidencePct": 0.9981133590237636
     }
   }
 }

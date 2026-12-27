@@ -1,8 +1,36 @@
 {
   "championId": "Sivir",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-26T00:54:46.463Z",
+  "generatedAt": "2026-12-27T23:21:33.773Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3042,
+        6694
+      ],
+      "names": [
+        "Muramana",
+        "Serylda's Grudge"
+      ],
+      "games": 3,
+      "wins": 2,
+      "winrate": 0.6666666666666666,
+      "score": 2427543987.8663073
+    },
+    {
+      "itemIds": [
+        6694,
+        6699
+      ],
+      "names": [
+        "Serylda's Grudge",
+        "Voltaic Cyclosword"
+      ],
+      "games": 3,
+      "wins": 1,
+      "winrate": 0.3333333333333333,
+      "score": 1379821758.798099
+    },
     {
       "itemIds": [
         3172,
@@ -15,7 +43,7 @@
       "games": 5,
       "wins": 3,
       "winrate": 0.6,
-      "score": 81677877.46824808
+      "score": 90520857.93882765
     },
     {
       "itemIds": [
@@ -26,24 +54,10 @@
         "Gunmetal Greaves",
         "Essence Reaver"
       ],
-      "games": 44,
+      "games": 46,
       "wins": 20,
-      "winrate": 0.45454545454545453,
-      "score": 25511850.975070607
-    },
-    {
-      "itemIds": [
-        3072,
-        3172
-      ],
-      "names": [
-        "Bloodthirster",
-        "Gunmetal Greaves"
-      ],
-      "games": 7,
-      "wins": 2,
-      "winrate": 0.2857142857142857,
-      "score": 14064937.537360862
+      "winrate": 0.43478260869565216,
+      "score": 28360448.285703663
     },
     {
       "itemIds": [
@@ -54,24 +68,10 @@
         "Mortal Reminder",
         "Gunmetal Greaves"
       ],
-      "games": 11,
-      "wins": 6,
-      "winrate": 0.5454545454545454,
-      "score": 12575082.853166534
-    },
-    {
-      "itemIds": [
-        3036,
-        3172
-      ],
-      "names": [
-        "Lord Dominik's Regards",
-        "Gunmetal Greaves"
-      ],
-      "games": 33,
-      "wins": 18,
-      "winrate": 0.5454545454545454,
-      "score": 6068823.226760366
+      "games": 13,
+      "wins": 7,
+      "winrate": 0.5384615384615384,
+      "score": 15889190.9305298
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Sivir-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 15435,
+      "totalGames": 17840,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +93,151 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 322
+          "purchaseSamples": 352
+        },
+        {
+          "itemId": 3168,
+          "name": "Immortal Path",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 1
+        },
+        {
+          "itemId": 6699,
+          "name": "Voltaic Cyclosword",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 6694,
+          "name": "Serylda's Grudge",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 11
+        },
+        {
+          "itemId": 3042,
+          "name": "Muramana",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3042,
+          6694
+        ],
+        "names": [
+          "Muramana",
+          "Serylda's Grudge"
+        ],
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 2427543987.8663073
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "keystone": {
+          "id": 8128,
+          "name": "Dark Harvest"
+        },
+        "primaryPerks": [
+          {
+            "id": 8126,
+            "name": "Cheap Shot"
+          },
+          {
+            "id": 8141,
+            "name": "Deep Ward"
+          },
+          {
+            "id": 8106,
+            "name": "Ultimate Hunter"
+          }
+        ],
+        "subStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8233,
+            "name": "Absolute Focus"
+          },
+          {
+            "id": 8236,
+            "name": "Gathering Storm"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
+      },
+      "position": {
+        "role": "MIDDLE",
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
+      "asWholeSet": {
+        "games": 1,
+        "wins": 1,
+        "winrate": 1
+      }
+    },
+    {
+      "id": "Sivir-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 17840,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 6676,
+          "name": "The Collector",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 352
         },
         {
           "itemId": 3508,
@@ -101,7 +245,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 3055
+          "purchaseSamples": 3433
         },
         {
           "itemId": 3172,
@@ -125,7 +269,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 2418
+          "purchaseSamples": 2744
         },
         {
           "itemId": 3072,
@@ -133,7 +277,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 1126
+          "purchaseSamples": 1303
         }
       ],
       "seedPair": {
@@ -148,7 +292,7 @@
         "games": 5,
         "wins": 3,
         "winrate": 0.6,
-        "score": 81677877.46824808
+        "score": 90520857.93882765
       },
       "runes": {
         "primaryStyle": {
@@ -228,10 +372,162 @@
       }
     },
     {
-      "id": "Sivir-2",
-      "buildIndex": 1,
+      "id": "Sivir-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 15435,
+      "totalGames": 17840,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 2523,
+          "name": "Hexoptics C44",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 381
+        },
+        {
+          "itemId": 3168,
+          "name": "Immortal Path",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 1
+        },
+        {
+          "itemId": 3046,
+          "name": "Phantom Dancer",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 529
+        },
+        {
+          "itemId": 3139,
+          "name": "Mercurial Scimitar",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 203
+        },
+        {
+          "itemId": 3153,
+          "name": "Blade of The Ruined King",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 47
+        },
+        {
+          "itemId": 3072,
+          "name": "Bloodthirster",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 1303
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3139,
+          3153
+        ],
+        "names": [
+          "Mercurial Scimitar",
+          "Blade of The Ruined King"
+        ],
+        "games": 4,
+        "wins": 3,
+        "winrate": 0.75,
+        "score": 3869015.9390530563
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8008,
+          "name": "Lethal Tempo"
+        },
+        "primaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 9103,
+            "name": "Legend: Bloodline"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8321,
+            "name": "Cash Back"
+          },
+          {
+            "id": 8313,
+            "name": "Triple Tonic"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 2,
+        "confidencePct": 0.5
+      },
+      "position": {
+        "role": "BOTTOM",
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Sivir-4",
+      "buildIndex": 3,
+      "rarityVariant": "normal",
+      "totalGames": 17840,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -253,7 +549,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 183
+          "purchaseSamples": 218
         },
         {
           "itemId": 3139,
@@ -261,7 +557,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 175
+          "purchaseSamples": 203
         },
         {
           "itemId": 3072,
@@ -269,7 +565,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 1126
+          "purchaseSamples": 1303
         },
         {
           "itemId": 3026,
@@ -277,7 +573,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 1341
+          "purchaseSamples": 1544
         },
         {
           "itemId": 6665,
@@ -285,7 +581,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 7,
-          "purchaseSamples": 31
+          "purchaseSamples": 34
         }
       ],
       "seedPair": {
@@ -300,7 +596,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 3406435.2828786997
+        "score": 3499482.9462551028
       },
       "runes": {
         "primaryStyle": {
@@ -380,10 +676,10 @@
       }
     },
     {
-      "id": "Sivir-3",
-      "buildIndex": 2,
+      "id": "Sivir-5",
+      "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 15435,
+      "totalGames": 17840,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -392,18 +688,10 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 2523,
-          "name": "Hexoptics C44",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 328
-        },
-        {
           "itemId": 3168,
           "name": "Immortal Path",
           "isBoots": true,
-          "order": 2,
+          "order": 1,
           "medianPurchaseOrder": 2,
           "purchaseSamples": 1
         },
@@ -411,200 +699,56 @@
           "itemId": 3046,
           "name": "Phantom Dancer",
           "isBoots": false,
-          "order": 3,
+          "order": 2,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 454
+          "purchaseSamples": 529
+        },
+        {
+          "itemId": 2504,
+          "name": "Kaenic Rookern",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 44
+        },
+        {
+          "itemId": 3156,
+          "name": "Maw of Malmortius",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 315
         },
         {
           "itemId": 3139,
           "name": "Mercurial Scimitar",
           "isBoots": false,
-          "order": 4,
+          "order": 5,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 175
+          "purchaseSamples": 203
         },
         {
           "itemId": 3153,
           "name": "Blade of The Ruined King",
           "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 39
-        },
-        {
-          "itemId": 3072,
-          "name": "Bloodthirster",
-          "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 1126
+          "purchaseSamples": 47
         }
       ],
       "seedPair": {
         "itemIds": [
-          3139,
-          3153
+          2504,
+          3156
         ],
         "names": [
-          "Mercurial Scimitar",
-          "Blade of The Ruined King"
+          "Kaenic Rookern",
+          "Maw of Malmortius"
         ],
-        "games": 3,
-        "wins": 2,
-        "winrate": 0.6666666666666666,
-        "score": 2650252.6543857446
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8008,
-          "name": "Lethal Tempo"
-        },
-        "primaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 9103,
-            "name": "Legend: Bloodline"
-          },
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          }
-        ],
-        "subStyle": {
-          "id": 8300,
-          "name": "Inspiration"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8321,
-            "name": "Cash Back"
-          },
-          {
-            "id": 8313,
-            "name": "Triple Tonic"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 3,
-        "games": 1,
-        "confidencePct": 0.3333333333333333
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Sivir-4",
-      "buildIndex": 3,
-      "rarityVariant": "normal",
-      "totalGames": 15435,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6676,
-          "name": "The Collector",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 322
-        },
-        {
-          "itemId": 3095,
-          "name": "Stormrazor",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 151
-        },
-        {
-          "itemId": 3168,
-          "name": "Immortal Path",
-          "isBoots": true,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 1
-        },
-        {
-          "itemId": 3046,
-          "name": "Phantom Dancer",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 454
-        },
-        {
-          "itemId": 3071,
-          "name": "Black Cleaver",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 22
-        },
-        {
-          "itemId": 3072,
-          "name": "Bloodthirster",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 1126
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3046,
-          3071
-        ],
-        "names": [
-          "Phantom Dancer",
-          "Black Cleaver"
-        ],
-        "games": 3,
+        "games": 5,
         "wins": 3,
-        "winrate": 1,
-        "score": 2541369.20630496
+        "winrate": 0.6,
+        "score": 2831207.702427252
       },
       "runes": {
         "primaryStyle": {
@@ -657,167 +801,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 3,
-        "games": 1,
-        "confidencePct": 0.3333333333333333
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "W",
-          "E"
-        ],
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Sivir-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 15435,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3095,
-          "name": "Stormrazor",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 151
-        },
-        {
-          "itemId": 2523,
-          "name": "Hexoptics C44",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 328
-        },
-        {
-          "itemId": 3172,
-          "name": "Gunmetal Greaves",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 4
-        },
-        {
-          "itemId": 3168,
-          "name": "Immortal Path",
-          "isBoots": true,
-          "order": 4,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 1
-        },
-        {
-          "itemId": 3046,
-          "name": "Phantom Dancer",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 454
-        },
-        {
-          "itemId": 3072,
-          "name": "Bloodthirster",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 1126
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3046,
-          3095
-        ],
-        "names": [
-          "Phantom Dancer",
-          "Stormrazor"
-        ],
-        "games": 13,
-        "wins": 10,
-        "winrate": 0.7692307692307693,
-        "score": 2530951.732755634
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8008,
-          "name": "Lethal Tempo"
-        },
-        "primaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 9103,
-            "name": "Legend: Bloodline"
-          },
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          }
-        ],
-        "subStyle": {
-          "id": 8300,
-          "name": "Inspiration"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8321,
-            "name": "Cash Back"
-          },
-          {
-            "id": 8313,
-            "name": "Triple Tonic"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 13,
+        "sampleGames": 5,
         "games": 3,
-        "confidencePct": 0.23076923076923078
+        "confidencePct": 0.6
       },
       "position": {
         "role": "BOTTOM",
-        "games": 12,
-        "sampleGames": 13,
-        "confidencePct": 0.9230769230769231
+        "games": 5,
+        "sampleGames": 5,
+        "confidencePct": 1
       },
       "skillOrder": {
         "order": [
@@ -825,8 +817,8 @@
           "W",
           "E"
         ],
-        "games": 13,
-        "sampleGames": 13,
+        "games": 5,
+        "sampleGames": 5,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -837,14 +829,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 15435,
+    "totalGames": 17840,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.49802397149335925,
+    "winrate": 0.49753363228699554,
     "items": [
       {
         "itemId": 3032,
@@ -852,7 +844,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 11374
+        "purchaseSamples": 13207
       },
       {
         "itemId": 3508,
@@ -860,7 +852,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 3055
+        "purchaseSamples": 3433
       },
       {
         "itemId": 3168,
@@ -876,7 +868,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 10802
+        "purchaseSamples": 12474
       },
       {
         "itemId": 6675,
@@ -884,7 +876,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 10676
+        "purchaseSamples": 12241
       },
       {
         "itemId": 3036,
@@ -892,7 +884,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 5088
+        "purchaseSamples": 5881
       }
     ],
     "runes": {
@@ -946,15 +938,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 15435,
-      "games": 5202,
-      "confidencePct": 0.33702623906705537
+      "sampleGames": 17840,
+      "games": 6039,
+      "confidencePct": 0.33850896860986546
     },
     "position": {
       "role": "BOTTOM",
-      "games": 15237,
-      "sampleGames": 15435,
-      "confidencePct": 0.9871720116618076
+      "games": 17619,
+      "sampleGames": 17840,
+      "confidencePct": 0.9876121076233184
     },
     "skillOrder": {
       "order": [
@@ -962,9 +954,9 @@
         "W",
         "E"
       ],
-      "games": 14610,
-      "sampleGames": 15291,
-      "confidencePct": 0.9554639984304493
+      "games": 16825,
+      "sampleGames": 17601,
+      "confidencePct": 0.9559115959320493
     }
   }
 }

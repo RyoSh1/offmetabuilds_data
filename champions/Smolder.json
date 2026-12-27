@@ -1,8 +1,22 @@
 {
   "championId": "Smolder",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-26T00:54:46.463Z",
+  "generatedAt": "2026-12-27T23:21:33.773Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3074,
+        4629
+      ],
+      "names": [
+        "Ravenous Hydra",
+        "Cosmic Drive"
+      ],
+      "games": 4,
+      "wins": 3,
+      "winrate": 0.75,
+      "score": 2529406748.0804195
+    },
     {
       "itemIds": [
         3087,
@@ -15,7 +29,7 @@
       "games": 5,
       "wins": 2,
       "winrate": 0.4,
-      "score": 1892766760.5926762
+      "score": 2020876270.3726585
     },
     {
       "itemIds": [
@@ -29,7 +43,21 @@
       "games": 4,
       "wins": 4,
       "winrate": 1,
-      "score": 764818233.9711521
+      "score": 782785454.7086172
+    },
+    {
+      "itemIds": [
+        3074,
+        3142
+      ],
+      "names": [
+        "Ravenous Hydra",
+        "Youmuu's Ghostblade"
+      ],
+      "games": 4,
+      "wins": 1,
+      "winrate": 0.25,
+      "score": 591962738.994393
     },
     {
       "itemIds": [
@@ -43,35 +71,7 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 479339255.5273385
-    },
-    {
-      "itemIds": [
-        3042,
-        6653
-      ],
-      "names": [
-        "Muramana",
-        "Liandry's Torment"
-      ],
-      "games": 3,
-      "wins": 2,
-      "winrate": 0.6666666666666666,
-      "score": 151485926.49826905
-    },
-    {
-      "itemIds": [
-        3040,
-        3100
-      ],
-      "names": [
-        "Seraph's Embrace",
-        "Lich Bane"
-      ],
-      "games": 3,
-      "wins": 2,
-      "winrate": 0.6666666666666666,
-      "score": 57518709.20731009
+      "score": 516502965.4476716
     }
   ],
   "builds": [
@@ -79,7 +79,159 @@
       "id": "Smolder-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 15969,
+      "totalGames": 18699,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3074,
+          "name": "Ravenous Hydra",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 8
+        },
+        {
+          "itemId": 3142,
+          "name": "Youmuu's Ghostblade",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 13
+        },
+        {
+          "itemId": 3171,
+          "name": "Crimson Lucidity",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 7
+        },
+        {
+          "itemId": 4629,
+          "name": "Cosmic Drive",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 6
+        },
+        {
+          "itemId": 3094,
+          "name": "Rapid Firecannon",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 8107
+        },
+        {
+          "itemId": 2517,
+          "name": "Endless Hunger",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 1543
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3074,
+          4629
+        ],
+        "names": [
+          "Ravenous Hydra",
+          "Cosmic Drive"
+        ],
+        "games": 4,
+        "wins": 3,
+        "winrate": 0.75,
+        "score": 2529406748.0804195
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8992,
+          "name": "Deathfire Touch"
+        },
+        "primaryPerks": [
+          {
+            "id": 8275,
+            "name": "Nimbus Cloak"
+          },
+          {
+            "id": 8234,
+            "name": "Celerity"
+          },
+          {
+            "id": 8236,
+            "name": "Gathering Storm"
+          }
+        ],
+        "subStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5010,
+            "name": "Move Speed"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 4,
+        "games": 2,
+        "confidencePct": 0.5
+      },
+      "position": {
+        "role": "TOP",
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 4,
+        "sampleGames": 4,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 1,
+        "wins": 0,
+        "winrate": 0
+      }
+    },
+    {
+      "id": "Smolder-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 18699,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -101,7 +253,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 6
+          "purchaseSamples": 7
         },
         {
           "itemId": 3748,
@@ -109,7 +261,23 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 6
+          "purchaseSamples": 7
+        },
+        {
+          "itemId": 3071,
+          "name": "Black Cleaver",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 8318
+        },
+        {
+          "itemId": 3161,
+          "name": "Spear of Shojin",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 8220
         }
       ],
       "seedPair": {
@@ -124,7 +292,7 @@
         "games": 5,
         "wins": 2,
         "winrate": 0.4,
-        "score": 1892766760.5926762
+        "score": 2020876270.3726585
       },
       "runes": {
         "primaryStyle": {
@@ -198,16 +366,16 @@
         "confidencePct": 1
       },
       "asWholeSet": {
-        "games": 5,
-        "wins": 2,
-        "winrate": 0.4
+        "games": 0,
+        "wins": 0,
+        "winrate": null
       }
     },
     {
-      "id": "Smolder-2",
-      "buildIndex": 1,
+      "id": "Smolder-3",
+      "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 15969,
+      "totalGames": 18699,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -221,7 +389,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 466
+          "purchaseSamples": 537
         },
         {
           "itemId": 3171,
@@ -229,7 +397,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 6
+          "purchaseSamples": 7
         },
         {
           "itemId": 3036,
@@ -237,31 +405,31 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 2021
-        },
-        {
-          "itemId": 3031,
-          "name": "Infinity Edge",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 5368
+          "purchaseSamples": 2349
         },
         {
           "itemId": 2501,
           "name": "Overlord's Bloodmail",
           "isBoots": false,
-          "order": 5,
+          "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 47
+          "purchaseSamples": 58
         },
         {
           "itemId": 3083,
           "name": "Warmog's Armor",
           "isBoots": false,
-          "order": 6,
+          "order": 5,
           "medianPurchaseOrder": 5,
           "purchaseSamples": 6
+        },
+        {
+          "itemId": 3143,
+          "name": "Randuin's Omen",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 75
         }
       ],
       "seedPair": {
@@ -276,7 +444,7 @@
         "games": 4,
         "wins": 4,
         "winrate": 1,
-        "score": 764818233.9711521
+        "score": 782785454.7086172
       },
       "runes": {
         "primaryStyle": {
@@ -356,10 +524,10 @@
       }
     },
     {
-      "id": "Smolder-3",
-      "buildIndex": 2,
+      "id": "Smolder-4",
+      "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 15969,
+      "totalGames": 18699,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -373,7 +541,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 6
+          "purchaseSamples": 7
         },
         {
           "itemId": 3116,
@@ -389,7 +557,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 5368
+          "purchaseSamples": 6262
         },
         {
           "itemId": 3094,
@@ -397,7 +565,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 6993
+          "purchaseSamples": 8107
         },
         {
           "itemId": 3161,
@@ -405,7 +573,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 7061
+          "purchaseSamples": 8220
         },
         {
           "itemId": 3033,
@@ -413,7 +581,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 769
+          "purchaseSamples": 883
         }
       ],
       "seedPair": {
@@ -428,7 +596,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 479339255.5273385
+        "score": 516502965.4476716
       },
       "runes": {
         "primaryStyle": {
@@ -508,10 +676,10 @@
       }
     },
     {
-      "id": "Smolder-4",
-      "buildIndex": 3,
+      "id": "Smolder-5",
+      "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 15969,
+      "totalGames": 18699,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -525,7 +693,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 466
+          "purchaseSamples": 537
         },
         {
           "itemId": 3171,
@@ -533,23 +701,23 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 6
+          "purchaseSamples": 7
         },
         {
-          "itemId": 3161,
-          "name": "Spear of Shojin",
+          "itemId": 6676,
+          "name": "The Collector",
           "isBoots": false,
           "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 7061
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 23
         },
         {
-          "itemId": 3031,
-          "name": "Infinity Edge",
+          "itemId": 3036,
+          "name": "Lord Dominik's Regards",
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 5368
+          "purchaseSamples": 2349
         },
         {
           "itemId": 6653,
@@ -557,7 +725,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 16
+          "purchaseSamples": 20
         },
         {
           "itemId": 3042,
@@ -580,7 +748,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 151485926.49826905
+        "score": 152011255.74917457
       },
       "runes": {
         "primaryStyle": {
@@ -658,161 +826,17 @@
         "wins": 0,
         "winrate": null
       }
-    },
-    {
-      "id": "Smolder-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 15969,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3146,
-          "name": "Hextech Gunblade",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 13
-        },
-        {
-          "itemId": 3171,
-          "name": "Crimson Lucidity",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 6
-        },
-        {
-          "itemId": 3100,
-          "name": "Lich Bane",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 9
-        },
-        {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 2021
-        },
-        {
-          "itemId": 3040,
-          "name": "Seraph's Embrace",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3040,
-          3100
-        ],
-        "names": [
-          "Seraph's Embrace",
-          "Lich Bane"
-        ],
-        "games": 3,
-        "wins": 2,
-        "winrate": 0.6666666666666666,
-        "score": 57518709.20731009
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8992,
-          "name": "Deathfire Touch"
-        },
-        "primaryPerks": [
-          {
-            "id": 8224,
-            "name": "Axiom Arcanist"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          },
-          {
-            "id": 8236,
-            "name": "Gathering Storm"
-          }
-        ],
-        "subStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          },
-          {
-            "id": 9105,
-            "name": "Legend: Haste"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 3,
-        "games": 2,
-        "confidencePct": 0.6666666666666666
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "W",
-          "Q",
-          "E"
-        ],
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 2,
-        "wins": 1,
-        "winrate": 0.5
-      }
     }
   ],
   "metaBuild": {
-    "totalGames": 15969,
+    "totalGames": 18699,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.49063811134072266,
+    "winrate": 0.4881009679662014,
     "items": [
       {
         "itemId": 3508,
@@ -820,7 +844,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 14836
+        "purchaseSamples": 17195
       },
       {
         "itemId": 3171,
@@ -828,7 +852,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 6
+        "purchaseSamples": 7
       },
       {
         "itemId": 3071,
@@ -836,7 +860,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 7195
+        "purchaseSamples": 8318
       },
       {
         "itemId": 3161,
@@ -844,7 +868,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 7061
+        "purchaseSamples": 8220
       },
       {
         "itemId": 3094,
@@ -852,7 +876,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 6993
+        "purchaseSamples": 8107
       },
       {
         "itemId": 3031,
@@ -860,7 +884,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 5368
+        "purchaseSamples": 6262
       }
     ],
     "runes": {
@@ -914,15 +938,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 15969,
-      "games": 8094,
-      "confidencePct": 0.5068570355062935
+      "sampleGames": 18699,
+      "games": 9426,
+      "confidencePct": 0.5040911278678004
     },
     "position": {
       "role": "BOTTOM",
-      "games": 14191,
-      "sampleGames": 15969,
-      "confidencePct": 0.8886592773498654
+      "games": 16642,
+      "sampleGames": 18699,
+      "confidencePct": 0.8899941173324777
     },
     "skillOrder": {
       "order": [
@@ -930,9 +954,9 @@
         "W",
         "E"
       ],
-      "games": 14884,
-      "sampleGames": 15885,
-      "confidencePct": 0.9369845766446333
+      "games": 17237,
+      "sampleGames": 18403,
+      "confidencePct": 0.9366407650926479
     }
   }
 }

@@ -1,22 +1,8 @@
 {
   "championId": "Milio",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-26T00:54:46.463Z",
+  "generatedAt": "2026-12-27T23:21:33.773Z",
   "corePairs": [
-    {
-      "itemIds": [
-        4646,
-        6655
-      ],
-      "names": [
-        "Stormsurge",
-        "Luden's Echo"
-      ],
-      "games": 3,
-      "wins": 3,
-      "winrate": 1,
-      "score": 31444901.257606797
-    },
     {
       "itemIds": [
         3089,
@@ -29,7 +15,21 @@
       "games": 6,
       "wins": 5,
       "winrate": 0.8333333333333334,
-      "score": 30252634.08174279
+      "score": 35544484.03389744
+    },
+    {
+      "itemIds": [
+        4646,
+        6655
+      ],
+      "names": [
+        "Stormsurge",
+        "Luden's Echo"
+      ],
+      "games": 3,
+      "wins": 3,
+      "winrate": 1,
+      "score": 30623198.12018668
     },
     {
       "itemIds": [
@@ -40,10 +40,24 @@
         "Shadowflame",
         "Luden's Echo"
       ],
-      "games": 4,
+      "games": 5,
+      "wins": 3,
+      "winrate": 0.6,
+      "score": 25915959.43675044
+    },
+    {
+      "itemIds": [
+        4628,
+        6655
+      ],
+      "names": [
+        "Horizon Focus",
+        "Luden's Echo"
+      ],
+      "games": 3,
       "wins": 2,
-      "winrate": 0.5,
-      "score": 22511439.18403599
+      "winrate": 0.6666666666666666,
+      "score": 23730517.860457435
     },
     {
       "itemIds": [
@@ -54,24 +68,10 @@
         "Imperial Mandate",
         "Luden's Echo"
       ],
-      "games": 4,
-      "wins": 2,
-      "winrate": 0.5,
-      "score": 8701893.425605493
-    },
-    {
-      "itemIds": [
-        3089,
-        6621
-      ],
-      "names": [
-        "Rabadon's Deathcap",
-        "Dawncore"
-      ],
-      "games": 7,
-      "wins": 5,
-      "winrate": 0.7142857142857143,
-      "score": 4258780.170412729
+      "games": 5,
+      "wins": 3,
+      "winrate": 0.6,
+      "score": 12785142.012091653
     }
   ],
   "builds": [
@@ -79,7 +79,159 @@
       "id": "Milio-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 12597,
+      "totalGames": 14845,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 4005,
+          "name": "Imperial Mandate",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 39
+        },
+        {
+          "itemId": 3158,
+          "name": "Ionian Boots of Lucidity",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 12909
+        },
+        {
+          "itemId": 6616,
+          "name": "Staff of Flowing Water",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 729
+        },
+        {
+          "itemId": 3089,
+          "name": "Rabadon's Deathcap",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 10
+        },
+        {
+          "itemId": 6621,
+          "name": "Dawncore",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 521
+        },
+        {
+          "itemId": 3041,
+          "name": "Mejai's Soulstealer",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 108
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3089,
+          4005
+        ],
+        "names": [
+          "Rabadon's Deathcap",
+          "Imperial Mandate"
+        ],
+        "games": 6,
+        "wins": 5,
+        "winrate": 0.8333333333333334,
+        "score": 35544484.03389744
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "keystone": {
+          "id": 8128,
+          "name": "Dark Harvest"
+        },
+        "primaryPerks": [
+          {
+            "id": 8126,
+            "name": "Cheap Shot"
+          },
+          {
+            "id": 8141,
+            "name": "Deep Ward"
+          },
+          {
+            "id": 8135,
+            "name": "Treasure Hunter"
+          }
+        ],
+        "subStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          },
+          {
+            "id": 8236,
+            "name": "Gathering Storm"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 6,
+        "games": 6,
+        "confidencePct": 1
+      },
+      "position": {
+        "role": "UTILITY",
+        "games": 6,
+        "sampleGames": 6,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "E",
+          "W"
+        ],
+        "games": 6,
+        "sampleGames": 6,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Milio-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 14845,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,13 +245,21 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 20
+          "purchaseSamples": 28
+        },
+        {
+          "itemId": 4005,
+          "name": "Imperial Mandate",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 39
         },
         {
           "itemId": 4646,
           "name": "Stormsurge",
           "isBoots": false,
-          "order": 2,
+          "order": 3,
           "medianPurchaseOrder": 2,
           "purchaseSamples": 7
         },
@@ -107,17 +267,17 @@
           "itemId": 3158,
           "name": "Ionian Boots of Lucidity",
           "isBoots": true,
-          "order": 3,
+          "order": 4,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 10972
+          "purchaseSamples": 12909
         },
         {
           "itemId": 4645,
           "name": "Shadowflame",
           "isBoots": false,
-          "order": 4,
+          "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 6
+          "purchaseSamples": 10
         }
       ],
       "seedPair": {
@@ -132,7 +292,7 @@
         "games": 3,
         "wins": 3,
         "winrate": 1,
-        "score": 31444901.257606797
+        "score": 30623198.12018668
       },
       "runes": {
         "primaryStyle": {
@@ -206,158 +366,6 @@
         "confidencePct": 0.6666666666666666
       },
       "asWholeSet": {
-        "games": 1,
-        "wins": 1,
-        "winrate": 1
-      }
-    },
-    {
-      "id": "Milio-2",
-      "buildIndex": 1,
-      "rarityVariant": "normal",
-      "totalGames": 12597,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 4005,
-          "name": "Imperial Mandate",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 38
-        },
-        {
-          "itemId": 3158,
-          "name": "Ionian Boots of Lucidity",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 10972
-        },
-        {
-          "itemId": 6616,
-          "name": "Staff of Flowing Water",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 604
-        },
-        {
-          "itemId": 3089,
-          "name": "Rabadon's Deathcap",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 10
-        },
-        {
-          "itemId": 6621,
-          "name": "Dawncore",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 446
-        },
-        {
-          "itemId": 3041,
-          "name": "Mejai's Soulstealer",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 93
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3089,
-          4005
-        ],
-        "names": [
-          "Rabadon's Deathcap",
-          "Imperial Mandate"
-        ],
-        "games": 6,
-        "wins": 5,
-        "winrate": 0.8333333333333334,
-        "score": 30252634.08174279
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "keystone": {
-          "id": 8128,
-          "name": "Dark Harvest"
-        },
-        "primaryPerks": [
-          {
-            "id": 8126,
-            "name": "Cheap Shot"
-          },
-          {
-            "id": 8141,
-            "name": "Deep Ward"
-          },
-          {
-            "id": 8135,
-            "name": "Treasure Hunter"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          },
-          {
-            "id": 8236,
-            "name": "Gathering Storm"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 6,
-        "games": 6,
-        "confidencePct": 1
-      },
-      "position": {
-        "role": "UTILITY",
-        "games": 6,
-        "sampleGames": 6,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 6,
-        "sampleGames": 6,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
         "games": 0,
         "wins": 0,
         "winrate": null
@@ -367,7 +375,7 @@
       "id": "Milio-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 12597,
+      "totalGames": 14845,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -376,87 +384,95 @@
       "targetCoreSize": 5,
       "items": [
         {
-          "itemId": 4005,
-          "name": "Imperial Mandate",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 38
-        },
-        {
           "itemId": 6655,
           "name": "Luden's Echo",
           "isBoots": false,
-          "order": 2,
+          "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 20
+          "purchaseSamples": 28
         },
         {
-          "itemId": 4646,
-          "name": "Stormsurge",
+          "itemId": 4005,
+          "name": "Imperial Mandate",
           "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 7
+          "order": 2,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 39
         },
         {
           "itemId": 3158,
           "name": "Ionian Boots of Lucidity",
           "isBoots": true,
-          "order": 4,
+          "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 10972
+          "purchaseSamples": 12909
+        },
+        {
+          "itemId": 4628,
+          "name": "Horizon Focus",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 5
+        },
+        {
+          "itemId": 6616,
+          "name": "Staff of Flowing Water",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 729
         }
       ],
       "seedPair": {
         "itemIds": [
-          4005,
+          4628,
           6655
         ],
         "names": [
-          "Imperial Mandate",
+          "Horizon Focus",
           "Luden's Echo"
         ],
-        "games": 4,
+        "games": 3,
         "wins": 2,
-        "winrate": 0.5,
-        "score": 8701893.425605493
+        "winrate": 0.6666666666666666,
+        "score": 23730517.860457435
       },
       "runes": {
         "primaryStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "keystone": {
-          "id": 8128,
-          "name": "Dark Harvest"
-        },
-        "primaryPerks": [
-          {
-            "id": 8126,
-            "name": "Cheap Shot"
-          },
-          {
-            "id": 8141,
-            "name": "Deep Ward"
-          },
-          {
-            "id": 8135,
-            "name": "Treasure Hunter"
-          }
-        ],
-        "subStyle": {
           "id": 8200,
           "name": "Sorcery"
         },
-        "secondaryPerks": [
+        "keystone": {
+          "id": 8229,
+          "name": "Arcane Comet"
+        },
+        "primaryPerks": [
+          {
+            "id": 8226,
+            "name": "Manaflow Band"
+          },
+          {
+            "id": 8233,
+            "name": "Absolute Focus"
+          },
           {
             "id": 8237,
             "name": "Scorch"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8473,
+            "name": "Bone Plating"
           },
           {
-            "id": 8210,
-            "name": "Transcendence"
+            "id": 8453,
+            "name": "Revitalize"
           }
         ],
         "statPerks": [
@@ -473,15 +489,15 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 4,
-        "games": 2,
-        "confidencePct": 0.5
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
       },
       "position": {
         "role": "UTILITY",
-        "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
       },
       "skillOrder": {
         "order": [
@@ -489,9 +505,9 @@
           "E",
           "W"
         ],
-        "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
       },
       "asWholeSet": {
         "games": 0,
@@ -503,7 +519,7 @@
       "id": "Milio-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 12597,
+      "totalGames": 14845,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -512,87 +528,87 @@
       "targetCoreSize": 5,
       "items": [
         {
+          "itemId": 4629,
+          "name": "Cosmic Drive",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 3
+        },
+        {
           "itemId": 3158,
           "name": "Ionian Boots of Lucidity",
           "isBoots": true,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 10972
-        },
-        {
-          "itemId": 6616,
-          "name": "Staff of Flowing Water",
-          "isBoots": false,
           "order": 2,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 604
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 12909
         },
         {
-          "itemId": 8010,
-          "name": "Bloodletter's Curse",
+          "itemId": 3190,
+          "name": "Locket of the Iron Solari",
           "isBoots": false,
           "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 6
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 296
         },
         {
-          "itemId": 2065,
-          "name": "Shurelya's Battlesong",
+          "itemId": 2530,
+          "name": "Diadem of Songs",
           "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 1524
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
         }
       ],
       "seedPair": {
         "itemIds": [
-          6616,
-          8010
+          2530,
+          4629
         ],
         "names": [
-          "Staff of Flowing Water",
-          "Bloodletter's Curse"
+          "Diadem of Songs",
+          "Cosmic Drive"
         ],
         "games": 3,
-        "wins": 2,
-        "winrate": 0.6666666666666666,
-        "score": 1561461.391620785
+        "wins": 1,
+        "winrate": 0.3333333333333333,
+        "score": 2075655.7329256234
       },
       "runes": {
         "primaryStyle": {
-          "id": 8100,
-          "name": "Domination"
-        },
-        "keystone": {
-          "id": 8128,
-          "name": "Dark Harvest"
-        },
-        "primaryPerks": [
-          {
-            "id": 8139,
-            "name": "Taste of Blood"
-          },
-          {
-            "id": 8141,
-            "name": "Deep Ward"
-          },
-          {
-            "id": 8135,
-            "name": "Treasure Hunter"
-          }
-        ],
-        "subStyle": {
           "id": 8200,
           "name": "Sorcery"
         },
-        "secondaryPerks": [
+        "keystone": {
+          "id": 8214,
+          "name": "Summon Aery"
+        },
+        "primaryPerks": [
+          {
+            "id": 8226,
+            "name": "Manaflow Band"
+          },
+          {
+            "id": 8234,
+            "name": "Celerity"
+          },
           {
             "id": 8236,
             "name": "Gathering Storm"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8453,
+            "name": "Revitalize"
           },
           {
-            "id": 8210,
-            "name": "Transcendence"
+            "id": 8429,
+            "name": "Conditioning"
           }
         ],
         "statPerks": [
@@ -601,17 +617,17 @@
             "name": "Ability Haste"
           },
           {
-            "id": 5008,
-            "name": "Adaptive Force"
+            "id": 5010,
+            "name": "Move Speed"
           },
           {
-            "id": 5011,
-            "name": "Health"
+            "id": 5013,
+            "name": "Tenacity/Slow Resist"
           }
         ],
         "sampleGames": 3,
-        "games": 2,
-        "confidencePct": 0.6666666666666666
+        "games": 1,
+        "confidencePct": 0.3333333333333333
       },
       "position": {
         "role": "UTILITY",
@@ -621,9 +637,9 @@
       },
       "skillOrder": {
         "order": [
-          "Q",
           "E",
-          "W"
+          "W",
+          "Q"
         ],
         "games": 3,
         "sampleGames": 3,
@@ -631,15 +647,15 @@
       },
       "asWholeSet": {
         "games": 1,
-        "wins": 1,
-        "winrate": 1
+        "wins": 0,
+        "winrate": 0
       }
     },
     {
       "id": "Milio-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 12597,
+      "totalGames": 14845,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -653,7 +669,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 10972
+          "purchaseSamples": 12909
         },
         {
           "itemId": 6616,
@@ -661,7 +677,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 604
+          "purchaseSamples": 729
         },
         {
           "itemId": 3109,
@@ -669,7 +685,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 897
+          "purchaseSamples": 1050
         },
         {
           "itemId": 6621,
@@ -677,7 +693,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 446
+          "purchaseSamples": 521
         },
         {
           "itemId": 3107,
@@ -685,7 +701,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 763
+          "purchaseSamples": 922
         },
         {
           "itemId": 3165,
@@ -693,7 +709,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 43
+          "purchaseSamples": 50
         }
       ],
       "seedPair": {
@@ -705,10 +721,10 @@
           "Morellonomicon",
           "Dawncore"
         ],
-        "games": 5,
-        "wins": 4,
-        "winrate": 0.8,
-        "score": 1553210.3480027325
+        "games": 6,
+        "wins": 5,
+        "winrate": 0.8333333333333334,
+        "score": 1978836.2640876272
       },
       "runes": {
         "primaryStyle": {
@@ -761,14 +777,14 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 5,
+        "sampleGames": 6,
         "games": 2,
-        "confidencePct": 0.4
+        "confidencePct": 0.3333333333333333
       },
       "position": {
         "role": "UTILITY",
-        "games": 5,
-        "sampleGames": 5,
+        "games": 6,
+        "sampleGames": 6,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -777,9 +793,9 @@
           "W",
           "Q"
         ],
-        "games": 4,
-        "sampleGames": 5,
-        "confidencePct": 0.8
+        "games": 5,
+        "sampleGames": 6,
+        "confidencePct": 0.8333333333333334
       },
       "asWholeSet": {
         "games": 0,
@@ -789,14 +805,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 12597,
+    "totalGames": 14845,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.48670318329761053,
+    "winrate": 0.48460761199056923,
     "items": [
       {
         "itemId": 6620,
@@ -804,7 +820,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 6982
+        "purchaseSamples": 8161
       },
       {
         "itemId": 3504,
@@ -812,7 +828,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 5394
+        "purchaseSamples": 6350
       },
       {
         "itemId": 3158,
@@ -820,7 +836,7 @@
         "isBoots": true,
         "order": 3,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 10972
+        "purchaseSamples": 12909
       },
       {
         "itemId": 6617,
@@ -828,7 +844,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 7039
+        "purchaseSamples": 8307
       },
       {
         "itemId": 2065,
@@ -836,7 +852,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 1524
+        "purchaseSamples": 1773
       },
       {
         "itemId": 3222,
@@ -844,7 +860,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 1593
+        "purchaseSamples": 1834
       }
     ],
     "runes": {
@@ -898,15 +914,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 12597,
-      "games": 6032,
-      "confidencePct": 0.478844169246646
+      "sampleGames": 14845,
+      "games": 7165,
+      "confidencePct": 0.4826540922869653
     },
     "position": {
       "role": "UTILITY",
-      "games": 12580,
-      "sampleGames": 12597,
-      "confidencePct": 0.9986504723346828
+      "games": 14825,
+      "sampleGames": 14845,
+      "confidencePct": 0.9986527450319973
     },
     "skillOrder": {
       "order": [
@@ -914,9 +930,9 @@
         "W",
         "Q"
       ],
-      "games": 10128,
-      "sampleGames": 12487,
-      "confidencePct": 0.8110835268679426
+      "games": 11886,
+      "sampleGames": 14664,
+      "confidencePct": 0.810556464811784
     }
   }
 }

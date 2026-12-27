@@ -1,22 +1,8 @@
 {
   "championId": "Veigar",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-26T00:54:46.463Z",
+  "generatedAt": "2026-12-27T23:21:33.773Z",
   "corePairs": [
-    {
-      "itemIds": [
-        2530,
-        6620
-      ],
-      "names": [
-        "Diadem of Songs",
-        "Echoes of Helia"
-      ],
-      "games": 4,
-      "wins": 1,
-      "winrate": 0.25,
-      "score": 422194090.4043084
-    },
     {
       "itemIds": [
         3109,
@@ -26,10 +12,24 @@
         "Knight's Vow",
         "Locket of the Iron Solari"
       ],
-      "games": 29,
-      "wins": 16,
-      "winrate": 0.5517241379310345,
-      "score": 368453996.9109665
+      "games": 31,
+      "wins": 17,
+      "winrate": 0.5483870967741935,
+      "score": 418813438.25870985
+    },
+    {
+      "itemIds": [
+        2530,
+        6620
+      ],
+      "names": [
+        "Diadem of Songs",
+        "Echoes of Helia"
+      ],
+      "games": 5,
+      "wins": 1,
+      "winrate": 0.2,
+      "score": 401537262.14672726
     },
     {
       "itemIds": [
@@ -43,7 +43,7 @@
       "games": 4,
       "wins": 3,
       "winrate": 0.75,
-      "score": 211354665.96453574
+      "score": 228215761.00675032
     },
     {
       "itemIds": [
@@ -57,7 +57,7 @@
       "games": 3,
       "wins": 3,
       "winrate": 1,
-      "score": 177209578.61675808
+      "score": 174100292.01502678
     },
     {
       "itemIds": [
@@ -68,10 +68,10 @@
         "Shurelya's Battlesong",
         "Morellonomicon"
       ],
-      "games": 63,
-      "wins": 37,
-      "winrate": 0.5873015873015873,
-      "score": 149458661.39268348
+      "games": 85,
+      "wins": 48,
+      "winrate": 0.5647058823529412,
+      "score": 167907167.84120873
     }
   ],
   "builds": [
@@ -79,7 +79,159 @@
       "id": "Veigar-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 9973,
+      "totalGames": 11667,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3190,
+          "name": "Locket of the Iron Solari",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 93
+        },
+        {
+          "itemId": 2065,
+          "name": "Shurelya's Battlesong",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 438
+        },
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
+          "order": 3,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 5
+        },
+        {
+          "itemId": 3109,
+          "name": "Knight's Vow",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 55
+        },
+        {
+          "itemId": 8020,
+          "name": "Abyssal Mask",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 52
+        },
+        {
+          "itemId": 3121,
+          "name": "Fimbulwinter",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3109,
+          3190
+        ],
+        "names": [
+          "Knight's Vow",
+          "Locket of the Iron Solari"
+        ],
+        "games": 31,
+        "wins": 17,
+        "winrate": 0.5483870967741935,
+        "score": 418813438.25870985
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8229,
+          "name": "Arcane Comet"
+        },
+        "primaryPerks": [
+          {
+            "id": 8226,
+            "name": "Manaflow Band"
+          },
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          },
+          {
+            "id": 8237,
+            "name": "Scorch"
+          }
+        ],
+        "subStyle": {
+          "id": 8100,
+          "name": "Domination"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8139,
+            "name": "Taste of Blood"
+          },
+          {
+            "id": 8105,
+            "name": "Relentless Hunter"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5007,
+            "name": "Ability Haste"
+          },
+          {
+            "id": 5010,
+            "name": "Move Speed"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 31,
+        "games": 8,
+        "confidencePct": 0.25806451612903225
+      },
+      "position": {
+        "role": "UTILITY",
+        "games": 31,
+        "sampleGames": 31,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "E",
+          "Q",
+          "W"
+        ],
+        "games": 22,
+        "sampleGames": 31,
+        "confidencePct": 0.7096774193548387
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Veigar-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 11667,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +245,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 6
+          "purchaseSamples": 7
         },
         {
           "itemId": 3175,
@@ -121,10 +273,10 @@
           "Diadem of Songs",
           "Echoes of Helia"
         ],
-        "games": 4,
+        "games": 5,
         "wins": 1,
-        "winrate": 0.25,
-        "score": 422194090.4043084
+        "winrate": 0.2,
+        "score": 401537262.14672726
       },
       "runes": {
         "primaryStyle": {
@@ -177,14 +329,14 @@
             "name": "Tenacity/Slow Resist"
           }
         ],
-        "sampleGames": 4,
+        "sampleGames": 5,
         "games": 3,
-        "confidencePct": 0.75
+        "confidencePct": 0.6
       },
       "position": {
         "role": "UTILITY",
-        "games": 4,
-        "sampleGames": 4,
+        "games": 5,
+        "sampleGames": 5,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -194,172 +346,20 @@
           "W"
         ],
         "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
+        "sampleGames": 5,
+        "confidencePct": 0.8
       },
       "asWholeSet": {
-        "games": 4,
+        "games": 5,
         "wins": 1,
-        "winrate": 0.25
-      }
-    },
-    {
-      "id": "Veigar-2",
-      "buildIndex": 1,
-      "rarityVariant": "normal",
-      "totalGames": 9973,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3190,
-          "name": "Locket of the Iron Solari",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 83
-        },
-        {
-          "itemId": 2065,
-          "name": "Shurelya's Battlesong",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 372
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
-          "order": 3,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 5
-        },
-        {
-          "itemId": 3109,
-          "name": "Knight's Vow",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 52
-        },
-        {
-          "itemId": 8020,
-          "name": "Abyssal Mask",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 49
-        },
-        {
-          "itemId": 3121,
-          "name": "Fimbulwinter",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3109,
-          3190
-        ],
-        "names": [
-          "Knight's Vow",
-          "Locket of the Iron Solari"
-        ],
-        "games": 29,
-        "wins": 16,
-        "winrate": 0.5517241379310345,
-        "score": 368453996.9109665
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "keystone": {
-          "id": 8465,
-          "name": "Guardian"
-        },
-        "primaryPerks": [
-          {
-            "id": 8463,
-            "name": "Font of Life"
-          },
-          {
-            "id": 8473,
-            "name": "Bone Plating"
-          },
-          {
-            "id": 8242,
-            "name": "Unflinching"
-          }
-        ],
-        "subStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5007,
-            "name": "Ability Haste"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 29,
-        "games": 7,
-        "confidencePct": 0.2413793103448276
-      },
-      "position": {
-        "role": "UTILITY",
-        "games": 29,
-        "sampleGames": 29,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "E",
-          "Q",
-          "W"
-        ],
-        "games": 20,
-        "sampleGames": 29,
-        "confidencePct": 0.6896551724137931
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
+        "winrate": 0.2
       }
     },
     {
       "id": "Veigar-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 9973,
+      "totalGames": 11667,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -373,7 +373,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 83
+          "purchaseSamples": 93
         },
         {
           "itemId": 3175,
@@ -397,7 +397,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 105
+          "purchaseSamples": 121
         },
         {
           "itemId": 3110,
@@ -405,7 +405,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 63
+          "purchaseSamples": 68
         },
         {
           "itemId": 3742,
@@ -413,7 +413,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 188
+          "purchaseSamples": 223
         }
       ],
       "seedPair": {
@@ -428,7 +428,7 @@
         "games": 4,
         "wins": 3,
         "winrate": 0.75,
-        "score": 211354665.96453574
+        "score": 228215761.00675032
       },
       "runes": {
         "primaryStyle": {
@@ -511,7 +511,7 @@
       "id": "Veigar-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 9973,
+      "totalGames": 11667,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -525,7 +525,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 83
+          "purchaseSamples": 93
         },
         {
           "itemId": 2065,
@@ -533,7 +533,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 372
+          "purchaseSamples": 438
         },
         {
           "itemId": 3175,
@@ -549,7 +549,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 8
+          "purchaseSamples": 9
         },
         {
           "itemId": 4005,
@@ -557,7 +557,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 105
+          "purchaseSamples": 121
         },
         {
           "itemId": 3109,
@@ -565,7 +565,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 52
+          "purchaseSamples": 55
         }
       ],
       "seedPair": {
@@ -580,7 +580,7 @@
         "games": 3,
         "wins": 3,
         "winrate": 1,
-        "score": 177209578.61675808
+        "score": 174100292.01502678
       },
       "runes": {
         "primaryStyle": {
@@ -663,7 +663,7 @@
       "id": "Veigar-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 9973,
+      "totalGames": 11667,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -677,7 +677,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 372
+          "purchaseSamples": 438
         },
         {
           "itemId": 3190,
@@ -685,7 +685,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 83
+          "purchaseSamples": 93
         },
         {
           "itemId": 3175,
@@ -701,7 +701,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 97
+          "purchaseSamples": 126
         },
         {
           "itemId": 4629,
@@ -709,7 +709,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 307
+          "purchaseSamples": 357
         },
         {
           "itemId": 4005,
@@ -717,7 +717,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 105
+          "purchaseSamples": 121
         }
       ],
       "seedPair": {
@@ -729,10 +729,10 @@
           "Shurelya's Battlesong",
           "Morellonomicon"
         ],
-        "games": 63,
-        "wins": 37,
-        "winrate": 0.5873015873015873,
-        "score": 149458661.39268348
+        "games": 85,
+        "wins": 48,
+        "winrate": 0.5647058823529412,
+        "score": 167907167.84120873
       },
       "runes": {
         "primaryStyle": {
@@ -785,14 +785,14 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 63,
-        "games": 53,
-        "confidencePct": 0.8412698412698413
+        "sampleGames": 85,
+        "games": 59,
+        "confidencePct": 0.6941176470588235
       },
       "position": {
         "role": "UTILITY",
-        "games": 63,
-        "sampleGames": 63,
+        "games": 85,
+        "sampleGames": 85,
         "confidencePct": 1
       },
       "skillOrder": {
@@ -801,9 +801,9 @@
           "E",
           "W"
         ],
-        "games": 55,
-        "sampleGames": 63,
-        "confidencePct": 0.873015873015873
+        "games": 74,
+        "sampleGames": 83,
+        "confidencePct": 0.891566265060241
       },
       "asWholeSet": {
         "games": 0,
@@ -813,14 +813,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 9973,
+    "totalGames": 11667,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.497844179284067,
+    "winrate": 0.4973000771406531,
     "items": [
       {
         "itemId": 6655,
@@ -828,7 +828,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 3774
+        "purchaseSamples": 4335
       },
       {
         "itemId": 6657,
@@ -836,7 +836,7 @@
         "isBoots": false,
         "order": 2,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 3552
+        "purchaseSamples": 4124
       },
       {
         "itemId": 3175,
@@ -852,7 +852,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 2649
+        "purchaseSamples": 3068
       },
       {
         "itemId": 3089,
@@ -860,7 +860,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 5419
+        "purchaseSamples": 6286
       },
       {
         "itemId": 3157,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 5,
-        "purchaseSamples": 1637
+        "purchaseSamples": 1896
       }
     ],
     "runes": {
@@ -922,15 +922,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 9973,
-      "games": 2037,
-      "confidencePct": 0.20425147899328186
+      "sampleGames": 11667,
+      "games": 2411,
+      "confidencePct": 0.20665123853604184
     },
     "position": {
       "role": "MIDDLE",
-      "games": 5765,
-      "sampleGames": 9973,
-      "confidencePct": 0.57806076406297
+      "games": 6742,
+      "sampleGames": 11667,
+      "confidencePct": 0.5778692037370361
     },
     "skillOrder": {
       "order": [
@@ -938,9 +938,9 @@
         "W",
         "E"
       ],
-      "games": 8083,
-      "sampleGames": 9912,
-      "confidencePct": 0.8154761904761905
+      "games": 9373,
+      "sampleGames": 11508,
+      "confidencePct": 0.8144768856447688
     }
   }
 }
