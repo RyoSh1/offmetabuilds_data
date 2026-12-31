@@ -1,8 +1,22 @@
 {
   "championId": "Viktor",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-27T23:21:33.773Z",
+  "generatedAt": "2026-12-30T22:55:54.334Z",
   "corePairs": [
+    {
+      "itemIds": [
+        3121,
+        6662
+      ],
+      "names": [
+        "Fimbulwinter",
+        "Iceborn Gauntlet"
+      ],
+      "games": 3,
+      "wins": 2,
+      "winrate": 0.6666666666666666,
+      "score": 3607573471.9142365
+    },
     {
       "itemIds": [
         3165,
@@ -12,24 +26,10 @@
         "Morellonomicon",
         "Rod of Ages"
       ],
-      "games": 13,
+      "games": 14,
       "wins": 6,
-      "winrate": 0.46153846153846156,
-      "score": 75176291.67712773
-    },
-    {
-      "itemIds": [
-        3165,
-        4629
-      ],
-      "names": [
-        "Morellonomicon",
-        "Cosmic Drive"
-      ],
-      "games": 4,
-      "wins": 3,
-      "winrate": 0.75,
-      "score": 12987787.685378069
+      "winrate": 0.42857142857142855,
+      "score": 74612961.50008518
     },
     {
       "itemIds": [
@@ -40,10 +40,10 @@
         "Seraph's Embrace",
         "Mejai's Soulstealer"
       ],
-      "games": 8,
-      "wins": 5,
-      "winrate": 0.625,
-      "score": 12278107.149854243
+      "games": 11,
+      "wins": 8,
+      "winrate": 0.7272727272727273,
+      "score": 20221587.46149422
     },
     {
       "itemIds": [
@@ -54,24 +54,24 @@
         "Seraph's Embrace",
         "Rod of Ages"
       ],
-      "games": 34,
-      "wins": 17,
-      "winrate": 0.5,
-      "score": 12039633.559537608
+      "games": 37,
+      "wins": 19,
+      "winrate": 0.5135135135135135,
+      "score": 13657937.054088028
     },
     {
       "itemIds": [
-        3040,
-        4633
+        6653,
+        6662
       ],
       "names": [
-        "Seraph's Embrace",
-        "Riftmaker"
+        "Liandry's Torment",
+        "Iceborn Gauntlet"
       ],
-      "games": 3,
-      "wins": 1,
-      "winrate": 0.3333333333333333,
-      "score": 8685605.220158504
+      "games": 4,
+      "wins": 2,
+      "winrate": 0.5,
+      "score": 11708363.818945125
     }
   ],
   "builds": [
@@ -79,7 +79,135 @@
       "id": "Viktor-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 38175,
+      "totalGames": 44862,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 68
+        },
+        {
+          "itemId": 6662,
+          "name": "Iceborn Gauntlet",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 17
+        },
+        {
+          "itemId": 3121,
+          "name": "Fimbulwinter",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3121,
+          6662
+        ],
+        "names": [
+          "Fimbulwinter",
+          "Iceborn Gauntlet"
+        ],
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 3607573471.9142365
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "keystone": {
+          "id": 8369,
+          "name": "First Strike"
+        },
+        "primaryPerks": [
+          {
+            "id": 8321,
+            "name": "Cash Back"
+          },
+          {
+            "id": 8313,
+            "name": "Triple Tonic"
+          },
+          {
+            "id": 8316,
+            "name": "Jack Of All Trades"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8429,
+            "name": "Conditioning"
+          },
+          {
+            "id": 8451,
+            "name": "Overgrowth"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 1,
+        "confidencePct": 0.3333333333333333
+      },
+      "position": {
+        "role": "TOP",
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
+      "skillOrder": {
+        "order": [
+          "E",
+          "Q",
+          "W"
+        ],
+        "games": 2,
+        "sampleGames": 3,
+        "confidencePct": 0.6666666666666666
+      },
+      "asWholeSet": {
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666
+      }
+    },
+    {
+      "id": "Viktor-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 44862,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +221,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 792
+          "purchaseSamples": 946
         },
         {
           "itemId": 3175,
@@ -101,23 +229,23 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 59
-        },
-        {
-          "itemId": 4629,
-          "name": "Cosmic Drive",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 638
+          "purchaseSamples": 68
         },
         {
           "itemId": 3041,
           "name": "Mejai's Soulstealer",
           "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 2792
+        },
+        {
+          "itemId": 8010,
+          "name": "Bloodletter's Curse",
+          "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 2345
+          "purchaseSamples": 634
         },
         {
           "itemId": 3165,
@@ -125,7 +253,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 350
+          "purchaseSamples": 412
         },
         {
           "itemId": 3040,
@@ -145,10 +273,10 @@
           "Morellonomicon",
           "Rod of Ages"
         ],
-        "games": 13,
+        "games": 14,
         "wins": 6,
-        "winrate": 0.46153846153846156,
-        "score": 75176291.67712773
+        "winrate": 0.42857142857142855,
+        "score": 74612961.50008518
       },
       "runes": {
         "primaryStyle": {
@@ -201,15 +329,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 13,
+        "sampleGames": 14,
         "games": 6,
-        "confidencePct": 0.46153846153846156
+        "confidencePct": 0.42857142857142855
       },
       "position": {
         "role": "TOP",
         "games": 7,
-        "sampleGames": 13,
-        "confidencePct": 0.5384615384615384
+        "sampleGames": 14,
+        "confidencePct": 0.5
       },
       "skillOrder": {
         "order": [
@@ -217,160 +345,8 @@
           "Q",
           "W"
         ],
-        "games": 13,
-        "sampleGames": 13,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Viktor-2",
-      "buildIndex": 1,
-      "rarityVariant": "normal",
-      "totalGames": 38175,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6657,
-          "name": "Rod of Ages",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 792
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 59
-        },
-        {
-          "itemId": 4629,
-          "name": "Cosmic Drive",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 638
-        },
-        {
-          "itemId": 4633,
-          "name": "Riftmaker",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 15
-        },
-        {
-          "itemId": 3102,
-          "name": "Banshee's Veil",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 722
-        },
-        {
-          "itemId": 3040,
-          "name": "Seraph's Embrace",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3040,
-          4633
-        ],
-        "names": [
-          "Seraph's Embrace",
-          "Riftmaker"
-        ],
-        "games": 3,
-        "wins": 1,
-        "winrate": 0.3333333333333333,
-        "score": 8685605.220158504
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8300,
-          "name": "Inspiration"
-        },
-        "keystone": {
-          "id": 8369,
-          "name": "First Strike"
-        },
-        "primaryPerks": [
-          {
-            "id": 8321,
-            "name": "Cash Back"
-          },
-          {
-            "id": 8313,
-            "name": "Triple Tonic"
-          },
-          {
-            "id": 8316,
-            "name": "Jack Of All Trades"
-          }
-        ],
-        "subStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "secondaryPerks": [
-          {
-            "id": 9105,
-            "name": "Legend: Haste"
-          },
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 3,
-        "games": 1,
-        "confidencePct": 0.3333333333333333
-      },
-      "position": {
-        "role": "MIDDLE",
-        "games": 3,
-        "sampleGames": 3,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "E",
-          "Q",
-          "W"
-        ],
-        "games": 3,
-        "sampleGames": 3,
+        "games": 14,
+        "sampleGames": 14,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -383,7 +359,7 @@
       "id": "Viktor-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 38175,
+      "totalGames": 44862,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -397,7 +373,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 792
+          "purchaseSamples": 946
         },
         {
           "itemId": 3175,
@@ -405,7 +381,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 59
+          "purchaseSamples": 68
         },
         {
           "itemId": 6653,
@@ -413,7 +389,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 5840
+          "purchaseSamples": 6938
         },
         {
           "itemId": 6662,
@@ -421,23 +397,23 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 12
-        },
-        {
-          "itemId": 4629,
-          "name": "Cosmic Drive",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 638
+          "purchaseSamples": 17
         },
         {
           "itemId": 3165,
           "name": "Morellonomicon",
           "isBoots": false,
-          "order": 6,
+          "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 350
+          "purchaseSamples": 412
+        },
+        {
+          "itemId": 3040,
+          "name": "Seraph's Embrace",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
         }
       ],
       "seedPair": {
@@ -449,10 +425,10 @@
           "Liandry's Torment",
           "Iceborn Gauntlet"
         ],
-        "games": 3,
-        "wins": 1,
-        "winrate": 0.3333333333333333,
-        "score": 6415578.192356483
+        "games": 4,
+        "wins": 2,
+        "winrate": 0.5,
+        "score": 11708363.818945125
       },
       "runes": {
         "primaryStyle": {
@@ -505,15 +481,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 3,
+        "sampleGames": 4,
         "games": 1,
-        "confidencePct": 0.3333333333333333
+        "confidencePct": 0.25
       },
       "position": {
         "role": "TOP",
         "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
+        "sampleGames": 4,
+        "confidencePct": 0.5
       },
       "skillOrder": {
         "order": [
@@ -521,9 +497,9 @@
           "E",
           "W"
         ],
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
+        "games": 3,
+        "sampleGames": 4,
+        "confidencePct": 0.75
       },
       "asWholeSet": {
         "games": 0,
@@ -535,159 +511,7 @@
       "id": "Viktor-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 38175,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 6655,
-          "name": "Luden's Echo",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 3860
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 59
-        },
-        {
-          "itemId": 3152,
-          "name": "Hextech Rocketbelt",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 6383
-        },
-        {
-          "itemId": 3116,
-          "name": "Rylai's Crystal Scepter",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 48
-        },
-        {
-          "itemId": 3041,
-          "name": "Mejai's Soulstealer",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 2345
-        },
-        {
-          "itemId": 3165,
-          "name": "Morellonomicon",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 350
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3116,
-          3152
-        ],
-        "names": [
-          "Rylai's Crystal Scepter",
-          "Hextech Rocketbelt"
-        ],
-        "games": 6,
-        "wins": 5,
-        "winrate": 0.8333333333333334,
-        "score": 4082711.166426034
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8992,
-          "name": "Deathfire Touch"
-        },
-        "primaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8210,
-            "name": "Transcendence"
-          },
-          {
-            "id": 8237,
-            "name": "Scorch"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8473,
-            "name": "Bone Plating"
-          },
-          {
-            "id": 8401,
-            "name": "Shield Bash"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 6,
-        "games": 2,
-        "confidencePct": 0.3333333333333333
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 3,
-        "sampleGames": 6,
-        "confidencePct": 0.5
-      },
-      "skillOrder": {
-        "order": [
-          "E",
-          "Q",
-          "W"
-        ],
-        "games": 6,
-        "sampleGames": 6,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "Viktor-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 38175,
+      "totalGames": 44862,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -701,7 +525,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 59
+          "purchaseSamples": 68
         },
         {
           "itemId": 4628,
@@ -709,7 +533,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 64
+          "purchaseSamples": 74
         },
         {
           "itemId": 4646,
@@ -717,46 +541,46 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 796
+          "purchaseSamples": 937
+        },
+        {
+          "itemId": 3089,
+          "name": "Rabadon's Deathcap",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 7906
+        },
+        {
+          "itemId": 8010,
+          "name": "Bloodletter's Curse",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 634
         },
         {
           "itemId": 3102,
           "name": "Banshee's Veil",
           "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 722
-        },
-        {
-          "itemId": 3041,
-          "name": "Mejai's Soulstealer",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 2345
-        },
-        {
-          "itemId": 3040,
-          "name": "Seraph's Embrace",
-          "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 883
         }
       ],
       "seedPair": {
         "itemIds": [
-          4628,
-          4646
+          3089,
+          4628
         ],
         "names": [
-          "Horizon Focus",
-          "Stormsurge"
+          "Rabadon's Deathcap",
+          "Horizon Focus"
         ],
-        "games": 4,
-        "wins": 3,
-        "winrate": 0.75,
-        "score": 3526932.707557378
+        "games": 15,
+        "wins": 8,
+        "winrate": 0.5333333333333333,
+        "score": 5171661.500535446
       },
       "runes": {
         "primaryStyle": {
@@ -809,15 +633,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 4,
-        "games": 2,
-        "confidencePct": 0.5
+        "sampleGames": 15,
+        "games": 4,
+        "confidencePct": 0.26666666666666666
       },
       "position": {
-        "role": "MIDDLE",
-        "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
+        "role": "BOTTOM",
+        "games": 8,
+        "sampleGames": 15,
+        "confidencePct": 0.5333333333333333
       },
       "skillOrder": {
         "order": [
@@ -825,8 +649,160 @@
           "Q",
           "W"
         ],
+        "games": 15,
+        "sampleGames": 15,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "Viktor-5",
+      "buildIndex": 4,
+      "rarityVariant": "normal",
+      "totalGames": 44862,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 68
+        },
+        {
+          "itemId": 3152,
+          "name": "Hextech Rocketbelt",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 7622
+        },
+        {
+          "itemId": 4646,
+          "name": "Stormsurge",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 937
+        },
+        {
+          "itemId": 3116,
+          "name": "Rylai's Crystal Scepter",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 61
+        },
+        {
+          "itemId": 3041,
+          "name": "Mejai's Soulstealer",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 2792
+        },
+        {
+          "itemId": 8010,
+          "name": "Bloodletter's Curse",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 634
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3116,
+          3152
+        ],
+        "names": [
+          "Rylai's Crystal Scepter",
+          "Hextech Rocketbelt"
+        ],
+        "games": 7,
+        "wins": 6,
+        "winrate": 0.8571428571428571,
+        "score": 4762940.571844787
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8992,
+          "name": "Deathfire Touch"
+        },
+        "primaryPerks": [
+          {
+            "id": 8226,
+            "name": "Manaflow Band"
+          },
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          },
+          {
+            "id": 8237,
+            "name": "Scorch"
+          }
+        ],
+        "subStyle": {
+          "id": 8400,
+          "name": "Resolve"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8473,
+            "name": "Bone Plating"
+          },
+          {
+            "id": 8401,
+            "name": "Shield Bash"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 7,
+        "games": 2,
+        "confidencePct": 0.2857142857142857
+      },
+      "position": {
+        "role": "BOTTOM",
         "games": 4,
-        "sampleGames": 4,
+        "sampleGames": 7,
+        "confidencePct": 0.5714285714285714
+      },
+      "skillOrder": {
+        "order": [
+          "E",
+          "Q",
+          "W"
+        ],
+        "games": 7,
+        "sampleGames": 7,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -837,14 +813,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 38175,
+    "totalGames": 44862,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.486286836935167,
+    "winrate": 0.48727207881949086,
     "items": [
       {
         "itemId": 2503,
@@ -852,7 +828,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 31797
+        "purchaseSamples": 37744
       },
       {
         "itemId": 3175,
@@ -860,7 +836,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 59
+        "purchaseSamples": 68
       },
       {
         "itemId": 3100,
@@ -868,7 +844,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 14385
+        "purchaseSamples": 17025
       },
       {
         "itemId": 4645,
@@ -876,7 +852,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 8299
+        "purchaseSamples": 9804
       },
       {
         "itemId": 3157,
@@ -884,7 +860,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 10523
+        "purchaseSamples": 12506
       },
       {
         "itemId": 3089,
@@ -892,7 +868,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 6698
+        "purchaseSamples": 7906
       }
     ],
     "runes": {
@@ -946,15 +922,15 @@
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 38175,
-      "games": 14066,
-      "confidencePct": 0.36846103470857894
+      "sampleGames": 44862,
+      "games": 16626,
+      "confidencePct": 0.37060318309482415
     },
     "position": {
       "role": "MIDDLE",
-      "games": 30161,
-      "sampleGames": 38175,
-      "confidencePct": 0.7900720366732155
+      "games": 35461,
+      "sampleGames": 44862,
+      "confidencePct": 0.7904462574116179
     },
     "skillOrder": {
       "order": [
@@ -962,9 +938,9 @@
         "Q",
         "W"
       ],
-      "games": 37018,
-      "sampleGames": 37704,
-      "confidencePct": 0.9818056439635052
+      "games": 43989,
+      "sampleGames": 44788,
+      "confidencePct": 0.9821604001071715
     }
   }
 }

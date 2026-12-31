@@ -1,22 +1,8 @@
 {
   "championId": "Zed",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-27T23:21:33.773Z",
+  "generatedAt": "2026-12-30T22:55:54.334Z",
   "corePairs": [
-    {
-      "itemIds": [
-        2501,
-        3053
-      ],
-      "names": [
-        "Overlord's Bloodmail",
-        "Sterak's Gage"
-      ],
-      "games": 3,
-      "wins": 3,
-      "winrate": 1,
-      "score": 751108248.3230045
-    },
     {
       "itemIds": [
         2501,
@@ -29,21 +15,7 @@
       "games": 5,
       "wins": 3,
       "winrate": 0.6,
-      "score": 359117968.25958586
-    },
-    {
-      "itemIds": [
-        2501,
-        3071
-      ],
-      "names": [
-        "Overlord's Bloodmail",
-        "Black Cleaver"
-      ],
-      "games": 10,
-      "wins": 9,
-      "winrate": 0.9,
-      "score": 188188893.8427908
+      "score": 335727969.6375509
     },
     {
       "itemIds": [
@@ -54,10 +26,10 @@
         "Black Cleaver",
         "Chempunk Chainsword"
       ],
-      "games": 11,
-      "wins": 8,
-      "winrate": 0.7272727272727273,
-      "score": 86735508.63125448
+      "games": 13,
+      "wins": 10,
+      "winrate": 0.7692307692307693,
+      "score": 105560070.25424758
     },
     {
       "itemIds": [
@@ -71,7 +43,35 @@
       "games": 3,
       "wins": 2,
       "winrate": 0.6666666666666666,
-      "score": 86578767.73814777
+      "score": 82718595.01527356
+    },
+    {
+      "itemIds": [
+        2501,
+        3053
+      ],
+      "names": [
+        "Overlord's Bloodmail",
+        "Sterak's Gage"
+      ],
+      "games": 4,
+      "wins": 3,
+      "winrate": 0.75,
+      "score": 68965102.12356953
+    },
+    {
+      "itemIds": [
+        3026,
+        6673
+      ],
+      "names": [
+        "Guardian Angel",
+        "Immortal Shieldbow"
+      ],
+      "games": 8,
+      "wins": 6,
+      "winrate": 0.75,
+      "score": 58243068.99942444
     }
   ],
   "builds": [
@@ -79,7 +79,7 @@
       "id": "Zed-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 36228,
+      "totalGames": 42139,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +93,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 58
+          "purchaseSamples": 74
         },
         {
           "itemId": 3071,
@@ -101,7 +101,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 1001
+          "purchaseSamples": 1237
         },
         {
           "itemId": 3161,
@@ -109,7 +109,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 499
+          "purchaseSamples": 620
         },
         {
           "itemId": 2501,
@@ -117,7 +117,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 16
+          "purchaseSamples": 19
         },
         {
           "itemId": 3053,
@@ -125,66 +125,66 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 27
+          "purchaseSamples": 38
         },
         {
-          "itemId": 2517,
-          "name": "Endless Hunger",
+          "itemId": 6333,
+          "name": "Death's Dance",
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 3707
+          "purchaseSamples": 926
         }
       ],
       "seedPair": {
         "itemIds": [
           2501,
-          3053
+          3161
         ],
         "names": [
           "Overlord's Bloodmail",
-          "Sterak's Gage"
+          "Spear of Shojin"
         ],
-        "games": 3,
+        "games": 5,
         "wins": 3,
-        "winrate": 1,
-        "score": 751108248.3230045
+        "winrate": 0.6,
+        "score": 335727969.6375509
       },
       "runes": {
         "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
+          "id": 8300,
+          "name": "Inspiration"
         },
         "keystone": {
-          "id": 8010,
-          "name": "Conqueror"
+          "id": 8369,
+          "name": "First Strike"
         },
         "primaryPerks": [
           {
-            "id": 8009,
-            "name": "Presence of Mind"
+            "id": 8321,
+            "name": "Cash Back"
+          },
+          {
+            "id": 8313,
+            "name": "Triple Tonic"
+          },
+          {
+            "id": 8347,
+            "name": "Cosmic Insight"
+          }
+        ],
+        "subStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8017,
+            "name": "Cut Down"
           },
           {
             "id": 9105,
             "name": "Legend: Haste"
-          },
-          {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8444,
-            "name": "Second Wind"
-          },
-          {
-            "id": 8242,
-            "name": "Unflinching"
           }
         ],
         "statPerks": [
@@ -197,19 +197,19 @@
             "name": "Adaptive Force"
           },
           {
-            "id": 5011,
-            "name": "Health"
+            "id": 5001,
+            "name": "Health Scaling"
           }
         ],
-        "sampleGames": 3,
-        "games": 1,
-        "confidencePct": 0.3333333333333333
+        "sampleGames": 5,
+        "games": 3,
+        "confidencePct": 0.6
       },
       "position": {
-        "role": "TOP",
-        "games": 2,
-        "sampleGames": 3,
-        "confidencePct": 0.6666666666666666
+        "role": "BOTTOM",
+        "games": 3,
+        "sampleGames": 5,
+        "confidencePct": 0.6
       },
       "skillOrder": {
         "order": [
@@ -217,8 +217,8 @@
           "E",
           "W"
         ],
-        "games": 3,
-        "sampleGames": 3,
+        "games": 5,
+        "sampleGames": 5,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -231,7 +231,7 @@
       "id": "Zed-2",
       "buildIndex": 1,
       "rarityVariant": "normal",
-      "totalGames": 36228,
+      "totalGames": 42139,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -245,7 +245,7 @@
           "isBoots": true,
           "order": 1,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 58
+          "purchaseSamples": 74
         },
         {
           "itemId": 3071,
@@ -253,7 +253,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 1001
+          "purchaseSamples": 1237
         },
         {
           "itemId": 3179,
@@ -261,7 +261,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 1088
+          "purchaseSamples": 1260
         },
         {
           "itemId": 3142,
@@ -269,7 +269,7 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 966
+          "purchaseSamples": 1161
         },
         {
           "itemId": 6609,
@@ -277,7 +277,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 65
+          "purchaseSamples": 76
         },
         {
           "itemId": 3026,
@@ -285,7 +285,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 920
+          "purchaseSamples": 1090
         }
       ],
       "seedPair": {
@@ -297,10 +297,10 @@
           "Black Cleaver",
           "Chempunk Chainsword"
         ],
-        "games": 11,
-        "wins": 8,
-        "winrate": 0.7272727272727273,
-        "score": 86735508.63125448
+        "games": 13,
+        "wins": 10,
+        "winrate": 0.7692307692307693,
+        "score": 105560070.25424758
       },
       "runes": {
         "primaryStyle": {
@@ -353,15 +353,15 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 11,
+        "sampleGames": 13,
         "games": 1,
-        "confidencePct": 0.09090909090909091
+        "confidencePct": 0.07692307692307693
       },
       "position": {
         "role": "TOP",
         "games": 7,
-        "sampleGames": 11,
-        "confidencePct": 0.6363636363636364
+        "sampleGames": 13,
+        "confidencePct": 0.5384615384615384
       },
       "skillOrder": {
         "order": [
@@ -369,8 +369,8 @@
           "E",
           "W"
         ],
-        "games": 10,
-        "sampleGames": 10,
+        "games": 13,
+        "sampleGames": 13,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -383,7 +383,7 @@
       "id": "Zed-3",
       "buildIndex": 2,
       "rarityVariant": "normal",
-      "totalGames": 36228,
+      "totalGames": 42139,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -397,7 +397,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 14
+          "purchaseSamples": 17
         },
         {
           "itemId": 3171,
@@ -405,7 +405,7 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 58
+          "purchaseSamples": 74
         },
         {
           "itemId": 3071,
@@ -413,7 +413,7 @@
           "isBoots": false,
           "order": 3,
           "medianPurchaseOrder": 3,
-          "purchaseSamples": 1001
+          "purchaseSamples": 1237
         },
         {
           "itemId": 3161,
@@ -421,23 +421,23 @@
           "isBoots": false,
           "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 499
-        },
-        {
-          "itemId": 2517,
-          "name": "Endless Hunger",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 3707
+          "purchaseSamples": 620
         },
         {
           "itemId": 6333,
           "name": "Death's Dance",
           "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 926
+        },
+        {
+          "itemId": 2517,
+          "name": "Endless Hunger",
+          "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 776
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 4314
         }
       ],
       "seedPair": {
@@ -452,7 +452,7 @@
         "games": 3,
         "wins": 2,
         "winrate": 0.6666666666666666,
-        "score": 86578767.73814777
+        "score": 82718595.01527356
       },
       "runes": {
         "primaryStyle": {
@@ -535,7 +535,7 @@
       "id": "Zed-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 36228,
+      "totalGames": 42139,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -549,7 +549,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 2268
+          "purchaseSamples": 2712
         },
         {
           "itemId": 3171,
@@ -557,54 +557,54 @@
           "isBoots": true,
           "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 58
+          "purchaseSamples": 74
+        },
+        {
+          "itemId": 3142,
+          "name": "Youmuu's Ghostblade",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 1161
         },
         {
           "itemId": 3033,
           "name": "Mortal Reminder",
           "isBoots": false,
-          "order": 3,
+          "order": 4,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 667
+          "purchaseSamples": 790
         },
         {
           "itemId": 6673,
           "name": "Immortal Shieldbow",
           "isBoots": false,
-          "order": 4,
+          "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 77
+          "purchaseSamples": 88
         },
         {
           "itemId": 3026,
           "name": "Guardian Angel",
           "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 920
-        },
-        {
-          "itemId": 3031,
-          "name": "Infinity Edge",
-          "isBoots": false,
           "order": 6,
-          "medianPurchaseOrder": 6.5,
-          "purchaseSamples": 36
+          "medianPurchaseOrder": 6,
+          "purchaseSamples": 1090
         }
       ],
       "seedPair": {
         "itemIds": [
-          3033,
+          3026,
           6673
         ],
         "names": [
-          "Mortal Reminder",
+          "Guardian Angel",
           "Immortal Shieldbow"
         ],
         "games": 8,
-        "wins": 4,
-        "winrate": 0.5,
-        "score": 45746771.70071285
+        "wins": 6,
+        "winrate": 0.75,
+        "score": 58243068.99942444
       },
       "runes": {
         "primaryStyle": {
@@ -653,19 +653,19 @@
             "name": "Adaptive Force"
           },
           {
-            "id": 5001,
-            "name": "Health Scaling"
+            "id": 5011,
+            "name": "Health"
           }
         ],
         "sampleGames": 8,
-        "games": 6,
-        "confidencePct": 0.75
+        "games": 4,
+        "confidencePct": 0.5
       },
       "position": {
         "role": "JUNGLE",
-        "games": 5,
+        "games": 4,
         "sampleGames": 8,
-        "confidencePct": 0.625
+        "confidencePct": 0.5
       },
       "skillOrder": {
         "order": [
@@ -687,7 +687,7 @@
       "id": "Zed-5",
       "buildIndex": 4,
       "rarityVariant": "normal",
-      "totalGames": 36228,
+      "totalGames": 42139,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -701,31 +701,31 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 2268
-        },
-        {
-          "itemId": 6698,
-          "name": "Profane Hydra",
-          "isBoots": false,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 268
+          "purchaseSamples": 2712
         },
         {
           "itemId": 3171,
           "name": "Crimson Lucidity",
           "isBoots": true,
-          "order": 3,
+          "order": 2,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 58
+          "purchaseSamples": 74
         },
         {
           "itemId": 3142,
           "name": "Youmuu's Ghostblade",
           "isBoots": false,
-          "order": 4,
+          "order": 3,
           "medianPurchaseOrder": 4,
-          "purchaseSamples": 966
+          "purchaseSamples": 1161
+        },
+        {
+          "itemId": 3814,
+          "name": "Edge of Night",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 9394
         },
         {
           "itemId": 3026,
@@ -733,7 +733,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 920
+          "purchaseSamples": 1090
         },
         {
           "itemId": 3139,
@@ -741,7 +741,7 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 6,
-          "purchaseSamples": 73
+          "purchaseSamples": 87
         }
       ],
       "seedPair": {
@@ -753,10 +753,10 @@
           "Guardian Angel",
           "Mercurial Scimitar"
         ],
-        "games": 4,
-        "wins": 4,
+        "games": 5,
+        "wins": 5,
         "winrate": 1,
-        "score": 40735102.49093547
+        "score": 50215698.04804754
       },
       "runes": {
         "primaryStyle": {
@@ -809,15 +809,15 @@
             "name": "Health Scaling"
           }
         ],
-        "sampleGames": 4,
+        "sampleGames": 5,
         "games": 2,
-        "confidencePct": 0.5
+        "confidencePct": 0.4
       },
       "position": {
         "role": "JUNGLE",
         "games": 2,
-        "sampleGames": 4,
-        "confidencePct": 0.5
+        "sampleGames": 5,
+        "confidencePct": 0.4
       },
       "skillOrder": {
         "order": [
@@ -825,8 +825,8 @@
           "E",
           "W"
         ],
-        "games": 4,
-        "sampleGames": 4,
+        "games": 5,
+        "sampleGames": 5,
         "confidencePct": 1
       },
       "asWholeSet": {
@@ -837,14 +837,14 @@
     }
   ],
   "metaBuild": {
-    "totalGames": 36228,
+    "totalGames": 42139,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.4984266313348791,
+    "winrate": 0.49782861482237356,
     "items": [
       {
         "itemId": 6699,
@@ -852,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 32080
+        "purchaseSamples": 37701
       },
       {
         "itemId": 3171,
@@ -860,7 +860,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 58
+        "purchaseSamples": 74
       },
       {
         "itemId": 2520,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 16474
+        "purchaseSamples": 19146
       },
       {
         "itemId": 6696,
@@ -876,7 +876,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 9427
+        "purchaseSamples": 11266
       },
       {
         "itemId": 3036,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 13412
+        "purchaseSamples": 15593
       },
       {
         "itemId": 3814,
@@ -892,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 5,
-        "purchaseSamples": 7943
+        "purchaseSamples": 9394
       }
     ],
     "runes": {
@@ -946,15 +946,15 @@
           "name": "Health"
         }
       ],
-      "sampleGames": 36228,
-      "games": 7741,
-      "confidencePct": 0.21367450590703324
+      "sampleGames": 42139,
+      "games": 8965,
+      "confidencePct": 0.21274828543629418
     },
     "position": {
       "role": "MIDDLE",
-      "games": 24623,
-      "sampleGames": 36228,
-      "confidencePct": 0.679667660373192
+      "games": 28651,
+      "sampleGames": 42139,
+      "confidencePct": 0.6799164669308716
     },
     "skillOrder": {
       "order": [
@@ -962,9 +962,9 @@
         "E",
         "W"
       ],
-      "games": 34546,
-      "sampleGames": 35729,
-      "confidencePct": 0.9668896414677153
+      "games": 40667,
+      "sampleGames": 42047,
+      "confidencePct": 0.9671795847503983
     }
   }
 }

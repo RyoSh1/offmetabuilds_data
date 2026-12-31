@@ -1,21 +1,35 @@
 {
   "championId": "KogMaw",
   "ddragonVersion": "16.18.1",
-  "generatedAt": "2026-12-27T23:21:33.773Z",
+  "generatedAt": "2026-12-30T22:55:54.334Z",
   "corePairs": [
     {
       "itemIds": [
-        3041,
-        8010
+        3137,
+        6653
       ],
       "names": [
-        "Mejai's Soulstealer",
-        "Bloodletter's Curse"
+        "Cryptbloom",
+        "Liandry's Torment"
       ],
-      "games": 4,
-      "wins": 3,
-      "winrate": 0.75,
-      "score": 122081881.05262935
+      "games": 8,
+      "wins": 7,
+      "winrate": 0.875,
+      "score": 635703410.633792
+    },
+    {
+      "itemIds": [
+        2503,
+        4628
+      ],
+      "names": [
+        "Blackfire Torch",
+        "Horizon Focus"
+      ],
+      "games": 24,
+      "wins": 17,
+      "winrate": 0.7083333333333334,
+      "score": 140335905.05954233
     },
     {
       "itemIds": [
@@ -26,10 +40,24 @@
         "Luden's Echo",
         "Bloodletter's Curse"
       ],
-      "games": 12,
-      "wins": 6,
+      "games": 14,
+      "wins": 7,
       "winrate": 0.5,
-      "score": 115978349.97267507
+      "score": 128596936.72909671
+    },
+    {
+      "itemIds": [
+        3041,
+        8010
+      ],
+      "names": [
+        "Mejai's Soulstealer",
+        "Bloodletter's Curse"
+      ],
+      "games": 5,
+      "wins": 3,
+      "winrate": 0.6,
+      "score": 111861364.93986093
     },
     {
       "itemIds": [
@@ -40,38 +68,10 @@
         "Blackfire Torch",
         "Liandry's Torment"
       ],
-      "games": 21,
-      "wins": 10,
-      "winrate": 0.47619047619047616,
-      "score": 102729810.35210817
-    },
-    {
-      "itemIds": [
-        3118,
-        6653
-      ],
-      "names": [
-        "Malignance",
-        "Liandry's Torment"
-      ],
-      "games": 12,
-      "wins": 6,
-      "winrate": 0.5,
-      "score": 64233276.866984986
-    },
-    {
-      "itemIds": [
-        3040,
-        3116
-      ],
-      "names": [
-        "Seraph's Embrace",
-        "Rylai's Crystal Scepter"
-      ],
-      "games": 16,
-      "wins": 8,
-      "winrate": 0.5,
-      "score": 58595894.872712485
+      "games": 23,
+      "wins": 11,
+      "winrate": 0.4782608695652174,
+      "score": 101582619.48828267
     }
   ],
   "builds": [
@@ -79,7 +79,311 @@
       "id": "KogMaw-1",
       "buildIndex": 0,
       "rarityVariant": "normal",
-      "totalGames": 12727,
+      "totalGames": 14906,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 2503,
+          "name": "Blackfire Torch",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 166
+        },
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 52
+        },
+        {
+          "itemId": 3118,
+          "name": "Malignance",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 146
+        },
+        {
+          "itemId": 6653,
+          "name": "Liandry's Torment",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 52
+        },
+        {
+          "itemId": 3137,
+          "name": "Cryptbloom",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 103
+        },
+        {
+          "itemId": 3040,
+          "name": "Seraph's Embrace",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3137,
+          6653
+        ],
+        "names": [
+          "Cryptbloom",
+          "Liandry's Torment"
+        ],
+        "games": 8,
+        "wins": 7,
+        "winrate": 0.875,
+        "score": 635703410.633792
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8005,
+          "name": "Press the Attack"
+        },
+        "primaryPerks": [
+          {
+            "id": 9111,
+            "name": "Triumph"
+          },
+          {
+            "id": 9104,
+            "name": "Legend: Alacrity"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8345,
+            "name": "Biscuit Delivery"
+          },
+          {
+            "id": 8316,
+            "name": "Jack Of All Trades"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5011,
+            "name": "Health"
+          }
+        ],
+        "sampleGames": 8,
+        "games": 8,
+        "confidencePct": 1
+      },
+      "position": {
+        "role": "UTILITY",
+        "games": 8,
+        "sampleGames": 8,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "W",
+          "Q",
+          "E"
+        ],
+        "games": 4,
+        "sampleGames": 8,
+        "confidencePct": 0.5
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "KogMaw-2",
+      "buildIndex": 1,
+      "rarityVariant": "normal",
+      "totalGames": 14906,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 2503,
+          "name": "Blackfire Torch",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 166
+        },
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 52
+        },
+        {
+          "itemId": 3118,
+          "name": "Malignance",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 146
+        },
+        {
+          "itemId": 4628,
+          "name": "Horizon Focus",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 62
+        },
+        {
+          "itemId": 3042,
+          "name": "Muramana",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        },
+        {
+          "itemId": 3040,
+          "name": "Seraph's Embrace",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": null,
+          "purchaseSamples": 0
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          2503,
+          4628
+        ],
+        "names": [
+          "Blackfire Torch",
+          "Horizon Focus"
+        ],
+        "games": 24,
+        "wins": 17,
+        "winrate": 0.7083333333333334,
+        "score": 140335905.05954233
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8200,
+          "name": "Sorcery"
+        },
+        "keystone": {
+          "id": 8229,
+          "name": "Arcane Comet"
+        },
+        "primaryPerks": [
+          {
+            "id": 8226,
+            "name": "Manaflow Band"
+          },
+          {
+            "id": 8210,
+            "name": "Transcendence"
+          },
+          {
+            "id": 8236,
+            "name": "Gathering Storm"
+          }
+        ],
+        "subStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 8014,
+            "name": "Coup de Grace"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5008,
+            "name": "Adaptive Force"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 24,
+        "games": 11,
+        "confidencePct": 0.4583333333333333
+      },
+      "position": {
+        "role": "MIDDLE",
+        "games": 13,
+        "sampleGames": 24,
+        "confidencePct": 0.5416666666666666
+      },
+      "skillOrder": {
+        "order": [
+          "E",
+          "Q",
+          "W"
+        ],
+        "games": 23,
+        "sampleGames": 24,
+        "confidencePct": 0.9583333333333334
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "KogMaw-3",
+      "buildIndex": 2,
+      "rarityVariant": "normal",
+      "totalGames": 14906,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -93,7 +397,7 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 723
+          "purchaseSamples": 841
         },
         {
           "itemId": 2503,
@@ -101,7 +405,7 @@
           "isBoots": false,
           "order": 2,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 130
+          "purchaseSamples": 166
         },
         {
           "itemId": 3175,
@@ -109,15 +413,15 @@
           "isBoots": true,
           "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 45
+          "purchaseSamples": 52
         },
         {
           "itemId": 8010,
           "name": "Bloodletter's Curse",
           "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 24
+          "medianPurchaseOrder": 3.5,
+          "purchaseSamples": 30
         },
         {
           "itemId": 3041,
@@ -125,7 +429,7 @@
           "isBoots": false,
           "order": 5,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 424
+          "purchaseSamples": 522
         },
         {
           "itemId": 3102,
@@ -133,22 +437,22 @@
           "isBoots": false,
           "order": 6,
           "medianPurchaseOrder": 5,
-          "purchaseSamples": 310
+          "purchaseSamples": 373
         }
       ],
       "seedPair": {
         "itemIds": [
-          3041,
+          6655,
           8010
         ],
         "names": [
-          "Mejai's Soulstealer",
+          "Luden's Echo",
           "Bloodletter's Curse"
         ],
-        "games": 4,
-        "wins": 3,
-        "winrate": 0.75,
-        "score": 122081881.05262935
+        "games": 14,
+        "wins": 7,
+        "winrate": 0.5,
+        "score": 128596936.72909671
       },
       "runes": {
         "primaryStyle": {
@@ -201,329 +505,25 @@
             "name": "Health"
           }
         ],
-        "sampleGames": 4,
-        "games": 4,
-        "confidencePct": 1
+        "sampleGames": 14,
+        "games": 13,
+        "confidencePct": 0.9285714285714286
       },
       "position": {
         "role": "UTILITY",
-        "games": 4,
-        "sampleGames": 4,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "Q",
-          "E",
-          "W"
-        ],
-        "games": 2,
-        "sampleGames": 4,
-        "confidencePct": 0.5
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "KogMaw-2",
-      "buildIndex": 1,
-      "rarityVariant": "normal",
-      "totalGames": 12727,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 2503,
-          "name": "Blackfire Torch",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 130
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 45
-        },
-        {
-          "itemId": 3118,
-          "name": "Malignance",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 123
-        },
-        {
-          "itemId": 6653,
-          "name": "Liandry's Torment",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 41
-        },
-        {
-          "itemId": 3116,
-          "name": "Rylai's Crystal Scepter",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 79
-        },
-        {
-          "itemId": 3040,
-          "name": "Seraph's Embrace",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": null,
-          "purchaseSamples": 0
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          2503,
-          6653
-        ],
-        "names": [
-          "Blackfire Torch",
-          "Liandry's Torment"
-        ],
-        "games": 21,
-        "wins": 10,
-        "winrate": 0.47619047619047616,
-        "score": 102729810.35210817
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8992,
-          "name": "Deathfire Touch"
-        },
-        "primaryPerks": [
-          {
-            "id": 8226,
-            "name": "Manaflow Band"
-          },
-          {
-            "id": 8233,
-            "name": "Absolute Focus"
-          },
-          {
-            "id": 8236,
-            "name": "Gathering Storm"
-          }
-        ],
-        "subStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8009,
-            "name": "Presence of Mind"
-          },
-          {
-            "id": 8017,
-            "name": "Cut Down"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5010,
-            "name": "Move Speed"
-          },
-          {
-            "id": 5001,
-            "name": "Health Scaling"
-          }
-        ],
-        "sampleGames": 21,
-        "games": 9,
-        "confidencePct": 0.42857142857142855
-      },
-      "position": {
-        "role": "MIDDLE",
         "games": 13,
-        "sampleGames": 21,
-        "confidencePct": 0.6190476190476191
+        "sampleGames": 14,
+        "confidencePct": 0.9285714285714286
       },
       "skillOrder": {
         "order": [
-          "E",
           "Q",
-          "W"
-        ],
-        "games": 19,
-        "sampleGames": 20,
-        "confidencePct": 0.95
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
-    },
-    {
-      "id": "KogMaw-3",
-      "buildIndex": 2,
-      "rarityVariant": "normal",
-      "totalGames": 12727,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3146,
-          "name": "Hextech Gunblade",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 24
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 45
-        },
-        {
-          "itemId": 3115,
-          "name": "Nashor's Tooth",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 3,
-          "purchaseSamples": 473
-        },
-        {
-          "itemId": 3102,
-          "name": "Banshee's Veil",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 310
-        },
-        {
-          "itemId": 3135,
-          "name": "Void Staff",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 1015
-        },
-        {
-          "itemId": 3157,
-          "name": "Zhonya's Hourglass",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 1025
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3115,
-          3146
-        ],
-        "names": [
-          "Nashor's Tooth",
-          "Hextech Gunblade"
-        ],
-        "games": 6,
-        "wins": 3,
-        "winrate": 0.5,
-        "score": 44591663.76075528
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8200,
-          "name": "Sorcery"
-        },
-        "keystone": {
-          "id": 8230,
-          "name": "Stormraider's Surge"
-        },
-        "primaryPerks": [
-          {
-            "id": 8275,
-            "name": "Nimbus Cloak"
-          },
-          {
-            "id": 8234,
-            "name": "Celerity"
-          },
-          {
-            "id": 8237,
-            "name": "Scorch"
-          }
-        ],
-        "subStyle": {
-          "id": 8300,
-          "name": "Inspiration"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8347,
-            "name": "Cosmic Insight"
-          },
-          {
-            "id": 8345,
-            "name": "Biscuit Delivery"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 6,
-        "games": 3,
-        "confidencePct": 0.5
-      },
-      "position": {
-        "role": "TOP",
-        "games": 5,
-        "sampleGames": 6,
-        "confidencePct": 0.8333333333333334
-      },
-      "skillOrder": {
-        "order": [
           "W",
-          "Q",
           "E"
         ],
         "games": 6,
-        "sampleGames": 6,
-        "confidencePct": 1
+        "sampleGames": 14,
+        "confidencePct": 0.42857142857142855
       },
       "asWholeSet": {
         "games": 0,
@@ -535,7 +535,159 @@
       "id": "KogMaw-4",
       "buildIndex": 3,
       "rarityVariant": "normal",
-      "totalGames": 12727,
+      "totalGames": 14906,
+      "patchesUsed": [
+        "16.24",
+        "16.23"
+      ],
+      "patchWindowExtended": false,
+      "targetCoreSize": 5,
+      "items": [
+        {
+          "itemId": 3172,
+          "name": "Gunmetal Greaves",
+          "isBoots": false,
+          "order": 1,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 1
+        },
+        {
+          "itemId": 3175,
+          "name": "Spellslinger's Shoes",
+          "isBoots": true,
+          "order": 2,
+          "medianPurchaseOrder": 2,
+          "purchaseSamples": 52
+        },
+        {
+          "itemId": 3146,
+          "name": "Hextech Gunblade",
+          "isBoots": false,
+          "order": 3,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 30
+        },
+        {
+          "itemId": 3115,
+          "name": "Nashor's Tooth",
+          "isBoots": false,
+          "order": 4,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 536
+        },
+        {
+          "itemId": 4646,
+          "name": "Stormsurge",
+          "isBoots": false,
+          "order": 5,
+          "medianPurchaseOrder": 3,
+          "purchaseSamples": 888
+        },
+        {
+          "itemId": 3135,
+          "name": "Void Staff",
+          "isBoots": false,
+          "order": 6,
+          "medianPurchaseOrder": 5,
+          "purchaseSamples": 1201
+        }
+      ],
+      "seedPair": {
+        "itemIds": [
+          3146,
+          3172
+        ],
+        "names": [
+          "Hextech Gunblade",
+          "Gunmetal Greaves"
+        ],
+        "games": 3,
+        "wins": 2,
+        "winrate": 0.6666666666666666,
+        "score": 58771194.475164995
+      },
+      "runes": {
+        "primaryStyle": {
+          "id": 8000,
+          "name": "Precision"
+        },
+        "keystone": {
+          "id": 8005,
+          "name": "Press the Attack"
+        },
+        "primaryPerks": [
+          {
+            "id": 8009,
+            "name": "Presence of Mind"
+          },
+          {
+            "id": 9104,
+            "name": "Legend: Alacrity"
+          },
+          {
+            "id": 8017,
+            "name": "Cut Down"
+          }
+        ],
+        "subStyle": {
+          "id": 8300,
+          "name": "Inspiration"
+        },
+        "secondaryPerks": [
+          {
+            "id": 8304,
+            "name": "Magical Footwear"
+          },
+          {
+            "id": 8316,
+            "name": "Jack Of All Trades"
+          }
+        ],
+        "statPerks": [
+          {
+            "id": 5005,
+            "name": "Attack Speed"
+          },
+          {
+            "id": 5010,
+            "name": "Move Speed"
+          },
+          {
+            "id": 5001,
+            "name": "Health Scaling"
+          }
+        ],
+        "sampleGames": 3,
+        "games": 3,
+        "confidencePct": 1
+      },
+      "position": {
+        "role": "MIDDLE",
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "skillOrder": {
+        "order": [
+          "Q",
+          "W",
+          "E"
+        ],
+        "games": 3,
+        "sampleGames": 3,
+        "confidencePct": 1
+      },
+      "asWholeSet": {
+        "games": 0,
+        "wins": 0,
+        "winrate": null
+      }
+    },
+    {
+      "id": "KogMaw-5",
+      "buildIndex": 4,
+      "rarityVariant": "normal",
+      "totalGames": 14906,
       "patchesUsed": [
         "16.24",
         "16.23"
@@ -549,39 +701,39 @@
           "isBoots": false,
           "order": 1,
           "medianPurchaseOrder": 1,
-          "purchaseSamples": 723
+          "purchaseSamples": 841
+        },
+        {
+          "itemId": 2503,
+          "name": "Blackfire Torch",
+          "isBoots": false,
+          "order": 2,
+          "medianPurchaseOrder": 1,
+          "purchaseSamples": 166
         },
         {
           "itemId": 3175,
           "name": "Spellslinger's Shoes",
           "isBoots": true,
-          "order": 2,
+          "order": 3,
           "medianPurchaseOrder": 2,
-          "purchaseSamples": 45
+          "purchaseSamples": 52
         },
         {
           "itemId": 6653,
           "name": "Liandry's Torment",
           "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4,
-          "purchaseSamples": 41
-        },
-        {
-          "itemId": 3135,
-          "name": "Void Staff",
-          "isBoots": false,
           "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 1015
+          "medianPurchaseOrder": 4,
+          "purchaseSamples": 52
         },
         {
           "itemId": 3165,
           "name": "Morellonomicon",
           "isBoots": false,
           "order": 5,
-          "medianPurchaseOrder": 6,
-          "purchaseSamples": 20
+          "medianPurchaseOrder": 5.5,
+          "purchaseSamples": 22
         },
         {
           "itemId": 3040,
@@ -604,7 +756,7 @@
         "games": 5,
         "wins": 2,
         "winrate": 0.4,
-        "score": 42909560.52005258
+        "score": 44983237.58139704
       },
       "runes": {
         "primaryStyle": {
@@ -682,169 +834,17 @@
         "wins": 0,
         "winrate": null
       }
-    },
-    {
-      "id": "KogMaw-5",
-      "buildIndex": 4,
-      "rarityVariant": "normal",
-      "totalGames": 12727,
-      "patchesUsed": [
-        "16.24",
-        "16.23"
-      ],
-      "patchWindowExtended": false,
-      "targetCoreSize": 5,
-      "items": [
-        {
-          "itemId": 3032,
-          "name": "Yun Tal Wildarrows",
-          "isBoots": false,
-          "order": 1,
-          "medianPurchaseOrder": 1,
-          "purchaseSamples": 43
-        },
-        {
-          "itemId": 3175,
-          "name": "Spellslinger's Shoes",
-          "isBoots": true,
-          "order": 2,
-          "medianPurchaseOrder": 2,
-          "purchaseSamples": 45
-        },
-        {
-          "itemId": 3036,
-          "name": "Lord Dominik's Regards",
-          "isBoots": false,
-          "order": 3,
-          "medianPurchaseOrder": 4.5,
-          "purchaseSamples": 16
-        },
-        {
-          "itemId": 3031,
-          "name": "Infinity Edge",
-          "isBoots": false,
-          "order": 4,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 22
-        },
-        {
-          "itemId": 3143,
-          "name": "Randuin's Omen",
-          "isBoots": false,
-          "order": 5,
-          "medianPurchaseOrder": 5,
-          "purchaseSamples": 381
-        },
-        {
-          "itemId": 3026,
-          "name": "Guardian Angel",
-          "isBoots": false,
-          "order": 6,
-          "medianPurchaseOrder": 7,
-          "purchaseSamples": 94
-        }
-      ],
-      "seedPair": {
-        "itemIds": [
-          3031,
-          3036
-        ],
-        "names": [
-          "Infinity Edge",
-          "Lord Dominik's Regards"
-        ],
-        "games": 6,
-        "wins": 3,
-        "winrate": 0.5,
-        "score": 26017383.80533086
-      },
-      "runes": {
-        "primaryStyle": {
-          "id": 8000,
-          "name": "Precision"
-        },
-        "keystone": {
-          "id": 8008,
-          "name": "Lethal Tempo"
-        },
-        "primaryPerks": [
-          {
-            "id": 9111,
-            "name": "Triumph"
-          },
-          {
-            "id": 9103,
-            "name": "Legend: Bloodline"
-          },
-          {
-            "id": 8299,
-            "name": "Last Stand"
-          }
-        ],
-        "subStyle": {
-          "id": 8400,
-          "name": "Resolve"
-        },
-        "secondaryPerks": [
-          {
-            "id": 8429,
-            "name": "Conditioning"
-          },
-          {
-            "id": 8451,
-            "name": "Overgrowth"
-          }
-        ],
-        "statPerks": [
-          {
-            "id": 5005,
-            "name": "Attack Speed"
-          },
-          {
-            "id": 5008,
-            "name": "Adaptive Force"
-          },
-          {
-            "id": 5011,
-            "name": "Health"
-          }
-        ],
-        "sampleGames": 6,
-        "games": 1,
-        "confidencePct": 0.16666666666666666
-      },
-      "position": {
-        "role": "BOTTOM",
-        "games": 6,
-        "sampleGames": 6,
-        "confidencePct": 1
-      },
-      "skillOrder": {
-        "order": [
-          "W",
-          "Q",
-          "E"
-        ],
-        "games": 6,
-        "sampleGames": 6,
-        "confidencePct": 1
-      },
-      "asWholeSet": {
-        "games": 0,
-        "wins": 0,
-        "winrate": null
-      }
     }
   ],
   "metaBuild": {
-    "totalGames": 12727,
+    "totalGames": 14906,
     "patchesUsed": [
       "16.24",
       "16.23"
     ],
     "patchWindowExtended": false,
     "targetCoreSize": 5,
-    "winrate": 0.5151253241140882,
+    "winrate": 0.5132161545686301,
     "items": [
       {
         "itemId": 2510,
@@ -852,7 +852,7 @@
         "isBoots": false,
         "order": 1,
         "medianPurchaseOrder": 1,
-        "purchaseSamples": 5493
+        "purchaseSamples": 6623
       },
       {
         "itemId": 3175,
@@ -860,7 +860,7 @@
         "isBoots": true,
         "order": 2,
         "medianPurchaseOrder": 2,
-        "purchaseSamples": 45
+        "purchaseSamples": 52
       },
       {
         "itemId": 4645,
@@ -868,7 +868,7 @@
         "isBoots": false,
         "order": 3,
         "medianPurchaseOrder": 3,
-        "purchaseSamples": 4723
+        "purchaseSamples": 5707
       },
       {
         "itemId": 3089,
@@ -876,7 +876,7 @@
         "isBoots": false,
         "order": 4,
         "medianPurchaseOrder": 4,
-        "purchaseSamples": 2702
+        "purchaseSamples": 3256
       },
       {
         "itemId": 3135,
@@ -884,7 +884,7 @@
         "isBoots": false,
         "order": 5,
         "medianPurchaseOrder": 5,
-        "purchaseSamples": 1015
+        "purchaseSamples": 1201
       },
       {
         "itemId": 3157,
@@ -892,7 +892,7 @@
         "isBoots": false,
         "order": 6,
         "medianPurchaseOrder": 5,
-        "purchaseSamples": 1025
+        "purchaseSamples": 1195
       }
     ],
     "runes": {
@@ -938,23 +938,23 @@
           "name": "Attack Speed"
         },
         {
-          "id": 5001,
-          "name": "Health Scaling"
+          "id": 5008,
+          "name": "Adaptive Force"
         },
         {
           "id": 5001,
           "name": "Health Scaling"
         }
       ],
-      "sampleGames": 12727,
-      "games": 2961,
-      "confidencePct": 0.23265498546397423
+      "sampleGames": 14906,
+      "games": 3434,
+      "confidencePct": 0.23037702938414062
     },
     "position": {
       "role": "BOTTOM",
-      "games": 9137,
-      "sampleGames": 12727,
-      "confidencePct": 0.717922526911291
+      "games": 10570,
+      "sampleGames": 14906,
+      "confidencePct": 0.709110425332081
     },
     "skillOrder": {
       "order": [
@@ -962,9 +962,9 @@
         "Q",
         "E"
       ],
-      "games": 9463,
-      "sampleGames": 12560,
-      "confidencePct": 0.7534235668789809
+      "games": 11053,
+      "sampleGames": 14873,
+      "confidencePct": 0.7431587440328111
     }
   }
 }
